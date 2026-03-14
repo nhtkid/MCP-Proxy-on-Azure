@@ -1,0 +1,780 @@
+2026-03-09T04:06:12.5615235Z State: Starting, Action: EstablishingSiteNetworks, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: , DetailsLevel: INFO
+2026-03-09T04:06:17.6504613Z State: Starting, Action: StartingSiteContainers, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: , DetailsLevel: INFO
+2026-03-09T04:06:17.6521374Z Container start method called.
+2026-03-09T04:06:17.6581485Z State: Starting, Action: PullingImage, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: Pulling image 10.1.0.5:13209/appsvc/node:20-lts_20260115.4.tuxprod for fmp-mcp-adapter-74072., DetailsLevel: INFO
+2026-03-09T04:06:17.6589125Z Establishing network.
+2026-03-09T04:06:17.6652131Z Pulling image: appsvc/node:20-lts_20260115.4.tuxprod.
+2026-03-09T04:06:19.2269929Z Image appsvc/node:20-lts_20260115.4.tuxprod is pulled from registry 10.1.0.5:13209
+2026-03-09T04:06:19.2578825Z Container is starting.
+2026-03-09T04:06:19.2724791Z State: Starting, Action: MountingVolumes, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: Mounting volumes for fmp-mcp-adapter-74072., DetailsLevel: INFO
+2026-03-09T04:06:19.2805050Z Establishing user namespace if not established already.
+2026-03-09T04:06:19.2910603Z Establishing network if not established already.
+2026-03-09T04:06:19.3236930Z Mounting volumes.
+2026-03-09T04:06:19.3585014Z Nested mountpoint 
+2026-03-09T04:06:19.5500414Z Nested mountpoint volatile/logs
+2026-03-09T04:06:19.5690964Z Nested mountpoint 
+2026-03-09T04:06:19.9432908Z Nested mountpoint 
+2026-03-09T04:06:20.1343307Z Nested mountpoint 
+2026-03-09T04:06:21.3262698Z State: Starting, Action: CreatingContainer, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: Finished pulling container image and mounting volumes for fmp-mcp-adapter-74072. Allocatinng the rest of the container resources to finish container creation., DetailsLevel: INFO
+2026-03-09T04:06:21.3267124Z Creating container.
+2026-03-09T04:06:21.3269122Z Creating pipes for streaming container io.
+2026-03-09T04:06:21.3270765Z Creating stdout named pipe at /podr/container/pipe/74f3603e0e1a_fmp-mcp-adapter-74072/stdout_f72d0a457b2048538f5e223a29e59ad2.
+2026-03-09T04:06:21.3470572Z Successfully created stdout named pipe at: /podr/container/pipe/74f3603e0e1a_fmp-mcp-adapter-74072/stdout_f72d0a457b2048538f5e223a29e59ad2.
+2026-03-09T04:06:21.3626646Z Opening named pipe /podr/container/pipe/74f3603e0e1a_fmp-mcp-adapter-74072/stdout_f72d0a457b2048538f5e223a29e59ad2 for reading in non-blocking mode.
+2026-03-09T04:06:21.3739527Z Successfully opened named pipe: /podr/container/pipe/74f3603e0e1a_fmp-mcp-adapter-74072/stdout_f72d0a457b2048538f5e223a29e59ad2.
+2026-03-09T04:06:21.3746893Z Successfully removed non-blocking flag from /podr/container/pipe/74f3603e0e1a_fmp-mcp-adapter-74072/stdout_f72d0a457b2048538f5e223a29e59ad2.
+2026-03-09T04:06:21.3840819Z Creating stderr named pipe at /podr/container/pipe/74f3603e0e1a_fmp-mcp-adapter-74072/stderr_28a3f5047999457099f60ec79526da8d.
+2026-03-09T04:06:21.3946480Z Successfully created stderr named pipe at: /podr/container/pipe/74f3603e0e1a_fmp-mcp-adapter-74072/stderr_28a3f5047999457099f60ec79526da8d.
+2026-03-09T04:06:21.4117572Z Opening named pipe /podr/container/pipe/74f3603e0e1a_fmp-mcp-adapter-74072/stderr_28a3f5047999457099f60ec79526da8d for reading in non-blocking mode.
+2026-03-09T04:06:21.4205232Z Successfully opened named pipe: /podr/container/pipe/74f3603e0e1a_fmp-mcp-adapter-74072/stderr_28a3f5047999457099f60ec79526da8d.
+2026-03-09T04:06:21.4211755Z Successfully removed non-blocking flag from /podr/container/pipe/74f3603e0e1a_fmp-mcp-adapter-74072/stderr_28a3f5047999457099f60ec79526da8d.
+2026-03-09T04:06:21.4280231Z Creating container with image: appsvc/node:20-lts_20260115.4.tuxprod from registry: 10.1.0.5:13209 and fully qualified image name: 10.1.0.5:13209/appsvc/node:20-lts_20260115.4.tuxprod
+2026-03-09T04:06:23.1845761Z Starting container: 74f3603e0e1a_fmp-mcp-adapter-74072.
+2026-03-09T04:06:23.3865943Z Starting watchers and probes.
+2026-03-09T04:06:23.4028875Z Starting metrics collection.
+2026-03-09T04:06:23.4095176Z Container is running.
+2026-03-09T04:06:23.4260303Z State: Starting, Action: CreatingContainer, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: Container fmp-mcp-adapter-74072 successfully created and is running., DetailsLevel: INFO
+2026-03-09T04:06:24.0194908Z Container start method finished after 6169 ms.
+2026-03-09T04:06:24.0781419Z State: Starting, Action: InitiatingSiteWarmUpProbe, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: Container fmp-mcp-adapter-74072 successfully created and is running., DetailsLevel: INFO
+2026-03-09T04:06:24.0782369Z State: Starting, Action: WaitingForSiteWarmUpProbeSuccess, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: Pinging warmup path to ensure container is ready to receive requests., DetailsLevel: INFO
+2026-03-09T04:09:03.3966428Z Site startup probe succeeded after 159.1560872 seconds.
+2026-03-09T04:09:03.9997493Z State: Starting, Action: WarmUpProbeSucceeded, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: Site startup probe succeeded after 159.1560872 seconds., DetailsLevel: INFO
+2026-03-09T04:09:04.1849963Z Site is running with deployment version: 5f9123c2-8a5c-479a-a8ed-cd6d78f5688d
+2026-03-09T04:09:04.1939723Z Site started.
+2026-03-09T04:09:04.1988382Z State: Started, Action: None, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: Site started at 03/09/2026 04:09:04 (UTC), DetailsLevel: INFO
+2026-03-09T04:09:04.3645254Z Site is running with patch version NODE 20.20.0
+2026-03-09T04:34:19.9468194Z State: Starting, Action: EstablishingSiteNetworks, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: , DetailsLevel: INFO
+2026-03-09T04:34:29.1352382Z State: Starting, Action: StartingSiteContainers, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: , DetailsLevel: INFO
+2026-03-09T04:34:29.1367303Z Container start method called.
+2026-03-09T04:34:29.1368945Z State: Starting, Action: PullingImage, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: Pulling image 10.1.0.5:13209/appsvc/node:20-lts_20260115.4.tuxprod for fmp-mcp-adapter-74072., DetailsLevel: INFO
+2026-03-09T04:34:29.1371929Z Establishing network.
+2026-03-09T04:34:29.1374088Z Pulling image: appsvc/node:20-lts_20260115.4.tuxprod.
+2026-03-09T04:34:31.6696354Z Container is starting.
+2026-03-09T04:34:31.6698244Z State: Starting, Action: MountingVolumes, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: Mounting volumes for fmp-mcp-adapter-74072., DetailsLevel: INFO
+2026-03-09T04:34:31.6699996Z Establishing user namespace if not established already.
+2026-03-09T04:34:31.6701784Z Establishing network if not established already.
+2026-03-09T04:34:31.6703683Z Mounting volumes.
+2026-03-09T04:34:31.6706178Z Nested mountpoint 
+2026-03-09T04:34:32.0254423Z Nested mountpoint volatile/logs
+2026-03-09T04:34:32.3946766Z Nested mountpoint 
+2026-03-09T04:34:32.7373731Z Nested mountpoint 
+2026-03-09T04:34:33.1356713Z Nested mountpoint 
+2026-03-09T04:34:36.5936163Z State: Starting, Action: CreatingContainer, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: Finished pulling container image and mounting volumes for fmp-mcp-adapter-74072. Allocatinng the rest of the container resources to finish container creation., DetailsLevel: INFO
+2026-03-09T04:34:36.6141652Z Creating container.
+2026-03-09T04:34:36.6624375Z Creating pipes for streaming container io.
+2026-03-09T04:34:36.6990631Z Creating stdout named pipe at /podr/container/pipe/e8826e64d214_fmp-mcp-adapter-74072/stdout_107379abf8b2480bab2999234b9000e2.
+2026-03-09T04:34:36.7132899Z Successfully created stdout named pipe at: /podr/container/pipe/e8826e64d214_fmp-mcp-adapter-74072/stdout_107379abf8b2480bab2999234b9000e2.
+2026-03-09T04:34:36.7378126Z Opening named pipe /podr/container/pipe/e8826e64d214_fmp-mcp-adapter-74072/stdout_107379abf8b2480bab2999234b9000e2 for reading in non-blocking mode.
+2026-03-09T04:34:36.7650694Z Successfully opened named pipe: /podr/container/pipe/e8826e64d214_fmp-mcp-adapter-74072/stdout_107379abf8b2480bab2999234b9000e2.
+2026-03-09T04:34:36.8061325Z Successfully removed non-blocking flag from /podr/container/pipe/e8826e64d214_fmp-mcp-adapter-74072/stdout_107379abf8b2480bab2999234b9000e2.
+2026-03-09T04:34:36.8909900Z Creating stderr named pipe at /podr/container/pipe/e8826e64d214_fmp-mcp-adapter-74072/stderr_14267d04724a4917ac6c50e1540670a8.
+2026-03-09T04:34:36.9396906Z Successfully created stderr named pipe at: /podr/container/pipe/e8826e64d214_fmp-mcp-adapter-74072/stderr_14267d04724a4917ac6c50e1540670a8.
+2026-03-09T04:34:36.9905669Z Opening named pipe /podr/container/pipe/e8826e64d214_fmp-mcp-adapter-74072/stderr_14267d04724a4917ac6c50e1540670a8 for reading in non-blocking mode.
+2026-03-09T04:34:37.0225310Z Successfully opened named pipe: /podr/container/pipe/e8826e64d214_fmp-mcp-adapter-74072/stderr_14267d04724a4917ac6c50e1540670a8.
+2026-03-09T04:34:37.0295179Z Successfully removed non-blocking flag from /podr/container/pipe/e8826e64d214_fmp-mcp-adapter-74072/stderr_14267d04724a4917ac6c50e1540670a8.
+2026-03-09T04:34:37.0350687Z Creating container with image: appsvc/node:20-lts_20260115.4.tuxprod from registry: 10.1.0.5:13209 and fully qualified image name: 10.1.0.5:13209/appsvc/node:20-lts_20260115.4.tuxprod
+2026-03-09T04:34:41.5908745Z Starting container: e8826e64d214_fmp-mcp-adapter-74072.
+2026-03-09T04:34:42.1935872Z Starting watchers and probes.
+2026-03-09T04:34:42.2426169Z Starting metrics collection.
+2026-03-09T04:34:42.2450672Z Container is running.
+2026-03-09T04:34:42.2452105Z State: Starting, Action: CreatingContainer, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: Container fmp-mcp-adapter-74072 successfully created and is running., DetailsLevel: INFO
+2026-03-09T04:34:43.4269269Z Container start method finished after 14288 ms.
+2026-03-09T04:34:43.4737874Z State: Starting, Action: InitiatingSiteWarmUpProbe, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: Container fmp-mcp-adapter-74072 successfully created and is running., DetailsLevel: INFO
+2026-03-09T04:34:43.5378089Z State: Starting, Action: WaitingForSiteWarmUpProbeSuccess, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: Pinging warmup path to ensure container is ready to receive requests., DetailsLevel: INFO
+2026-03-09T04:37:18.0720477Z Site startup probe failed after 154.4353718 seconds.
+2026-03-09T04:37:21.1714042Z State: Starting, Action: WaitingForSiteWarmUpProbeSuccess, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 04:37:21, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Pinging warmup path to ensure container is ready to receive requests., DetailsLevel: ERR
+2026-03-09T04:37:21.9205942Z Failed to start site. Revert by stopping site.
+2026-03-09T04:37:22.8842756Z State: Stopping, Action: StoppingSite, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 04:37:21, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Pinging warmup path to ensure container is ready to receive requests., DetailsLevel: ERR
+2026-03-09T04:37:23.2254086Z State: Stopping, Action: StoppingSiteContainers, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 04:37:21, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Pinging warmup path to ensure container is ready to receive requests., DetailsLevel: ERR
+2026-03-09T04:37:23.2333840Z Container is terminating. Grace period: 5 seconds.
+2026-03-09T04:37:23.3342079Z Stop and delete container. Retry count = 0
+2026-03-09T04:37:23.3344146Z Stopping container: e8826e64d214_fmp-mcp-adapter-74072.
+2026-03-09T04:37:30.0611651Z Deleting container: e8826e64d214_fmp-mcp-adapter-74072. Retry count = 0
+2026-03-09T04:37:32.0976819Z Container spec TerminationMessagePolicy  path 
+2026-03-09T04:37:32.1556231Z Container is terminated. Total time elapsed: 8882 ms.
+2026-03-09T04:37:32.1789814Z Site container: fmp-mcp-adapter-74072 terminated during site startup.
+2026-03-09T04:37:32.5309051Z State: Stopping, Action: CancellingStartup, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 04:37:21, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site container: fmp-mcp-adapter-74072 terminated during site startup. Cancelling site startup., DetailsLevel: ERR
+2026-03-09T04:37:33.1883454Z Site: fmp-mcp-adapter-74072 stopped.
+2026-03-09T04:37:58.1663411Z State: Stopping, Action: StoppingSite, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: Site started at 03/09/2026 04:09:04 (UTC), DetailsLevel: INFO
+2026-03-09T04:37:58.2068452Z State: Stopping, Action: StoppingSiteContainers, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: Site started at 03/09/2026 04:09:04 (UTC), DetailsLevel: INFO
+2026-03-09T04:37:58.2072227Z Container is terminating. Grace period: 5 seconds.
+2026-03-09T04:37:58.4215385Z Stop and delete container. Retry count = 0
+2026-03-09T04:37:58.4218840Z Stopping container: 74f3603e0e1a_fmp-mcp-adapter-74072.
+2026-03-09T04:38:04.2245037Z Deleting container: 74f3603e0e1a_fmp-mcp-adapter-74072. Retry count = 0
+2026-03-09T04:38:11.6838174Z Container spec TerminationMessagePolicy  path 
+2026-03-09T04:38:11.7229978Z Container is terminated. Total time elapsed: 13498 ms.
+2026-03-09T04:38:11.7235183Z Site: fmp-mcp-adapter-74072 stopped.
+2026-03-09T04:45:27.4888684Z State: Starting, Action: EstablishingSiteNetworks, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 04:37:21, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site stopped at 03/09/2026 04:37:36 (UTC), DetailsLevel: ERR
+2026-03-09T04:45:35.4301911Z State: Starting, Action: StartingSiteContainers, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 04:37:21, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site stopped at 03/09/2026 04:37:36 (UTC), DetailsLevel: ERR
+2026-03-09T04:45:35.4307352Z Container start method called.
+2026-03-09T04:45:35.4309011Z State: Starting, Action: PullingImage, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 04:37:21, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Pulling image 10.1.0.5:13209/appsvc/node:20-lts_20260115.4.tuxprod for fmp-mcp-adapter-74072., DetailsLevel: INFO
+2026-03-09T04:45:35.4386156Z Establishing network.
+2026-03-09T04:45:35.4527662Z Pulling image: appsvc/node:20-lts_20260115.4.tuxprod.
+2026-03-09T04:45:36.1551295Z Container is starting.
+2026-03-09T04:45:36.1705198Z State: Starting, Action: MountingVolumes, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 04:37:21, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Mounting volumes for fmp-mcp-adapter-74072., DetailsLevel: INFO
+2026-03-09T04:45:36.1709940Z Establishing user namespace if not established already.
+2026-03-09T04:45:36.1965830Z Establishing network if not established already.
+2026-03-09T04:45:36.2201214Z Mounting volumes.
+2026-03-09T04:45:36.2258019Z Nested mountpoint 
+2026-03-09T04:45:36.2505622Z Nested mountpoint volatile/logs
+2026-03-09T04:45:36.3977628Z Nested mountpoint 
+2026-03-09T04:45:36.4419645Z Nested mountpoint 
+2026-03-09T04:45:36.5157421Z Nested mountpoint 
+2026-03-09T04:45:38.6648309Z State: Starting, Action: CreatingContainer, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 04:37:21, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Finished pulling container image and mounting volumes for fmp-mcp-adapter-74072. Allocatinng the rest of the container resources to finish container creation., DetailsLevel: INFO
+2026-03-09T04:45:38.6652365Z Creating container.
+2026-03-09T04:45:38.6654442Z Creating pipes for streaming container io.
+2026-03-09T04:45:38.6680949Z Creating stdout named pipe at /podr/container/pipe/a11156b61cb0_fmp-mcp-adapter-74072/stdout_e05eebbec71e44ebac86480dc49ecde3.
+2026-03-09T04:45:38.6870599Z Successfully created stdout named pipe at: /podr/container/pipe/a11156b61cb0_fmp-mcp-adapter-74072/stdout_e05eebbec71e44ebac86480dc49ecde3.
+2026-03-09T04:45:38.7076125Z Opening named pipe /podr/container/pipe/a11156b61cb0_fmp-mcp-adapter-74072/stdout_e05eebbec71e44ebac86480dc49ecde3 for reading in non-blocking mode.
+2026-03-09T04:45:38.7093647Z Successfully opened named pipe: /podr/container/pipe/a11156b61cb0_fmp-mcp-adapter-74072/stdout_e05eebbec71e44ebac86480dc49ecde3.
+2026-03-09T04:45:38.7229665Z Successfully removed non-blocking flag from /podr/container/pipe/a11156b61cb0_fmp-mcp-adapter-74072/stdout_e05eebbec71e44ebac86480dc49ecde3.
+2026-03-09T04:45:38.7237065Z Creating stderr named pipe at /podr/container/pipe/a11156b61cb0_fmp-mcp-adapter-74072/stderr_aad67d8617b24823bb55062aad3449c6.
+2026-03-09T04:45:38.7243084Z Successfully created stderr named pipe at: /podr/container/pipe/a11156b61cb0_fmp-mcp-adapter-74072/stderr_aad67d8617b24823bb55062aad3449c6.
+2026-03-09T04:45:38.7244984Z Opening named pipe /podr/container/pipe/a11156b61cb0_fmp-mcp-adapter-74072/stderr_aad67d8617b24823bb55062aad3449c6 for reading in non-blocking mode.
+2026-03-09T04:45:38.7461092Z Successfully opened named pipe: /podr/container/pipe/a11156b61cb0_fmp-mcp-adapter-74072/stderr_aad67d8617b24823bb55062aad3449c6.
+2026-03-09T04:45:38.7674843Z Successfully removed non-blocking flag from /podr/container/pipe/a11156b61cb0_fmp-mcp-adapter-74072/stderr_aad67d8617b24823bb55062aad3449c6.
+2026-03-09T04:45:38.7902898Z Creating container with image: appsvc/node:20-lts_20260115.4.tuxprod from registry: 10.1.0.5:13209 and fully qualified image name: 10.1.0.5:13209/appsvc/node:20-lts_20260115.4.tuxprod
+2026-03-09T04:45:41.4076683Z Starting container: a11156b61cb0_fmp-mcp-adapter-74072.
+2026-03-09T04:45:41.6990579Z Starting watchers and probes.
+2026-03-09T04:45:41.7180840Z Starting metrics collection.
+2026-03-09T04:45:41.7190023Z Container is running.
+2026-03-09T04:45:41.7192796Z State: Starting, Action: CreatingContainer, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 04:37:21, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Container fmp-mcp-adapter-74072 successfully created and is running., DetailsLevel: INFO
+2026-03-09T04:45:42.1944972Z Container start method finished after 6763 ms.
+2026-03-09T04:45:42.1965693Z State: Starting, Action: InitiatingSiteWarmUpProbe, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 04:37:21, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Container fmp-mcp-adapter-74072 successfully created and is running., DetailsLevel: INFO
+2026-03-09T04:45:42.1966401Z State: Starting, Action: WaitingForSiteWarmUpProbeSuccess, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 04:37:21, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Pinging warmup path to ensure container is ready to receive requests., DetailsLevel: INFO
+2026-03-09T04:49:17.4717337Z Site startup probe succeeded after 215.126493 seconds.
+2026-03-09T04:49:17.8353595Z State: Starting, Action: WarmUpProbeSucceeded, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 04:37:21, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site startup probe succeeded after 215.126493 seconds., DetailsLevel: INFO
+2026-03-09T04:49:18.0119741Z State: Starting, Action: StartingAuthContainer, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 04:37:21, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site startup probe succeeded after 215.126493 seconds., DetailsLevel: INFO
+2026-03-09T04:49:34.6190727Z Site is running with deployment version: 5f9123c2-8a5c-479a-a8ed-cd6d78f5688d
+2026-03-09T04:49:34.6411748Z Site started.
+2026-03-09T04:49:34.6457229Z State: Started, Action: None, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 04:37:21, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site started at 03/09/2026 04:49:34 (UTC), DetailsLevel: INFO
+2026-03-09T04:49:34.7458349Z Site is running with patch version NODE 20.20.0
+2026-03-09T06:09:17.6564766Z State: Starting, Action: EstablishingSiteNetworks, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: , DetailsLevel: INFO
+2026-03-09T06:09:25.7918331Z State: Starting, Action: StartingSiteContainers, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: , DetailsLevel: INFO
+2026-03-09T06:09:25.8015656Z Container start method called.
+2026-03-09T06:09:25.8490354Z State: Starting, Action: PullingImage, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: Pulling image 10.1.0.5:13209/appsvc/node:20-lts_20260115.4.tuxprod for fmp-mcp-adapter-74072., DetailsLevel: INFO
+2026-03-09T06:09:25.8496184Z Establishing network.
+2026-03-09T06:09:25.9018271Z Pulling image: appsvc/node:20-lts_20260115.4.tuxprod.
+2026-03-09T06:09:27.1540092Z Container is starting.
+2026-03-09T06:09:27.1636624Z State: Starting, Action: MountingVolumes, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: Mounting volumes for fmp-mcp-adapter-74072., DetailsLevel: INFO
+2026-03-09T06:09:27.1641445Z Establishing user namespace if not established already.
+2026-03-09T06:09:27.1719386Z Establishing network if not established already.
+2026-03-09T06:09:27.1725076Z Mounting volumes.
+2026-03-09T06:09:27.1987187Z Nested mountpoint 
+2026-03-09T06:09:27.3422820Z Nested mountpoint volatile/logs
+2026-03-09T06:09:27.4019991Z Nested mountpoint 
+2026-03-09T06:09:27.6150489Z Nested mountpoint 
+2026-03-09T06:09:27.6651832Z Nested mountpoint 
+2026-03-09T06:09:30.2601504Z State: Starting, Action: CreatingContainer, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: Finished pulling container image and mounting volumes for fmp-mcp-adapter-74072. Allocatinng the rest of the container resources to finish container creation., DetailsLevel: INFO
+2026-03-09T06:09:30.2755593Z Creating container.
+2026-03-09T06:09:30.3239639Z Creating pipes for streaming container io.
+2026-03-09T06:09:30.3245203Z Creating stdout named pipe at /podr/container/pipe/35c739956c5f_fmp-mcp-adapter-74072/stdout_42bb64544b1540ccb538c31de13676e3.
+2026-03-09T06:09:30.3424456Z Successfully created stdout named pipe at: /podr/container/pipe/35c739956c5f_fmp-mcp-adapter-74072/stdout_42bb64544b1540ccb538c31de13676e3.
+2026-03-09T06:09:30.3930943Z Opening named pipe /podr/container/pipe/35c739956c5f_fmp-mcp-adapter-74072/stdout_42bb64544b1540ccb538c31de13676e3 for reading in non-blocking mode.
+2026-03-09T06:09:30.3936797Z Successfully opened named pipe: /podr/container/pipe/35c739956c5f_fmp-mcp-adapter-74072/stdout_42bb64544b1540ccb538c31de13676e3.
+2026-03-09T06:09:30.3964714Z Successfully removed non-blocking flag from /podr/container/pipe/35c739956c5f_fmp-mcp-adapter-74072/stdout_42bb64544b1540ccb538c31de13676e3.
+2026-03-09T06:09:30.4752241Z Creating stderr named pipe at /podr/container/pipe/35c739956c5f_fmp-mcp-adapter-74072/stderr_949d63006733462184618aa2a7cbf505.
+2026-03-09T06:09:30.4852160Z Successfully created stderr named pipe at: /podr/container/pipe/35c739956c5f_fmp-mcp-adapter-74072/stderr_949d63006733462184618aa2a7cbf505.
+2026-03-09T06:09:30.4943209Z Opening named pipe /podr/container/pipe/35c739956c5f_fmp-mcp-adapter-74072/stderr_949d63006733462184618aa2a7cbf505 for reading in non-blocking mode.
+2026-03-09T06:09:30.5252038Z Successfully opened named pipe: /podr/container/pipe/35c739956c5f_fmp-mcp-adapter-74072/stderr_949d63006733462184618aa2a7cbf505.
+2026-03-09T06:09:30.5325193Z Successfully removed non-blocking flag from /podr/container/pipe/35c739956c5f_fmp-mcp-adapter-74072/stderr_949d63006733462184618aa2a7cbf505.
+2026-03-09T06:09:30.5865459Z Creating container with image: appsvc/node:20-lts_20260115.4.tuxprod from registry: 10.1.0.5:13209 and fully qualified image name: 10.1.0.5:13209/appsvc/node:20-lts_20260115.4.tuxprod
+2026-03-09T06:09:33.5759553Z Starting container: 35c739956c5f_fmp-mcp-adapter-74072.
+2026-03-09T06:09:33.7992243Z Starting watchers and probes.
+2026-03-09T06:09:33.8101577Z Starting metrics collection.
+2026-03-09T06:09:33.8637020Z Container is running.
+2026-03-09T06:09:33.8675707Z State: Starting, Action: CreatingContainer, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: Container fmp-mcp-adapter-74072 successfully created and is running., DetailsLevel: INFO
+2026-03-09T06:09:34.3480758Z Container start method finished after 8537 ms.
+2026-03-09T06:09:34.4248960Z State: Starting, Action: InitiatingSiteWarmUpProbe, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: Container fmp-mcp-adapter-74072 successfully created and is running., DetailsLevel: INFO
+2026-03-09T06:09:34.4259671Z State: Starting, Action: WaitingForSiteWarmUpProbeSuccess, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: Pinging warmup path to ensure container is ready to receive requests., DetailsLevel: INFO
+2026-03-09T06:11:55.6512797Z Site startup probe succeeded after 141.1041173 seconds.
+2026-03-09T06:11:56.1020442Z State: Starting, Action: WarmUpProbeSucceeded, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: Site startup probe succeeded after 141.1041173 seconds., DetailsLevel: INFO
+2026-03-09T06:11:56.1921836Z State: Starting, Action: StartingAuthContainer, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: Site startup probe succeeded after 141.1041173 seconds., DetailsLevel: INFO
+2026-03-09T06:12:16.5384795Z Site is running with deployment version: 5f9123c2-8a5c-479a-a8ed-cd6d78f5688d
+2026-03-09T06:12:16.5998817Z Site started.
+2026-03-09T06:12:16.6085913Z State: Started, Action: None, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: Site started at 03/09/2026 06:12:16 (UTC), DetailsLevel: INFO
+2026-03-09T06:12:16.6259173Z Site is running with patch version NODE 20.20.0
+2026-03-09T06:12:37.1257171Z State: Stopping, Action: StoppingSite, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 04:37:21, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site started at 03/09/2026 04:49:34 (UTC), DetailsLevel: INFO
+2026-03-09T06:12:37.1447525Z State: Stopping, Action: StoppingSiteContainers, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 04:37:21, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site started at 03/09/2026 04:49:34 (UTC), DetailsLevel: INFO
+2026-03-09T06:12:37.1623572Z Container is terminating. Grace period: 5 seconds.
+2026-03-09T06:12:37.3608765Z Stop and delete container. Retry count = 0
+2026-03-09T06:12:37.4044713Z Stopping container: a11156b61cb0_fmp-mcp-adapter-74072.
+2026-03-09T06:12:43.2586262Z Deleting container: a11156b61cb0_fmp-mcp-adapter-74072. Retry count = 0
+2026-03-09T06:12:48.2410522Z Container spec TerminationMessagePolicy  path 
+2026-03-09T06:12:48.2588243Z Container is terminated. Total time elapsed: 11094 ms.
+2026-03-09T06:12:48.2692100Z Site: fmp-mcp-adapter-74072 stopped.
+2026-03-09T06:26:06.6461615Z State: Starting, Action: EstablishingSiteNetworks, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: , DetailsLevel: INFO
+2026-03-09T06:26:14.3887749Z State: Starting, Action: StartingSiteContainers, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: , DetailsLevel: INFO
+2026-03-09T06:26:14.3918951Z Container start method called.
+2026-03-09T06:26:14.4159868Z State: Starting, Action: PullingImage, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: Pulling image 10.1.0.4:13209/appsvc/node:20-lts_20260115.4.tuxprod for fmp-mcp-adapter-74072., DetailsLevel: INFO
+2026-03-09T06:26:14.4740707Z Establishing network.
+2026-03-09T06:26:14.4893135Z Pulling image: appsvc/node:20-lts_20260115.4.tuxprod.
+2026-03-09T06:26:15.0754036Z Container is starting.
+2026-03-09T06:26:15.0788241Z State: Starting, Action: MountingVolumes, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: Mounting volumes for fmp-mcp-adapter-74072., DetailsLevel: INFO
+2026-03-09T06:26:15.1207837Z Establishing user namespace if not established already.
+2026-03-09T06:26:15.1215905Z Establishing network if not established already.
+2026-03-09T06:26:15.1218353Z Mounting volumes.
+2026-03-09T06:26:15.1384775Z Nested mountpoint 
+2026-03-09T06:26:15.2813592Z Nested mountpoint volatile/logs
+2026-03-09T06:26:15.3472344Z Nested mountpoint 
+2026-03-09T06:26:15.6485354Z Nested mountpoint 
+2026-03-09T06:26:15.8125598Z Nested mountpoint 
+2026-03-09T06:26:17.2972280Z State: Starting, Action: CreatingContainer, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: Finished pulling container image and mounting volumes for fmp-mcp-adapter-74072. Allocatinng the rest of the container resources to finish container creation., DetailsLevel: INFO
+2026-03-09T06:26:17.2978480Z Creating container.
+2026-03-09T06:26:17.3655522Z Creating pipes for streaming container io.
+2026-03-09T06:26:17.3887176Z Creating stdout named pipe at /podr/container/pipe/4a7cfafdf120_fmp-mcp-adapter-74072/stdout_667a8eac27fe4fc2828fcfb98bfdff01.
+2026-03-09T06:26:17.4234184Z Successfully created stdout named pipe at: /podr/container/pipe/4a7cfafdf120_fmp-mcp-adapter-74072/stdout_667a8eac27fe4fc2828fcfb98bfdff01.
+2026-03-09T06:26:17.4384283Z Opening named pipe /podr/container/pipe/4a7cfafdf120_fmp-mcp-adapter-74072/stdout_667a8eac27fe4fc2828fcfb98bfdff01 for reading in non-blocking mode.
+2026-03-09T06:26:17.4402231Z Successfully opened named pipe: /podr/container/pipe/4a7cfafdf120_fmp-mcp-adapter-74072/stdout_667a8eac27fe4fc2828fcfb98bfdff01.
+2026-03-09T06:26:17.4484511Z Successfully removed non-blocking flag from /podr/container/pipe/4a7cfafdf120_fmp-mcp-adapter-74072/stdout_667a8eac27fe4fc2828fcfb98bfdff01.
+2026-03-09T06:26:17.4674582Z Creating stderr named pipe at /podr/container/pipe/4a7cfafdf120_fmp-mcp-adapter-74072/stderr_fed92a987ca848efa52a6d1e617b2c31.
+2026-03-09T06:26:17.4851491Z Successfully created stderr named pipe at: /podr/container/pipe/4a7cfafdf120_fmp-mcp-adapter-74072/stderr_fed92a987ca848efa52a6d1e617b2c31.
+2026-03-09T06:26:17.4954886Z Opening named pipe /podr/container/pipe/4a7cfafdf120_fmp-mcp-adapter-74072/stderr_fed92a987ca848efa52a6d1e617b2c31 for reading in non-blocking mode.
+2026-03-09T06:26:17.4973639Z Successfully opened named pipe: /podr/container/pipe/4a7cfafdf120_fmp-mcp-adapter-74072/stderr_fed92a987ca848efa52a6d1e617b2c31.
+2026-03-09T06:26:17.5041004Z Successfully removed non-blocking flag from /podr/container/pipe/4a7cfafdf120_fmp-mcp-adapter-74072/stderr_fed92a987ca848efa52a6d1e617b2c31.
+2026-03-09T06:26:17.5124063Z Creating container with image: appsvc/node:20-lts_20260115.4.tuxprod from registry: 10.1.0.4:13209 and fully qualified image name: 10.1.0.4:13209/appsvc/node:20-lts_20260115.4.tuxprod
+2026-03-09T06:26:20.0714411Z Starting container: 4a7cfafdf120_fmp-mcp-adapter-74072.
+2026-03-09T06:26:20.5008730Z Starting watchers and probes.
+2026-03-09T06:26:20.5772145Z Starting metrics collection.
+2026-03-09T06:26:20.6108852Z Container is running.
+2026-03-09T06:26:20.6180991Z State: Starting, Action: CreatingContainer, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: Container fmp-mcp-adapter-74072 successfully created and is running., DetailsLevel: INFO
+2026-03-09T06:26:21.3798065Z Container start method finished after 6854 ms.
+2026-03-09T06:26:21.4583341Z State: Starting, Action: InitiatingSiteWarmUpProbe, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: Container fmp-mcp-adapter-74072 successfully created and is running., DetailsLevel: INFO
+2026-03-09T06:26:21.4585889Z State: Starting, Action: WaitingForSiteWarmUpProbeSuccess, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: Pinging warmup path to ensure container is ready to receive requests., DetailsLevel: INFO
+2026-03-09T06:27:15.6232487Z Site startup probe failed after 53.9756454 seconds.
+2026-03-09T06:27:17.7123825Z State: Starting, Action: WaitingForSiteWarmUpProbeSuccess, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 06:27:17, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Pinging warmup path to ensure container is ready to receive requests., DetailsLevel: ERR
+2026-03-09T06:27:18.0458587Z Failed to start site. Revert by stopping site.
+2026-03-09T06:27:18.0733600Z State: Stopping, Action: StoppingSite, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 06:27:17, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Pinging warmup path to ensure container is ready to receive requests., DetailsLevel: ERR
+2026-03-09T06:27:18.1030454Z State: Stopping, Action: StoppingSiteContainers, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 06:27:17, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Pinging warmup path to ensure container is ready to receive requests., DetailsLevel: ERR
+2026-03-09T06:27:18.1033827Z Container is terminating. Grace period: 5 seconds.
+2026-03-09T06:27:18.5053450Z Stop and delete container. Retry count = 0
+2026-03-09T06:27:18.5103600Z Stopping container: 4a7cfafdf120_fmp-mcp-adapter-74072.
+2026-03-09T06:27:24.8946789Z Deleting container: 4a7cfafdf120_fmp-mcp-adapter-74072. Retry count = 0
+2026-03-09T06:27:26.0842042Z Container spec TerminationMessagePolicy  path 
+2026-03-09T06:27:26.1081929Z Container is terminated. Total time elapsed: 8003 ms.
+2026-03-09T06:27:26.1196981Z Site container: fmp-mcp-adapter-74072 terminated during site startup.
+2026-03-09T06:27:26.1213701Z State: Stopping, Action: CancellingStartup, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 06:27:17, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site container: fmp-mcp-adapter-74072 terminated during site startup. Cancelling site startup., DetailsLevel: ERR
+2026-03-09T06:27:26.1320616Z Site: fmp-mcp-adapter-74072 stopped.
+2026-03-09T06:27:54.7944002Z State: Stopping, Action: StoppingSite, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 04:37:21, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site started at 03/09/2026 06:12:16 (UTC), DetailsLevel: INFO
+2026-03-09T06:27:54.8348046Z State: Stopping, Action: StoppingSiteContainers, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 04:37:21, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site started at 03/09/2026 06:12:16 (UTC), DetailsLevel: INFO
+2026-03-09T06:27:54.8816970Z Container is terminating. Grace period: 5 seconds.
+2026-03-09T06:27:55.1073164Z Stop and delete container. Retry count = 0
+2026-03-09T06:27:55.1354625Z Stopping container: 35c739956c5f_fmp-mcp-adapter-74072.
+2026-03-09T06:28:03.0252206Z Deleting container: 35c739956c5f_fmp-mcp-adapter-74072. Retry count = 0
+2026-03-09T06:28:07.7245640Z Container spec TerminationMessagePolicy  path 
+2026-03-09T06:28:07.7398661Z Container is terminated. Total time elapsed: 12851 ms.
+2026-03-09T06:28:07.7433552Z Site: fmp-mcp-adapter-74072 stopped.
+2026-03-09T06:29:56.6730524Z State: Starting, Action: EstablishingSiteNetworks, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 06:27:17, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site stopped at 03/09/2026 06:27:30 (UTC), DetailsLevel: ERR
+2026-03-09T06:30:01.8860342Z State: Starting, Action: StartingSiteContainers, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 06:27:17, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site stopped at 03/09/2026 06:27:30 (UTC), DetailsLevel: ERR
+2026-03-09T06:30:01.8862402Z Container start method called.
+2026-03-09T06:30:01.8863044Z State: Starting, Action: PullingImage, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 06:27:17, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Pulling image 10.1.0.4:13209/appsvc/node:20-lts_20260115.4.tuxprod for fmp-mcp-adapter-74072., DetailsLevel: INFO
+2026-03-09T06:30:01.8864205Z Establishing network.
+2026-03-09T06:30:01.8865530Z Pulling image: appsvc/node:20-lts_20260115.4.tuxprod.
+2026-03-09T06:30:03.3583856Z Container is starting.
+2026-03-09T06:30:03.4346880Z State: Starting, Action: MountingVolumes, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 06:27:17, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Mounting volumes for fmp-mcp-adapter-74072., DetailsLevel: INFO
+2026-03-09T06:30:03.4499629Z Establishing user namespace if not established already.
+2026-03-09T06:30:03.4502114Z Establishing network if not established already.
+2026-03-09T06:30:03.4503683Z Mounting volumes.
+2026-03-09T06:30:03.4505609Z Nested mountpoint 
+2026-03-09T06:30:03.4954064Z Nested mountpoint volatile/logs
+2026-03-09T06:30:03.6979031Z Nested mountpoint 
+2026-03-09T06:30:03.8748787Z Nested mountpoint 
+2026-03-09T06:30:03.9429103Z Nested mountpoint 
+2026-03-09T06:30:10.3994971Z State: Starting, Action: CreatingContainer, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 06:27:17, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Finished pulling container image and mounting volumes for fmp-mcp-adapter-74072. Allocatinng the rest of the container resources to finish container creation., DetailsLevel: INFO
+2026-03-09T06:30:10.4000343Z Creating container.
+2026-03-09T06:30:10.4002278Z Creating pipes for streaming container io.
+2026-03-09T06:30:10.4003551Z Creating stdout named pipe at /podr/container/pipe/4e1f98237c03_fmp-mcp-adapter-74072/stdout_9521cac4174d4d1db4a89c83fc0d3946.
+2026-03-09T06:30:10.4005798Z Successfully created stdout named pipe at: /podr/container/pipe/4e1f98237c03_fmp-mcp-adapter-74072/stdout_9521cac4174d4d1db4a89c83fc0d3946.
+2026-03-09T06:30:10.4007387Z Opening named pipe /podr/container/pipe/4e1f98237c03_fmp-mcp-adapter-74072/stdout_9521cac4174d4d1db4a89c83fc0d3946 for reading in non-blocking mode.
+2026-03-09T06:30:10.4657518Z Successfully opened named pipe: /podr/container/pipe/4e1f98237c03_fmp-mcp-adapter-74072/stdout_9521cac4174d4d1db4a89c83fc0d3946.
+2026-03-09T06:30:10.4972797Z Successfully removed non-blocking flag from /podr/container/pipe/4e1f98237c03_fmp-mcp-adapter-74072/stdout_9521cac4174d4d1db4a89c83fc0d3946.
+2026-03-09T06:30:10.4978885Z Creating stderr named pipe at /podr/container/pipe/4e1f98237c03_fmp-mcp-adapter-74072/stderr_4602aeb0390442eaabf94499d334b1c6.
+2026-03-09T06:30:10.5827464Z Successfully created stderr named pipe at: /podr/container/pipe/4e1f98237c03_fmp-mcp-adapter-74072/stderr_4602aeb0390442eaabf94499d334b1c6.
+2026-03-09T06:30:10.5834954Z Opening named pipe /podr/container/pipe/4e1f98237c03_fmp-mcp-adapter-74072/stderr_4602aeb0390442eaabf94499d334b1c6 for reading in non-blocking mode.
+2026-03-09T06:30:10.6519263Z Successfully opened named pipe: /podr/container/pipe/4e1f98237c03_fmp-mcp-adapter-74072/stderr_4602aeb0390442eaabf94499d334b1c6.
+2026-03-09T06:30:10.6536063Z Successfully removed non-blocking flag from /podr/container/pipe/4e1f98237c03_fmp-mcp-adapter-74072/stderr_4602aeb0390442eaabf94499d334b1c6.
+2026-03-09T06:30:10.6547727Z Creating container with image: appsvc/node:20-lts_20260115.4.tuxprod from registry: 10.1.0.4:13209 and fully qualified image name: 10.1.0.4:13209/appsvc/node:20-lts_20260115.4.tuxprod
+2026-03-09T06:30:15.0549807Z Starting container: 4e1f98237c03_fmp-mcp-adapter-74072.
+2026-03-09T06:30:15.7491076Z Starting watchers and probes.
+2026-03-09T06:30:15.7736958Z Starting metrics collection.
+2026-03-09T06:30:15.7739932Z Container is running.
+2026-03-09T06:30:15.7741497Z State: Starting, Action: CreatingContainer, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 06:27:17, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Container fmp-mcp-adapter-74072 successfully created and is running., DetailsLevel: INFO
+2026-03-09T06:30:16.6580573Z Container start method finished after 14765 ms.
+2026-03-09T06:30:16.6929102Z State: Starting, Action: InitiatingSiteWarmUpProbe, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 06:27:17, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Container fmp-mcp-adapter-74072 successfully created and is running., DetailsLevel: INFO
+2026-03-09T06:30:16.6929787Z State: Starting, Action: WaitingForSiteWarmUpProbeSuccess, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 06:27:17, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Pinging warmup path to ensure container is ready to receive requests., DetailsLevel: INFO
+2026-03-09T06:32:32.3196699Z Site startup probe succeeded after 135.6199486 seconds.
+2026-03-09T06:32:33.4061445Z State: Starting, Action: WarmUpProbeSucceeded, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 06:27:17, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site startup probe succeeded after 135.6199486 seconds., DetailsLevel: INFO
+2026-03-09T06:32:33.6269206Z State: Starting, Action: StartingAuthContainer, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 06:27:17, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site startup probe succeeded after 135.6199486 seconds., DetailsLevel: INFO
+2026-03-09T06:32:54.5102991Z Site is running with deployment version: 5f9123c2-8a5c-479a-a8ed-cd6d78f5688d
+2026-03-09T06:32:54.5764742Z Site started.
+2026-03-09T06:32:54.5952608Z State: Started, Action: None, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 06:27:17, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site started at 03/09/2026 06:32:54 (UTC), DetailsLevel: INFO
+2026-03-09T06:32:54.7479185Z Site is running with patch version NODE 20.20.0
+2026-03-09T07:08:29.5800199Z State: Starting, Action: EstablishingSiteNetworks, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: , DetailsLevel: INFO
+2026-03-09T07:08:36.7999663Z State: Starting, Action: StartingSiteContainers, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: , DetailsLevel: INFO
+2026-03-09T07:08:36.8450906Z Container start method called.
+2026-03-09T07:08:36.8888583Z State: Starting, Action: PullingImage, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: Pulling image 10.1.0.5:13209/appsvc/node:20-lts_20260115.4.tuxprod for fmp-mcp-adapter-74072., DetailsLevel: INFO
+2026-03-09T07:08:36.8899533Z Establishing network.
+2026-03-09T07:08:36.8949562Z Pulling image: appsvc/node:20-lts_20260115.4.tuxprod.
+2026-03-09T07:08:37.6319567Z Container is starting.
+2026-03-09T07:08:37.6321473Z State: Starting, Action: MountingVolumes, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: Mounting volumes for fmp-mcp-adapter-74072., DetailsLevel: INFO
+2026-03-09T07:08:37.6575536Z Establishing user namespace if not established already.
+2026-03-09T07:08:37.6598020Z Establishing network if not established already.
+2026-03-09T07:08:37.6599796Z Mounting volumes.
+2026-03-09T07:08:37.6775102Z Nested mountpoint 
+2026-03-09T07:08:37.7697920Z Nested mountpoint volatile/logs
+2026-03-09T07:08:38.2395043Z Nested mountpoint 
+2026-03-09T07:08:38.3129930Z Nested mountpoint 
+2026-03-09T07:08:38.3392350Z Nested mountpoint 
+2026-03-09T07:08:39.6406147Z State: Starting, Action: CreatingContainer, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: Finished pulling container image and mounting volumes for fmp-mcp-adapter-74072. Allocatinng the rest of the container resources to finish container creation., DetailsLevel: INFO
+2026-03-09T07:08:39.6477907Z Creating container.
+2026-03-09T07:08:39.6574244Z Creating pipes for streaming container io.
+2026-03-09T07:08:39.6688315Z Creating stdout named pipe at /podr/container/pipe/718b2927cf64_fmp-mcp-adapter-74072/stdout_f45b6a9688f24a2e926e0e01957ef8db.
+2026-03-09T07:08:39.6708521Z Successfully created stdout named pipe at: /podr/container/pipe/718b2927cf64_fmp-mcp-adapter-74072/stdout_f45b6a9688f24a2e926e0e01957ef8db.
+2026-03-09T07:08:39.6710597Z Opening named pipe /podr/container/pipe/718b2927cf64_fmp-mcp-adapter-74072/stdout_f45b6a9688f24a2e926e0e01957ef8db for reading in non-blocking mode.
+2026-03-09T07:08:39.6942242Z Successfully opened named pipe: /podr/container/pipe/718b2927cf64_fmp-mcp-adapter-74072/stdout_f45b6a9688f24a2e926e0e01957ef8db.
+2026-03-09T07:08:39.6956906Z Successfully removed non-blocking flag from /podr/container/pipe/718b2927cf64_fmp-mcp-adapter-74072/stdout_f45b6a9688f24a2e926e0e01957ef8db.
+2026-03-09T07:08:39.7055154Z Creating stderr named pipe at /podr/container/pipe/718b2927cf64_fmp-mcp-adapter-74072/stderr_9a985fc684d24a84aa345871c76da83d.
+2026-03-09T07:08:39.7073187Z Successfully created stderr named pipe at: /podr/container/pipe/718b2927cf64_fmp-mcp-adapter-74072/stderr_9a985fc684d24a84aa345871c76da83d.
+2026-03-09T07:08:39.7156809Z Opening named pipe /podr/container/pipe/718b2927cf64_fmp-mcp-adapter-74072/stderr_9a985fc684d24a84aa345871c76da83d for reading in non-blocking mode.
+2026-03-09T07:08:39.7177708Z Successfully opened named pipe: /podr/container/pipe/718b2927cf64_fmp-mcp-adapter-74072/stderr_9a985fc684d24a84aa345871c76da83d.
+2026-03-09T07:08:39.7259380Z Successfully removed non-blocking flag from /podr/container/pipe/718b2927cf64_fmp-mcp-adapter-74072/stderr_9a985fc684d24a84aa345871c76da83d.
+2026-03-09T07:08:39.7465176Z Creating container with image: appsvc/node:20-lts_20260115.4.tuxprod from registry: 10.1.0.5:13209 and fully qualified image name: 10.1.0.5:13209/appsvc/node:20-lts_20260115.4.tuxprod
+2026-03-09T07:08:41.8933828Z Starting container: 718b2927cf64_fmp-mcp-adapter-74072.
+2026-03-09T07:08:42.2919902Z Starting watchers and probes.
+2026-03-09T07:08:42.3909787Z Starting metrics collection.
+2026-03-09T07:08:42.4628802Z Container is running.
+2026-03-09T07:08:42.4752646Z State: Starting, Action: CreatingContainer, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: Container fmp-mcp-adapter-74072 successfully created and is running., DetailsLevel: INFO
+2026-03-09T07:08:43.0301909Z Container start method finished after 6184 ms.
+2026-03-09T07:08:43.0624188Z State: Starting, Action: InitiatingSiteWarmUpProbe, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: Container fmp-mcp-adapter-74072 successfully created and is running., DetailsLevel: INFO
+2026-03-09T07:08:43.0625812Z State: Starting, Action: WaitingForSiteWarmUpProbeSuccess, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: Pinging warmup path to ensure container is ready to receive requests., DetailsLevel: INFO
+2026-03-09T07:10:49.6316898Z Site startup probe succeeded after 126.4837977 seconds.
+2026-03-09T07:10:51.9871679Z State: Starting, Action: WarmUpProbeSucceeded, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: Site startup probe succeeded after 126.4837977 seconds., DetailsLevel: INFO
+2026-03-09T07:10:52.9165415Z State: Starting, Action: StartingAuthContainer, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: Site startup probe succeeded after 126.4837977 seconds., DetailsLevel: INFO
+2026-03-09T07:11:18.1239218Z Site is running with deployment version: 5f9123c2-8a5c-479a-a8ed-cd6d78f5688d
+2026-03-09T07:11:18.1497887Z Site started.
+2026-03-09T07:11:18.1570426Z State: Started, Action: None, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: Site started at 03/09/2026 07:11:18 (UTC), DetailsLevel: INFO
+2026-03-09T07:11:18.1888262Z Site is running with patch version NODE 20.20.0
+2026-03-09T07:11:38.6237314Z State: Stopping, Action: StoppingSite, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 06:27:17, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site started at 03/09/2026 06:32:54 (UTC), DetailsLevel: INFO
+2026-03-09T07:11:38.6957236Z State: Stopping, Action: StoppingSiteContainers, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 06:27:17, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site started at 03/09/2026 06:32:54 (UTC), DetailsLevel: INFO
+2026-03-09T07:11:38.7035269Z Container is terminating. Grace period: 5 seconds.
+2026-03-09T07:11:38.9313527Z Stop and delete container. Retry count = 0
+2026-03-09T07:11:38.9469332Z Stopping container: 4e1f98237c03_fmp-mcp-adapter-74072.
+2026-03-09T07:11:45.1032963Z Deleting container: 4e1f98237c03_fmp-mcp-adapter-74072. Retry count = 0
+2026-03-09T07:11:49.9750029Z Container spec TerminationMessagePolicy  path 
+2026-03-09T07:11:49.9870298Z Container is terminated. Total time elapsed: 11282 ms.
+2026-03-09T07:11:50.0229707Z Site: fmp-mcp-adapter-74072 stopped.
+2026-03-09T09:21:07.9390723Z State: Starting, Action: EstablishingSiteNetworks, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: , DetailsLevel: INFO
+2026-03-09T09:21:18.3074852Z State: Starting, Action: StartingSiteContainers, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: , DetailsLevel: INFO
+2026-03-09T09:21:18.3269236Z Container start method called.
+2026-03-09T09:21:18.3352125Z State: Starting, Action: PullingImage, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: Pulling image 10.1.0.4:13209/appsvc/node:20-lts_20260115.4.tuxprod for fmp-mcp-adapter-74072., DetailsLevel: INFO
+2026-03-09T09:21:18.3523778Z Establishing network.
+2026-03-09T09:21:18.3715906Z Pulling image: appsvc/node:20-lts_20260115.4.tuxprod.
+2026-03-09T09:21:20.2222645Z Container is starting.
+2026-03-09T09:21:20.2382388Z State: Starting, Action: MountingVolumes, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: Mounting volumes for fmp-mcp-adapter-74072., DetailsLevel: INFO
+2026-03-09T09:21:20.2386114Z Establishing user namespace if not established already.
+2026-03-09T09:21:20.2388172Z Establishing network if not established already.
+2026-03-09T09:21:20.2390045Z Mounting volumes.
+2026-03-09T09:21:20.2392346Z Nested mountpoint 
+2026-03-09T09:21:20.4154465Z Nested mountpoint volatile/logs
+2026-03-09T09:21:20.4534508Z Nested mountpoint 
+2026-03-09T09:21:20.5237434Z Nested mountpoint 
+2026-03-09T09:21:20.5429680Z Nested mountpoint 
+2026-03-09T09:21:26.3664193Z State: Starting, Action: CreatingContainer, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: Finished pulling container image and mounting volumes for fmp-mcp-adapter-74072. Allocatinng the rest of the container resources to finish container creation., DetailsLevel: INFO
+2026-03-09T09:21:26.3927618Z Creating container.
+2026-03-09T09:21:26.4041255Z Creating pipes for streaming container io.
+2026-03-09T09:21:26.4120066Z Creating stdout named pipe at /podr/container/pipe/40450fc2c5a0_fmp-mcp-adapter-74072/stdout_425dbb5c17f748c6ba4e8f62c19d38ef.
+2026-03-09T09:21:26.4234665Z Successfully created stdout named pipe at: /podr/container/pipe/40450fc2c5a0_fmp-mcp-adapter-74072/stdout_425dbb5c17f748c6ba4e8f62c19d38ef.
+2026-03-09T09:21:26.4238195Z Opening named pipe /podr/container/pipe/40450fc2c5a0_fmp-mcp-adapter-74072/stdout_425dbb5c17f748c6ba4e8f62c19d38ef for reading in non-blocking mode.
+2026-03-09T09:21:26.4240826Z Successfully opened named pipe: /podr/container/pipe/40450fc2c5a0_fmp-mcp-adapter-74072/stdout_425dbb5c17f748c6ba4e8f62c19d38ef.
+2026-03-09T09:21:26.4242573Z Successfully removed non-blocking flag from /podr/container/pipe/40450fc2c5a0_fmp-mcp-adapter-74072/stdout_425dbb5c17f748c6ba4e8f62c19d38ef.
+2026-03-09T09:21:26.4346328Z Creating stderr named pipe at /podr/container/pipe/40450fc2c5a0_fmp-mcp-adapter-74072/stderr_24af60a265e94ed6a3d8261f41bd4a33.
+2026-03-09T09:21:26.4622670Z Successfully created stderr named pipe at: /podr/container/pipe/40450fc2c5a0_fmp-mcp-adapter-74072/stderr_24af60a265e94ed6a3d8261f41bd4a33.
+2026-03-09T09:21:26.4626088Z Opening named pipe /podr/container/pipe/40450fc2c5a0_fmp-mcp-adapter-74072/stderr_24af60a265e94ed6a3d8261f41bd4a33 for reading in non-blocking mode.
+2026-03-09T09:21:26.4627600Z Successfully opened named pipe: /podr/container/pipe/40450fc2c5a0_fmp-mcp-adapter-74072/stderr_24af60a265e94ed6a3d8261f41bd4a33.
+2026-03-09T09:21:26.4628616Z Successfully removed non-blocking flag from /podr/container/pipe/40450fc2c5a0_fmp-mcp-adapter-74072/stderr_24af60a265e94ed6a3d8261f41bd4a33.
+2026-03-09T09:21:26.4839352Z Creating container with image: appsvc/node:20-lts_20260115.4.tuxprod from registry: 10.1.0.4:13209 and fully qualified image name: 10.1.0.4:13209/appsvc/node:20-lts_20260115.4.tuxprod
+2026-03-09T09:21:29.7417142Z Starting container: 40450fc2c5a0_fmp-mcp-adapter-74072.
+2026-03-09T09:21:30.5100974Z Starting watchers and probes.
+2026-03-09T09:21:30.5419635Z Starting metrics collection.
+2026-03-09T09:21:30.5735728Z Container is running.
+2026-03-09T09:21:30.5806354Z State: Starting, Action: CreatingContainer, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: Container fmp-mcp-adapter-74072 successfully created and is running., DetailsLevel: INFO
+2026-03-09T09:21:31.4818139Z Container start method finished after 13146 ms.
+2026-03-09T09:21:31.4894543Z State: Starting, Action: InitiatingSiteWarmUpProbe, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: Container fmp-mcp-adapter-74072 successfully created and is running., DetailsLevel: INFO
+2026-03-09T09:21:31.4895450Z State: Starting, Action: WaitingForSiteWarmUpProbeSuccess, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: Pinging warmup path to ensure container is ready to receive requests., DetailsLevel: INFO
+2026-03-09T09:25:21.7859890Z Site startup probe failed after 230.0750831 seconds.
+2026-03-09T09:25:23.1954973Z State: Starting, Action: WaitingForSiteWarmUpProbeSuccess, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 09:25:23, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Pinging warmup path to ensure container is ready to receive requests., DetailsLevel: ERR
+2026-03-09T09:25:23.3420859Z Failed to start site. Revert by stopping site.
+2026-03-09T09:25:23.3992051Z State: Stopping, Action: StoppingSite, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 09:25:23, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Pinging warmup path to ensure container is ready to receive requests., DetailsLevel: ERR
+2026-03-09T09:25:23.4099156Z State: Stopping, Action: StoppingSiteContainers, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 09:25:23, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Pinging warmup path to ensure container is ready to receive requests., DetailsLevel: ERR
+2026-03-09T09:25:23.4102345Z Container is terminating. Grace period: 5 seconds.
+2026-03-09T09:25:23.4772470Z Stop and delete container. Retry count = 0
+2026-03-09T09:25:23.4990336Z Stopping container: 40450fc2c5a0_fmp-mcp-adapter-74072.
+2026-03-09T09:25:29.6487164Z Deleting container: 40450fc2c5a0_fmp-mcp-adapter-74072. Retry count = 0
+2026-03-09T09:25:32.1148342Z Container spec TerminationMessagePolicy  path 
+2026-03-09T09:25:32.1177494Z Container is terminated. Total time elapsed: 8707 ms.
+2026-03-09T09:25:32.1272351Z Site container: fmp-mcp-adapter-74072 terminated during site startup.
+2026-03-09T09:25:32.1459053Z State: Stopping, Action: CancellingStartup, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 09:25:23, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site container: fmp-mcp-adapter-74072 terminated during site startup. Cancelling site startup., DetailsLevel: ERR
+2026-03-09T09:25:32.1651701Z Site: fmp-mcp-adapter-74072 stopped.
+2026-03-09T09:25:56.3874185Z State: Stopping, Action: StoppingSite, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 06:27:17, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site started at 03/09/2026 07:11:18 (UTC), DetailsLevel: INFO
+2026-03-09T09:25:56.4155501Z State: Stopping, Action: StoppingSiteContainers, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 06:27:17, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site started at 03/09/2026 07:11:18 (UTC), DetailsLevel: INFO
+2026-03-09T09:25:56.4260095Z Container is terminating. Grace period: 5 seconds.
+2026-03-09T09:25:56.4448678Z Stop and delete container. Retry count = 0
+2026-03-09T09:25:56.4455220Z Stopping container: 718b2927cf64_fmp-mcp-adapter-74072.
+2026-03-09T09:26:02.0568207Z Deleting container: 718b2927cf64_fmp-mcp-adapter-74072. Retry count = 0
+2026-03-09T09:26:06.3235125Z Container spec TerminationMessagePolicy  path 
+2026-03-09T09:26:06.3242089Z Container is terminated. Total time elapsed: 9897 ms.
+2026-03-09T09:26:06.3243754Z Site: fmp-mcp-adapter-74072 stopped.
+2026-03-09T09:25:32.2114551Z State: Stopping, Action: UnmountingVolumes, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 09:25:23, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site container: fmp-mcp-adapter-74072 terminated during site startup. Cancelling site startup., DetailsLevel: ERR
+2026-03-09T09:25:34.5761600Z State: Stopping, Action: StoppingSiteNetworks, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 09:25:23, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site container: fmp-mcp-adapter-74072 terminated during site startup. Cancelling site startup., DetailsLevel: ERR
+2026-03-09T09:25:36.0004563Z State: Stopped, Action: None, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 09:25:23, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site stopped at 03/09/2026 09:25:35 (UTC), DetailsLevel: ERR
+2026-03-09T09:25:36.0397071Z State: Stopped, Action: None, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 09:25:23, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site stopped at 03/09/2026 09:25:35 (UTC), DetailsLevel: ERR
+2026-03-09T09:35:29.8461790Z State: Starting, Action: EstablishingSiteNetworks, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 09:25:23, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site stopped at 03/09/2026 09:25:35 (UTC), DetailsLevel: ERR
+2026-03-09T09:35:35.6191865Z State: Starting, Action: StartingSiteContainers, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 09:25:23, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site stopped at 03/09/2026 09:25:35 (UTC), DetailsLevel: ERR
+2026-03-09T09:35:35.6194438Z Container start method called.
+2026-03-09T09:35:35.6195288Z State: Starting, Action: PullingImage, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 09:25:23, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Pulling image 10.1.0.4:13209/appsvc/node:20-lts_20260115.4.tuxprod for fmp-mcp-adapter-74072., DetailsLevel: INFO
+2026-03-09T09:35:35.6197098Z Establishing network.
+2026-03-09T09:35:35.6199171Z Pulling image: appsvc/node:20-lts_20260115.4.tuxprod.
+2026-03-09T09:35:36.1078410Z Container is starting.
+2026-03-09T09:35:36.1089190Z State: Starting, Action: MountingVolumes, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 09:25:23, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Mounting volumes for fmp-mcp-adapter-74072., DetailsLevel: INFO
+2026-03-09T09:35:36.1092982Z Establishing user namespace if not established already.
+2026-03-09T09:35:36.1186669Z Establishing network if not established already.
+2026-03-09T09:35:36.1273229Z Mounting volumes.
+2026-03-09T09:35:36.1278366Z Nested mountpoint 
+2026-03-09T09:35:36.2217795Z Nested mountpoint volatile/logs
+2026-03-09T09:35:36.2414256Z Nested mountpoint 
+2026-03-09T09:35:36.2507656Z Nested mountpoint 
+2026-03-09T09:35:36.4135283Z Nested mountpoint 
+2026-03-09T09:35:38.0199256Z State: Starting, Action: CreatingContainer, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 09:25:23, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Finished pulling container image and mounting volumes for fmp-mcp-adapter-74072. Allocatinng the rest of the container resources to finish container creation., DetailsLevel: INFO
+2026-03-09T09:35:38.0201524Z Creating container.
+2026-03-09T09:35:38.0203224Z Creating pipes for streaming container io.
+2026-03-09T09:35:38.0204926Z Creating stdout named pipe at /podr/container/pipe/3d8c5a4debc1_fmp-mcp-adapter-74072/stdout_91fdcf1338ed448986fed3eb82e29b18.
+2026-03-09T09:35:38.1152560Z Successfully created stdout named pipe at: /podr/container/pipe/3d8c5a4debc1_fmp-mcp-adapter-74072/stdout_91fdcf1338ed448986fed3eb82e29b18.
+2026-03-09T09:35:38.1614122Z Opening named pipe /podr/container/pipe/3d8c5a4debc1_fmp-mcp-adapter-74072/stdout_91fdcf1338ed448986fed3eb82e29b18 for reading in non-blocking mode.
+2026-03-09T09:35:38.1894335Z Successfully opened named pipe: /podr/container/pipe/3d8c5a4debc1_fmp-mcp-adapter-74072/stdout_91fdcf1338ed448986fed3eb82e29b18.
+2026-03-09T09:35:38.1899055Z Successfully removed non-blocking flag from /podr/container/pipe/3d8c5a4debc1_fmp-mcp-adapter-74072/stdout_91fdcf1338ed448986fed3eb82e29b18.
+2026-03-09T09:35:38.2063268Z Creating stderr named pipe at /podr/container/pipe/3d8c5a4debc1_fmp-mcp-adapter-74072/stderr_6d72595afad14f659bfc14ba6ca8c28d.
+2026-03-09T09:35:38.2065453Z Successfully created stderr named pipe at: /podr/container/pipe/3d8c5a4debc1_fmp-mcp-adapter-74072/stderr_6d72595afad14f659bfc14ba6ca8c28d.
+2026-03-09T09:35:38.2069212Z Opening named pipe /podr/container/pipe/3d8c5a4debc1_fmp-mcp-adapter-74072/stderr_6d72595afad14f659bfc14ba6ca8c28d for reading in non-blocking mode.
+2026-03-09T09:35:38.2072695Z Successfully opened named pipe: /podr/container/pipe/3d8c5a4debc1_fmp-mcp-adapter-74072/stderr_6d72595afad14f659bfc14ba6ca8c28d.
+2026-03-09T09:35:38.2255831Z Successfully removed non-blocking flag from /podr/container/pipe/3d8c5a4debc1_fmp-mcp-adapter-74072/stderr_6d72595afad14f659bfc14ba6ca8c28d.
+2026-03-09T09:35:38.2438036Z Creating container with image: appsvc/node:20-lts_20260115.4.tuxprod from registry: 10.1.0.4:13209 and fully qualified image name: 10.1.0.4:13209/appsvc/node:20-lts_20260115.4.tuxprod
+2026-03-09T09:35:39.7381309Z Starting container: 3d8c5a4debc1_fmp-mcp-adapter-74072.
+2026-03-09T09:35:39.9703654Z Starting watchers and probes.
+2026-03-09T09:35:39.9709126Z Starting metrics collection.
+2026-03-09T09:35:39.9711346Z Container is running.
+2026-03-09T09:35:39.9712624Z State: Starting, Action: CreatingContainer, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 09:25:23, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Container fmp-mcp-adapter-74072 successfully created and is running., DetailsLevel: INFO
+2026-03-09T09:35:40.3414127Z Container start method finished after 4721 ms.
+2026-03-09T09:35:40.3417207Z State: Starting, Action: InitiatingSiteWarmUpProbe, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 09:25:23, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Container fmp-mcp-adapter-74072 successfully created and is running., DetailsLevel: INFO
+2026-03-09T09:35:40.3417653Z State: Starting, Action: WaitingForSiteWarmUpProbeSuccess, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 09:25:23, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Pinging warmup path to ensure container is ready to receive requests., DetailsLevel: INFO
+2026-03-09T09:37:40.5695931Z Site startup probe succeeded after 120.2263368 seconds.
+2026-03-09T09:37:41.4423153Z State: Starting, Action: WarmUpProbeSucceeded, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 09:25:23, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site startup probe succeeded after 120.2263368 seconds., DetailsLevel: INFO
+2026-03-09T09:37:41.6328459Z State: Starting, Action: StartingAuthContainer, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 09:25:23, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site startup probe succeeded after 120.2263368 seconds., DetailsLevel: INFO
+2026-03-09T09:38:01.8827520Z Site is running with deployment version: 5f9123c2-8a5c-479a-a8ed-cd6d78f5688d
+2026-03-09T09:38:01.8992060Z Site started.
+2026-03-09T09:38:01.8997030Z State: Started, Action: None, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 09:25:23, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site started at 03/09/2026 09:38:01 (UTC), DetailsLevel: INFO
+2026-03-09T09:38:01.9582145Z Site is running with patch version NODE 20.20.0
+2026-03-09T10:13:38.7377908Z State: Starting, Action: EstablishingSiteNetworks, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: , DetailsLevel: INFO
+2026-03-09T10:13:51.5980388Z State: Starting, Action: StartingSiteContainers, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: , DetailsLevel: INFO
+2026-03-09T10:13:51.6274214Z Container start method called.
+2026-03-09T10:13:51.6299899Z State: Starting, Action: PullingImage, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: Pulling image 10.1.0.5:13209/appsvc/node:20-lts_20260115.4.tuxprod for fmp-mcp-adapter-74072., DetailsLevel: INFO
+2026-03-09T10:13:51.6303940Z Establishing network.
+2026-03-09T10:13:51.6306213Z Pulling image: appsvc/node:20-lts_20260115.4.tuxprod.
+2026-03-09T10:13:52.6311576Z Container is starting.
+2026-03-09T10:13:52.6313040Z State: Starting, Action: MountingVolumes, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: Mounting volumes for fmp-mcp-adapter-74072., DetailsLevel: INFO
+2026-03-09T10:13:52.6315068Z Establishing user namespace if not established already.
+2026-03-09T10:13:52.6316703Z Establishing network if not established already.
+2026-03-09T10:13:52.6318564Z Mounting volumes.
+2026-03-09T10:13:52.6320853Z Nested mountpoint 
+2026-03-09T10:13:52.6789691Z Nested mountpoint volatile/logs
+2026-03-09T10:13:52.9299111Z Nested mountpoint 
+2026-03-09T10:13:53.0626765Z Nested mountpoint 
+2026-03-09T10:13:53.1002220Z Nested mountpoint 
+2026-03-09T10:13:55.3699266Z State: Starting, Action: CreatingContainer, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: Finished pulling container image and mounting volumes for fmp-mcp-adapter-74072. Allocatinng the rest of the container resources to finish container creation., DetailsLevel: INFO
+2026-03-09T10:13:55.3701393Z Creating container.
+2026-03-09T10:13:55.7766222Z Creating pipes for streaming container io.
+2026-03-09T10:13:55.7777137Z Creating stdout named pipe at /podr/container/pipe/efbe5aa00a89_fmp-mcp-adapter-74072/stdout_80ae8ff73d7d43f2a929b36088e3bcda.
+2026-03-09T10:13:55.8092697Z Successfully created stdout named pipe at: /podr/container/pipe/efbe5aa00a89_fmp-mcp-adapter-74072/stdout_80ae8ff73d7d43f2a929b36088e3bcda.
+2026-03-09T10:13:55.8175519Z Opening named pipe /podr/container/pipe/efbe5aa00a89_fmp-mcp-adapter-74072/stdout_80ae8ff73d7d43f2a929b36088e3bcda for reading in non-blocking mode.
+2026-03-09T10:13:55.8182237Z Successfully opened named pipe: /podr/container/pipe/efbe5aa00a89_fmp-mcp-adapter-74072/stdout_80ae8ff73d7d43f2a929b36088e3bcda.
+2026-03-09T10:13:55.8659271Z Successfully removed non-blocking flag from /podr/container/pipe/efbe5aa00a89_fmp-mcp-adapter-74072/stdout_80ae8ff73d7d43f2a929b36088e3bcda.
+2026-03-09T10:13:55.9290593Z Creating stderr named pipe at /podr/container/pipe/efbe5aa00a89_fmp-mcp-adapter-74072/stderr_2004a3f93fc54323b2d28d09fcc36942.
+2026-03-09T10:13:55.9369639Z Successfully created stderr named pipe at: /podr/container/pipe/efbe5aa00a89_fmp-mcp-adapter-74072/stderr_2004a3f93fc54323b2d28d09fcc36942.
+2026-03-09T10:13:55.9476514Z Opening named pipe /podr/container/pipe/efbe5aa00a89_fmp-mcp-adapter-74072/stderr_2004a3f93fc54323b2d28d09fcc36942 for reading in non-blocking mode.
+2026-03-09T10:13:55.9672538Z Successfully opened named pipe: /podr/container/pipe/efbe5aa00a89_fmp-mcp-adapter-74072/stderr_2004a3f93fc54323b2d28d09fcc36942.
+2026-03-09T10:13:55.9678419Z Successfully removed non-blocking flag from /podr/container/pipe/efbe5aa00a89_fmp-mcp-adapter-74072/stderr_2004a3f93fc54323b2d28d09fcc36942.
+2026-03-09T10:13:55.9860194Z Creating container with image: appsvc/node:20-lts_20260115.4.tuxprod from registry: 10.1.0.5:13209 and fully qualified image name: 10.1.0.5:13209/appsvc/node:20-lts_20260115.4.tuxprod
+2026-03-09T10:13:58.9041576Z Starting container: efbe5aa00a89_fmp-mcp-adapter-74072.
+2026-03-09T10:13:59.0925209Z Starting watchers and probes.
+2026-03-09T10:13:59.1308340Z Starting metrics collection.
+2026-03-09T10:13:59.1897115Z Container is running.
+2026-03-09T10:13:59.2064813Z State: Starting, Action: CreatingContainer, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: Container fmp-mcp-adapter-74072 successfully created and is running., DetailsLevel: INFO
+2026-03-09T10:13:59.8074420Z Container start method finished after 8179 ms.
+2026-03-09T10:13:59.8774506Z State: Starting, Action: InitiatingSiteWarmUpProbe, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: Container fmp-mcp-adapter-74072 successfully created and is running., DetailsLevel: INFO
+2026-03-09T10:13:59.8775194Z State: Starting, Action: WaitingForSiteWarmUpProbeSuccess, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: Pinging warmup path to ensure container is ready to receive requests., DetailsLevel: INFO
+2026-03-09T10:17:02.9258412Z Container has finished running with exit code: 1.
+2026-03-09T10:17:02.9639067Z Container is terminating. Grace period: 5 seconds.
+2026-03-09T10:17:03.1501261Z Stop and delete container. Retry count = 0
+2026-03-09T10:17:03.1512088Z Stopping container: efbe5aa00a89_fmp-mcp-adapter-74072.
+2026-03-09T10:17:03.9110993Z Deleting container: efbe5aa00a89_fmp-mcp-adapter-74072. Retry count = 0
+2026-03-09T10:17:08.1109074Z Container spec TerminationMessagePolicy  path 
+2026-03-09T10:17:08.1997420Z Container is terminated. Total time elapsed: 5180 ms.
+2026-03-09T10:17:08.2015839Z Site container: fmp-mcp-adapter-74072 terminated during site startup.
+2026-03-09T10:17:08.3633692Z State: Stopping, Action: CancellingStartup, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: Site container: fmp-mcp-adapter-74072 terminated during site startup. Cancelling site startup., DetailsLevel: ERR
+2026-03-09T10:17:09.5019515Z Site startup probe failed after 189.0898387 seconds.
+2026-03-09T10:17:11.5279381Z State: Stopping, Action: CancellingStartup, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 10:17:11, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site container: fmp-mcp-adapter-74072 terminated during site startup. Cancelling site startup., DetailsLevel: ERR
+2026-03-09T10:17:11.6638369Z Failed to start site. Revert by stopping site.
+2026-03-09T10:17:11.7222050Z State: Stopping, Action: StoppingSite, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 10:17:11, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site container: fmp-mcp-adapter-74072 terminated during site startup. Cancelling site startup., DetailsLevel: ERR
+2026-03-09T10:17:11.7965425Z State: Stopping, Action: StoppingSiteContainers, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 10:17:11, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site container: fmp-mcp-adapter-74072 terminated during site startup. Cancelling site startup., DetailsLevel: ERR
+2026-03-09T10:17:11.7983061Z Site: fmp-mcp-adapter-74072 stopped.
+2026-03-09T10:17:37.9271461Z State: Stopping, Action: StoppingSite, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 09:25:23, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site started at 03/09/2026 09:38:01 (UTC), DetailsLevel: INFO
+2026-03-09T10:17:38.3505422Z State: Stopping, Action: StoppingSiteContainers, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 09:25:23, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site started at 03/09/2026 09:38:01 (UTC), DetailsLevel: INFO
+2026-03-09T10:17:38.3509973Z Container is terminating. Grace period: 5 seconds.
+2026-03-09T10:17:38.8152581Z Stop and delete container. Retry count = 0
+2026-03-09T10:17:38.8155242Z Stopping container: 3d8c5a4debc1_fmp-mcp-adapter-74072.
+2026-03-09T10:17:44.8377782Z Deleting container: 3d8c5a4debc1_fmp-mcp-adapter-74072. Retry count = 0
+2026-03-09T10:17:51.5840257Z Container spec TerminationMessagePolicy  path 
+2026-03-09T10:17:51.6103843Z Container is terminated. Total time elapsed: 13257 ms.
+2026-03-09T10:17:51.6456229Z Site: fmp-mcp-adapter-74072 stopped.
+2026-03-09T10:17:11.8973022Z State: Stopping, Action: UnmountingVolumes, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 10:17:11, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site container: fmp-mcp-adapter-74072 terminated during site startup. Cancelling site startup., DetailsLevel: ERR
+2026-03-09T10:17:14.4648060Z State: Stopping, Action: StoppingSiteNetworks, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 10:17:11, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site container: fmp-mcp-adapter-74072 terminated during site startup. Cancelling site startup., DetailsLevel: ERR
+2026-03-09T10:17:17.2421871Z State: Stopped, Action: None, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 10:17:11, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site stopped at 03/09/2026 10:17:17 (UTC), DetailsLevel: ERR
+2026-03-09T10:17:17.4448240Z State: Stopped, Action: None, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 10:17:11, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site stopped at 03/09/2026 10:17:17 (UTC), DetailsLevel: ERR
+2026-03-09T10:19:19.1356584Z State: Starting, Action: EstablishingSiteNetworks, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 10:17:11, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site stopped at 03/09/2026 10:17:17 (UTC), DetailsLevel: ERR
+2026-03-09T10:19:26.3328110Z State: Starting, Action: StartingSiteContainers, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 10:17:11, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site stopped at 03/09/2026 10:17:17 (UTC), DetailsLevel: ERR
+2026-03-09T10:19:26.3332732Z Container start method called.
+2026-03-09T10:19:26.3613929Z State: Starting, Action: PullingImage, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 10:17:11, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Pulling image 10.1.0.5:13209/appsvc/node:20-lts_20260115.4.tuxprod for fmp-mcp-adapter-74072., DetailsLevel: INFO
+2026-03-09T10:19:26.3619122Z Establishing network.
+2026-03-09T10:19:26.3649080Z Pulling image: appsvc/node:20-lts_20260115.4.tuxprod.
+2026-03-09T10:19:27.5640026Z Container is starting.
+2026-03-09T10:19:27.5747853Z State: Starting, Action: MountingVolumes, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 10:17:11, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Mounting volumes for fmp-mcp-adapter-74072., DetailsLevel: INFO
+2026-03-09T10:19:27.5804004Z Establishing user namespace if not established already.
+2026-03-09T10:19:27.5808894Z Establishing network if not established already.
+2026-03-09T10:19:27.5816581Z Mounting volumes.
+2026-03-09T10:19:27.5927299Z Nested mountpoint 
+2026-03-09T10:19:27.7133896Z Nested mountpoint volatile/logs
+2026-03-09T10:19:27.8237764Z Nested mountpoint 
+2026-03-09T10:19:27.9436234Z Nested mountpoint 
+2026-03-09T10:19:28.0208510Z Nested mountpoint 
+2026-03-09T10:19:29.2329363Z State: Starting, Action: CreatingContainer, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 10:17:11, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Finished pulling container image and mounting volumes for fmp-mcp-adapter-74072. Allocatinng the rest of the container resources to finish container creation., DetailsLevel: INFO
+2026-03-09T10:19:29.2348974Z Creating container.
+2026-03-09T10:19:29.2352194Z Creating pipes for streaming container io.
+2026-03-09T10:19:29.2534279Z Creating stdout named pipe at /podr/container/pipe/9c21292d917a_fmp-mcp-adapter-74072/stdout_39ee04bc65bd42ceb984c24ba94adbc8.
+2026-03-09T10:19:29.2553111Z Successfully created stdout named pipe at: /podr/container/pipe/9c21292d917a_fmp-mcp-adapter-74072/stdout_39ee04bc65bd42ceb984c24ba94adbc8.
+2026-03-09T10:19:29.2719302Z Opening named pipe /podr/container/pipe/9c21292d917a_fmp-mcp-adapter-74072/stdout_39ee04bc65bd42ceb984c24ba94adbc8 for reading in non-blocking mode.
+2026-03-09T10:19:29.2722717Z Successfully opened named pipe: /podr/container/pipe/9c21292d917a_fmp-mcp-adapter-74072/stdout_39ee04bc65bd42ceb984c24ba94adbc8.
+2026-03-09T10:19:29.2728735Z Successfully removed non-blocking flag from /podr/container/pipe/9c21292d917a_fmp-mcp-adapter-74072/stdout_39ee04bc65bd42ceb984c24ba94adbc8.
+2026-03-09T10:19:29.3000924Z Creating stderr named pipe at /podr/container/pipe/9c21292d917a_fmp-mcp-adapter-74072/stderr_1a6d2901564e4342a6bc5d64f6a695b3.
+2026-03-09T10:19:29.3004615Z Successfully created stderr named pipe at: /podr/container/pipe/9c21292d917a_fmp-mcp-adapter-74072/stderr_1a6d2901564e4342a6bc5d64f6a695b3.
+2026-03-09T10:19:29.3006461Z Opening named pipe /podr/container/pipe/9c21292d917a_fmp-mcp-adapter-74072/stderr_1a6d2901564e4342a6bc5d64f6a695b3 for reading in non-blocking mode.
+2026-03-09T10:19:29.3097587Z Successfully opened named pipe: /podr/container/pipe/9c21292d917a_fmp-mcp-adapter-74072/stderr_1a6d2901564e4342a6bc5d64f6a695b3.
+2026-03-09T10:19:29.3175345Z Successfully removed non-blocking flag from /podr/container/pipe/9c21292d917a_fmp-mcp-adapter-74072/stderr_1a6d2901564e4342a6bc5d64f6a695b3.
+2026-03-09T10:19:29.3191947Z Creating container with image: appsvc/node:20-lts_20260115.4.tuxprod from registry: 10.1.0.5:13209 and fully qualified image name: 10.1.0.5:13209/appsvc/node:20-lts_20260115.4.tuxprod
+2026-03-09T10:19:31.9077226Z Starting container: 9c21292d917a_fmp-mcp-adapter-74072.
+2026-03-09T10:19:32.1928517Z Starting watchers and probes.
+2026-03-09T10:19:32.2191145Z Starting metrics collection.
+2026-03-09T10:19:32.2283126Z Container is running.
+2026-03-09T10:19:32.2285263Z State: Starting, Action: CreatingContainer, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 10:17:11, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Container fmp-mcp-adapter-74072 successfully created and is running., DetailsLevel: INFO
+2026-03-09T10:19:32.7550359Z Container start method finished after 6421 ms.
+2026-03-09T10:19:32.8594406Z State: Starting, Action: InitiatingSiteWarmUpProbe, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 10:17:11, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Container fmp-mcp-adapter-74072 successfully created and is running., DetailsLevel: INFO
+2026-03-09T10:19:32.8782675Z State: Starting, Action: WaitingForSiteWarmUpProbeSuccess, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 10:17:11, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Pinging warmup path to ensure container is ready to receive requests., DetailsLevel: INFO
+2026-03-09T10:21:04.4178274Z Container has finished running with exit code: 1.
+2026-03-09T10:21:04.4180418Z Container is terminating. Grace period: 5 seconds.
+2026-03-09T10:21:04.4187174Z Stop and delete container. Retry count = 0
+2026-03-09T10:21:04.4190135Z Stopping container: 9c21292d917a_fmp-mcp-adapter-74072.
+2026-03-09T10:21:04.7232825Z Deleting container: 9c21292d917a_fmp-mcp-adapter-74072. Retry count = 0
+2026-03-09T10:21:05.0923428Z Container get mounts received unexpected exception.
+2026-03-09T10:21:05.2460693Z Container get processes received unexpected exception.
+2026-03-09T10:21:05.2867414Z Container get mounts received unexpected exception.
+2026-03-09T10:21:05.3228684Z Container get processes received unexpected exception.
+2026-03-09T10:21:05.6498702Z Container spec TerminationMessagePolicy  path 
+2026-03-09T10:21:05.6661712Z Container is terminated. Total time elapsed: 1233 ms.
+2026-03-09T10:21:05.6671697Z Site container: fmp-mcp-adapter-74072 terminated during site startup.
+2026-03-09T10:21:05.6675114Z State: Stopping, Action: CancellingStartup, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 10:17:11, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site container: fmp-mcp-adapter-74072 terminated during site startup. Cancelling site startup., DetailsLevel: ERR
+2026-03-09T10:21:05.6961768Z Site startup probe failed after 92.6936143 seconds.
+2026-03-09T10:21:06.4976507Z State: Stopping, Action: CancellingStartup, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 10:21:06, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site container: fmp-mcp-adapter-74072 terminated during site startup. Cancelling site startup., DetailsLevel: ERR
+2026-03-09T10:21:06.5681306Z Failed to start site. Revert by stopping site.
+2026-03-09T10:21:06.5713165Z State: Stopping, Action: StoppingSite, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 10:21:06, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site container: fmp-mcp-adapter-74072 terminated during site startup. Cancelling site startup., DetailsLevel: ERR
+2026-03-09T10:21:06.5804434Z State: Stopping, Action: StoppingSiteContainers, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 10:21:06, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site container: fmp-mcp-adapter-74072 terminated during site startup. Cancelling site startup., DetailsLevel: ERR
+2026-03-09T10:21:06.6012503Z Site: fmp-mcp-adapter-74072 stopped.
+2026-03-09T10:22:01.8036414Z State: Starting, Action: EstablishingSiteNetworks, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 10:21:06, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site stopped at 03/09/2026 10:21:09 (UTC), DetailsLevel: WARN
+2026-03-09T10:22:20.4893946Z State: Starting, Action: StartingSiteContainers, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 10:21:06, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site stopped at 03/09/2026 10:21:09 (UTC), DetailsLevel: WARN
+2026-03-09T10:22:20.4896606Z Container start method called.
+2026-03-09T10:22:20.4897402Z State: Starting, Action: PullingImage, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 10:21:06, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Pulling image 10.1.0.4:13209/appsvc/node:20-lts_20260115.4.tuxprod for fmp-mcp-adapter-74072., DetailsLevel: INFO
+2026-03-09T10:22:20.4899233Z Establishing network.
+2026-03-09T10:22:20.4901232Z Pulling image: appsvc/node:20-lts_20260115.4.tuxprod.
+2026-03-09T10:22:21.6699834Z Container is starting.
+2026-03-09T10:22:21.6769571Z State: Starting, Action: MountingVolumes, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 10:21:06, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Mounting volumes for fmp-mcp-adapter-74072., DetailsLevel: INFO
+2026-03-09T10:22:21.6772703Z Establishing user namespace if not established already.
+2026-03-09T10:22:21.6773921Z Establishing network if not established already.
+2026-03-09T10:22:21.6775130Z Mounting volumes.
+2026-03-09T10:22:21.6776768Z Nested mountpoint 
+2026-03-09T10:22:22.6202916Z Nested mountpoint volatile/logs
+2026-03-09T10:22:22.6384964Z Nested mountpoint 
+2026-03-09T10:22:23.0251408Z Nested mountpoint 
+2026-03-09T10:22:23.1065615Z Nested mountpoint 
+2026-03-09T10:22:28.2860175Z State: Starting, Action: CreatingContainer, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 10:21:06, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Finished pulling container image and mounting volumes for fmp-mcp-adapter-74072. Allocatinng the rest of the container resources to finish container creation., DetailsLevel: INFO
+2026-03-09T10:22:28.2862251Z Creating container.
+2026-03-09T10:22:28.2863876Z Creating pipes for streaming container io.
+2026-03-09T10:22:28.2865589Z Creating stdout named pipe at /podr/container/pipe/e70160242da9_fmp-mcp-adapter-74072/stdout_178b35ead73541efa0de6b92a4bb3c27.
+2026-03-09T10:22:28.2869324Z Successfully created stdout named pipe at: /podr/container/pipe/e70160242da9_fmp-mcp-adapter-74072/stdout_178b35ead73541efa0de6b92a4bb3c27.
+2026-03-09T10:22:28.2870957Z Opening named pipe /podr/container/pipe/e70160242da9_fmp-mcp-adapter-74072/stdout_178b35ead73541efa0de6b92a4bb3c27 for reading in non-blocking mode.
+2026-03-09T10:22:28.2872822Z Successfully opened named pipe: /podr/container/pipe/e70160242da9_fmp-mcp-adapter-74072/stdout_178b35ead73541efa0de6b92a4bb3c27.
+2026-03-09T10:22:28.2874373Z Successfully removed non-blocking flag from /podr/container/pipe/e70160242da9_fmp-mcp-adapter-74072/stdout_178b35ead73541efa0de6b92a4bb3c27.
+2026-03-09T10:22:28.4101097Z Creating stderr named pipe at /podr/container/pipe/e70160242da9_fmp-mcp-adapter-74072/stderr_1ecd69fc53af4b659b31ef1943464741.
+2026-03-09T10:22:28.5694510Z Successfully created stderr named pipe at: /podr/container/pipe/e70160242da9_fmp-mcp-adapter-74072/stderr_1ecd69fc53af4b659b31ef1943464741.
+2026-03-09T10:22:28.6350426Z Opening named pipe /podr/container/pipe/e70160242da9_fmp-mcp-adapter-74072/stderr_1ecd69fc53af4b659b31ef1943464741 for reading in non-blocking mode.
+2026-03-09T10:22:28.6434961Z Successfully opened named pipe: /podr/container/pipe/e70160242da9_fmp-mcp-adapter-74072/stderr_1ecd69fc53af4b659b31ef1943464741.
+2026-03-09T10:22:28.6635681Z Successfully removed non-blocking flag from /podr/container/pipe/e70160242da9_fmp-mcp-adapter-74072/stderr_1ecd69fc53af4b659b31ef1943464741.
+2026-03-09T10:22:28.6829340Z Creating container with image: appsvc/node:20-lts_20260115.4.tuxprod from registry: 10.1.0.4:13209 and fully qualified image name: 10.1.0.4:13209/appsvc/node:20-lts_20260115.4.tuxprod
+2026-03-09T10:22:35.6546625Z Starting container: e70160242da9_fmp-mcp-adapter-74072.
+2026-03-09T10:22:36.6485190Z Starting watchers and probes.
+2026-03-09T10:22:36.6558282Z Starting metrics collection.
+2026-03-09T10:22:36.6658539Z Container is running.
+2026-03-09T10:22:36.6666244Z State: Starting, Action: CreatingContainer, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 10:21:06, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Container fmp-mcp-adapter-74072 successfully created and is running., DetailsLevel: INFO
+2026-03-09T10:22:38.0692665Z Container start method finished after 17547 ms.
+2026-03-09T10:22:38.1312617Z State: Starting, Action: InitiatingSiteWarmUpProbe, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 10:21:06, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Container fmp-mcp-adapter-74072 successfully created and is running., DetailsLevel: INFO
+2026-03-09T10:22:38.1399085Z State: Starting, Action: WaitingForSiteWarmUpProbeSuccess, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 10:21:06, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Pinging warmup path to ensure container is ready to receive requests., DetailsLevel: INFO
+2026-03-09T10:25:40.6212464Z Container has finished running with exit code: 1.
+2026-03-09T10:25:40.6214821Z Container is terminating. Grace period: 5 seconds.
+2026-03-09T10:25:40.6395143Z Stop and delete container. Retry count = 0
+2026-03-09T10:25:40.6557944Z Stopping container: e70160242da9_fmp-mcp-adapter-74072.
+2026-03-09T10:25:40.7795047Z Deleting container: e70160242da9_fmp-mcp-adapter-74072. Retry count = 0
+2026-03-09T10:25:41.6199250Z Container spec TerminationMessagePolicy  path 
+2026-03-09T10:25:41.6470357Z Container is terminated. Total time elapsed: 1000 ms.
+2026-03-09T10:25:41.6534729Z Site container: fmp-mcp-adapter-74072 terminated during site startup.
+2026-03-09T10:25:41.6581894Z State: Stopping, Action: CancellingStartup, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 10:21:06, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site container: fmp-mcp-adapter-74072 terminated during site startup. Cancelling site startup., DetailsLevel: ERR
+2026-03-09T10:25:41.7739437Z Site startup probe failed after 183.5779328 seconds.
+2026-03-09T10:25:42.3779272Z State: Stopping, Action: CancellingStartup, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 10:25:42, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site container: fmp-mcp-adapter-74072 terminated during site startup. Cancelling site startup., DetailsLevel: ERR
+2026-03-09T10:25:42.4693745Z Failed to start site. Revert by stopping site.
+2026-03-09T10:25:42.4966250Z State: Stopping, Action: StoppingSite, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 10:25:42, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site container: fmp-mcp-adapter-74072 terminated during site startup. Cancelling site startup., DetailsLevel: ERR
+2026-03-09T10:25:42.5214188Z State: Stopping, Action: StoppingSiteContainers, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 10:25:42, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site container: fmp-mcp-adapter-74072 terminated during site startup. Cancelling site startup., DetailsLevel: ERR
+2026-03-09T10:25:42.5214655Z Site: fmp-mcp-adapter-74072 stopped.
+2026-03-09T10:25:42.5288773Z State: Stopping, Action: UnmountingVolumes, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 10:25:42, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site container: fmp-mcp-adapter-74072 terminated during site startup. Cancelling site startup., DetailsLevel: ERR
+2026-03-09T10:25:44.0489750Z State: Stopping, Action: StoppingSiteNetworks, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 10:25:42, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site container: fmp-mcp-adapter-74072 terminated during site startup. Cancelling site startup., DetailsLevel: ERR
+2026-03-09T10:25:45.1894750Z State: Stopped, Action: None, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 10:25:42, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site stopped at 03/09/2026 10:25:45 (UTC), DetailsLevel: ERR
+2026-03-09T10:25:45.5134988Z State: Stopped, Action: None, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 10:25:42, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site stopped at 03/09/2026 10:25:45 (UTC), DetailsLevel: ERR
+2026-03-09T10:25:46.5381877Z State: Starting, Action: EstablishingSiteNetworks, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 10:25:42, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site stopped at 03/09/2026 10:25:45 (UTC), DetailsLevel: ERR
+2026-03-09T10:25:52.7788211Z State: Starting, Action: StartingSiteContainers, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 10:25:42, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site stopped at 03/09/2026 10:25:45 (UTC), DetailsLevel: ERR
+2026-03-09T10:25:52.8001231Z Container start method called.
+2026-03-09T10:25:52.8575883Z State: Starting, Action: PullingImage, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 10:25:42, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Pulling image 10.1.0.4:13209/appsvc/node:20-lts_20260115.4.tuxprod for fmp-mcp-adapter-74072., DetailsLevel: INFO
+2026-03-09T10:25:52.8580381Z Establishing network.
+2026-03-09T10:25:52.8582990Z Pulling image: appsvc/node:20-lts_20260115.4.tuxprod.
+2026-03-09T10:25:53.4072521Z Container is starting.
+2026-03-09T10:25:53.4169268Z State: Starting, Action: MountingVolumes, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 10:25:42, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Mounting volumes for fmp-mcp-adapter-74072., DetailsLevel: INFO
+2026-03-09T10:25:53.4250218Z Establishing user namespace if not established already.
+2026-03-09T10:25:53.4256730Z Establishing network if not established already.
+2026-03-09T10:25:53.4259442Z Mounting volumes.
+2026-03-09T10:25:53.4279027Z Nested mountpoint 
+2026-03-09T10:25:53.5209140Z Nested mountpoint volatile/logs
+2026-03-09T10:25:53.6162510Z Nested mountpoint 
+2026-03-09T10:25:53.6435999Z Nested mountpoint 
+2026-03-09T10:25:53.6540453Z Nested mountpoint 
+2026-03-09T10:25:55.0610778Z State: Starting, Action: CreatingContainer, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 10:25:42, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Finished pulling container image and mounting volumes for fmp-mcp-adapter-74072. Allocatinng the rest of the container resources to finish container creation., DetailsLevel: INFO
+2026-03-09T10:25:55.0617800Z Creating container.
+2026-03-09T10:25:55.0818830Z Creating pipes for streaming container io.
+2026-03-09T10:25:55.0821017Z Creating stdout named pipe at /podr/container/pipe/1b5d13378da2_fmp-mcp-adapter-74072/stdout_7e393773a8d944e39937a6a371572340.
+2026-03-09T10:25:55.0914137Z Successfully created stdout named pipe at: /podr/container/pipe/1b5d13378da2_fmp-mcp-adapter-74072/stdout_7e393773a8d944e39937a6a371572340.
+2026-03-09T10:25:55.1090338Z Opening named pipe /podr/container/pipe/1b5d13378da2_fmp-mcp-adapter-74072/stdout_7e393773a8d944e39937a6a371572340 for reading in non-blocking mode.
+2026-03-09T10:25:55.1094813Z Successfully opened named pipe: /podr/container/pipe/1b5d13378da2_fmp-mcp-adapter-74072/stdout_7e393773a8d944e39937a6a371572340.
+2026-03-09T10:25:55.1098122Z Successfully removed non-blocking flag from /podr/container/pipe/1b5d13378da2_fmp-mcp-adapter-74072/stdout_7e393773a8d944e39937a6a371572340.
+2026-03-09T10:25:55.1296713Z Creating stderr named pipe at /podr/container/pipe/1b5d13378da2_fmp-mcp-adapter-74072/stderr_ff5c1bc3c1154551943e9d7da891c30f.
+2026-03-09T10:25:55.1826989Z Successfully created stderr named pipe at: /podr/container/pipe/1b5d13378da2_fmp-mcp-adapter-74072/stderr_ff5c1bc3c1154551943e9d7da891c30f.
+2026-03-09T10:25:55.1829325Z Opening named pipe /podr/container/pipe/1b5d13378da2_fmp-mcp-adapter-74072/stderr_ff5c1bc3c1154551943e9d7da891c30f for reading in non-blocking mode.
+2026-03-09T10:25:55.1835420Z Successfully opened named pipe: /podr/container/pipe/1b5d13378da2_fmp-mcp-adapter-74072/stderr_ff5c1bc3c1154551943e9d7da891c30f.
+2026-03-09T10:25:55.1837640Z Successfully removed non-blocking flag from /podr/container/pipe/1b5d13378da2_fmp-mcp-adapter-74072/stderr_ff5c1bc3c1154551943e9d7da891c30f.
+2026-03-09T10:25:55.1931598Z Creating container with image: appsvc/node:20-lts_20260115.4.tuxprod from registry: 10.1.0.4:13209 and fully qualified image name: 10.1.0.4:13209/appsvc/node:20-lts_20260115.4.tuxprod
+2026-03-09T10:25:56.3843069Z Starting container: 1b5d13378da2_fmp-mcp-adapter-74072.
+2026-03-09T10:25:56.5789306Z Starting watchers and probes.
+2026-03-09T10:25:56.6173154Z Starting metrics collection.
+2026-03-09T10:25:56.6180295Z Container is running.
+2026-03-09T10:25:56.6192450Z State: Starting, Action: CreatingContainer, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 10:25:42, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Container fmp-mcp-adapter-74072 successfully created and is running., DetailsLevel: INFO
+2026-03-09T10:25:57.0323632Z Container start method finished after 4231 ms.
+2026-03-09T10:25:57.0585265Z State: Starting, Action: InitiatingSiteWarmUpProbe, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 10:25:42, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Container fmp-mcp-adapter-74072 successfully created and is running., DetailsLevel: INFO
+2026-03-09T10:25:57.0586780Z State: Starting, Action: WaitingForSiteWarmUpProbeSuccess, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 10:25:42, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Pinging warmup path to ensure container is ready to receive requests., DetailsLevel: INFO
+2026-03-09T10:27:15.8329164Z Container has finished running with exit code: 1.
+2026-03-09T10:27:15.8507186Z Container is terminating. Grace period: 5 seconds.
+2026-03-09T10:27:15.8713979Z Stop and delete container. Retry count = 0
+2026-03-09T10:27:15.8921264Z Stopping container: 1b5d13378da2_fmp-mcp-adapter-74072.
+2026-03-09T10:27:16.1860814Z Deleting container: 1b5d13378da2_fmp-mcp-adapter-74072. Retry count = 0
+2026-03-09T10:27:17.0372776Z Container spec TerminationMessagePolicy  path 
+2026-03-09T10:27:17.0576616Z Container is terminated. Total time elapsed: 1205 ms.
+2026-03-09T10:27:17.0843941Z Site container: fmp-mcp-adapter-74072 terminated during site startup.
+2026-03-09T10:27:17.0850348Z State: Stopping, Action: CancellingStartup, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 10:25:42, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site container: fmp-mcp-adapter-74072 terminated during site startup. Cancelling site startup., DetailsLevel: ERR
+2026-03-09T10:27:17.3240367Z Site startup probe failed after 80.2640893 seconds.
+2026-03-09T10:27:18.1874321Z State: Stopping, Action: CancellingStartup, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 10:27:18, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site container: fmp-mcp-adapter-74072 terminated during site startup. Cancelling site startup., DetailsLevel: ERR
+2026-03-09T10:27:18.1942640Z Failed to start site. Revert by stopping site.
+2026-03-09T10:27:18.2043485Z State: Stopping, Action: StoppingSite, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 10:27:18, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site container: fmp-mcp-adapter-74072 terminated during site startup. Cancelling site startup., DetailsLevel: ERR
+2026-03-09T10:27:18.4082642Z State: Stopping, Action: StoppingSiteContainers, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 10:27:18, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site container: fmp-mcp-adapter-74072 terminated during site startup. Cancelling site startup., DetailsLevel: ERR
+2026-03-09T10:27:18.4083074Z Site: fmp-mcp-adapter-74072 stopped.
+2026-03-09T10:27:18.4386248Z State: Stopping, Action: UnmountingVolumes, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 10:27:18, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site container: fmp-mcp-adapter-74072 terminated during site startup. Cancelling site startup., DetailsLevel: ERR
+2026-03-09T10:27:19.6048725Z State: Stopping, Action: StoppingSiteNetworks, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 10:27:18, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site container: fmp-mcp-adapter-74072 terminated during site startup. Cancelling site startup., DetailsLevel: ERR
+2026-03-09T10:27:21.1348006Z Site: fmp-mcp-adapter-74072 will be blocked for 1 minutes till 03/09/2026 10:28:21
+2026-03-09T10:27:21.1359044Z State: Blocked, Action: StoppingSiteNetworks, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 10:27:18, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site: fmp-mcp-adapter-74072 will be blocked for 1 minutes till 03/09/2026 10:28:21, DetailsLevel: WARN
+2026-03-09T10:27:21.2313282Z State: Stopped, Action: None, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 10:27:18, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site stopped at 03/09/2026 10:27:21 (UTC), DetailsLevel: WARN
+2026-03-09T10:27:21.9256143Z State: Stopped, Action: None, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 10:27:18, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site stopped at 03/09/2026 10:27:21 (UTC), DetailsLevel: WARN
+2026-03-09T10:27:23.2140428Z State: Blocked, Action: None, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 10:27:18, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site is blocked due to multiple, consecutive cold start failures. Site scheduled to be unblocked at 03/09/2026 10:28:21, DetailsLevel: WARN
+2026-03-09T10:27:23.2518983Z Start site prohibitted because the site is being blocked.
+2026-03-09T10:27:24.2878181Z State: Blocked, Action: None, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 10:27:18, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site is blocked due to multiple, consecutive cold start failures. Site scheduled to be unblocked at 03/09/2026 10:28:21, DetailsLevel: WARN
+2026-03-09T10:27:24.3149206Z Start site prohibitted because the site is being blocked.
+2026-03-09T10:27:25.7589235Z State: Blocked, Action: None, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 10:27:18, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site is blocked due to multiple, consecutive cold start failures. Site scheduled to be unblocked at 03/09/2026 10:28:21, DetailsLevel: WARN
+2026-03-09T10:27:25.7603861Z Start site prohibitted because the site is being blocked.
+2026-03-09T10:27:27.1059106Z State: Blocked, Action: None, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 10:27:18, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site is blocked due to multiple, consecutive cold start failures. Site scheduled to be unblocked at 03/09/2026 10:28:21, DetailsLevel: WARN
+2026-03-09T10:27:27.1060561Z Start site prohibitted because the site is being blocked.
+2026-03-09T10:27:43.9216632Z State: Blocked, Action: None, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 10:27:18, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site is blocked due to multiple, consecutive cold start failures. Site scheduled to be unblocked at 03/09/2026 10:28:21, DetailsLevel: WARN
+2026-03-09T10:27:43.9217157Z Start site prohibitted because the site is being blocked.
+2026-03-09T10:28:20.1904500Z State: Blocked, Action: None, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 10:27:18, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site is blocked due to multiple, consecutive cold start failures. Site scheduled to be unblocked at 03/09/2026 10:28:21, DetailsLevel: WARN
+2026-03-09T10:28:20.1911636Z Start site prohibitted because the site is being blocked.
+2026-03-09T10:28:21.1211517Z Site: fmp-mcp-adapter-74072 is unblocked.
+2026-03-09T10:29:05.7477068Z State: Starting, Action: EstablishingSiteNetworks, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 10:27:18, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site is blocked due to multiple, consecutive cold start failures. Site scheduled to be unblocked at 03/09/2026 10:28:21, DetailsLevel: WARN
+2026-03-09T10:29:11.7862537Z State: Starting, Action: StartingSiteContainers, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 10:27:18, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site is blocked due to multiple, consecutive cold start failures. Site scheduled to be unblocked at 03/09/2026 10:28:21, DetailsLevel: WARN
+2026-03-09T10:29:11.8358539Z Container start method called.
+2026-03-09T10:29:11.8360069Z State: Starting, Action: PullingImage, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 10:27:18, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Pulling image 10.1.0.4:13209/appsvc/node:20-lts_20260115.4.tuxprod for fmp-mcp-adapter-74072., DetailsLevel: INFO
+2026-03-09T10:29:11.8362002Z Establishing network.
+2026-03-09T10:29:11.8364252Z Pulling image: appsvc/node:20-lts_20260115.4.tuxprod.
+2026-03-09T10:29:12.3884109Z Container is starting.
+2026-03-09T10:29:12.3885349Z State: Starting, Action: MountingVolumes, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 10:27:18, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Mounting volumes for fmp-mcp-adapter-74072., DetailsLevel: INFO
+2026-03-09T10:29:12.4059994Z Establishing user namespace if not established already.
+2026-03-09T10:29:12.4064544Z Establishing network if not established already.
+2026-03-09T10:29:12.4151789Z Mounting volumes.
+2026-03-09T10:29:12.5132189Z Nested mountpoint 
+2026-03-09T10:29:12.7374453Z Nested mountpoint volatile/logs
+2026-03-09T10:29:12.7920878Z Nested mountpoint 
+2026-03-09T10:29:12.8304953Z Nested mountpoint 
+2026-03-09T10:29:12.9496837Z Nested mountpoint 
+2026-03-09T10:29:14.3849976Z State: Starting, Action: CreatingContainer, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 10:27:18, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Finished pulling container image and mounting volumes for fmp-mcp-adapter-74072. Allocatinng the rest of the container resources to finish container creation., DetailsLevel: INFO
+2026-03-09T10:29:14.4142020Z Creating container.
+2026-03-09T10:29:14.4211952Z Creating pipes for streaming container io.
+2026-03-09T10:29:14.4329841Z Creating stdout named pipe at /podr/container/pipe/cd1fbdb01e37_fmp-mcp-adapter-74072/stdout_825875cce5fc4cf6889476abe5f0970f.
+2026-03-09T10:29:14.4707871Z Successfully created stdout named pipe at: /podr/container/pipe/cd1fbdb01e37_fmp-mcp-adapter-74072/stdout_825875cce5fc4cf6889476abe5f0970f.
+2026-03-09T10:29:14.4986248Z Opening named pipe /podr/container/pipe/cd1fbdb01e37_fmp-mcp-adapter-74072/stdout_825875cce5fc4cf6889476abe5f0970f for reading in non-blocking mode.
+2026-03-09T10:29:14.4990450Z Successfully opened named pipe: /podr/container/pipe/cd1fbdb01e37_fmp-mcp-adapter-74072/stdout_825875cce5fc4cf6889476abe5f0970f.
+2026-03-09T10:29:14.5001012Z Successfully removed non-blocking flag from /podr/container/pipe/cd1fbdb01e37_fmp-mcp-adapter-74072/stdout_825875cce5fc4cf6889476abe5f0970f.
+2026-03-09T10:29:14.5004264Z Creating stderr named pipe at /podr/container/pipe/cd1fbdb01e37_fmp-mcp-adapter-74072/stderr_39a05db1d38d450d9ec0c576eaa78797.
+2026-03-09T10:29:14.5181270Z Successfully created stderr named pipe at: /podr/container/pipe/cd1fbdb01e37_fmp-mcp-adapter-74072/stderr_39a05db1d38d450d9ec0c576eaa78797.
+2026-03-09T10:29:14.5185183Z Opening named pipe /podr/container/pipe/cd1fbdb01e37_fmp-mcp-adapter-74072/stderr_39a05db1d38d450d9ec0c576eaa78797 for reading in non-blocking mode.
+2026-03-09T10:29:14.5187690Z Successfully opened named pipe: /podr/container/pipe/cd1fbdb01e37_fmp-mcp-adapter-74072/stderr_39a05db1d38d450d9ec0c576eaa78797.
+2026-03-09T10:29:14.5189466Z Successfully removed non-blocking flag from /podr/container/pipe/cd1fbdb01e37_fmp-mcp-adapter-74072/stderr_39a05db1d38d450d9ec0c576eaa78797.
+2026-03-09T10:29:14.5386519Z Creating container with image: appsvc/node:20-lts_20260115.4.tuxprod from registry: 10.1.0.4:13209 and fully qualified image name: 10.1.0.4:13209/appsvc/node:20-lts_20260115.4.tuxprod
+2026-03-09T10:29:15.8246024Z Starting container: cd1fbdb01e37_fmp-mcp-adapter-74072.
+2026-03-09T10:29:16.0902989Z Starting watchers and probes.
+2026-03-09T10:29:16.1075586Z Starting metrics collection.
+2026-03-09T10:29:16.1081150Z Container is running.
+2026-03-09T10:29:16.1082575Z State: Starting, Action: CreatingContainer, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 10:27:18, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Container fmp-mcp-adapter-74072 successfully created and is running., DetailsLevel: INFO
+2026-03-09T10:29:16.6219934Z Container start method finished after 4785 ms.
+2026-03-09T10:29:16.6587727Z State: Starting, Action: InitiatingSiteWarmUpProbe, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 10:27:18, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Container fmp-mcp-adapter-74072 successfully created and is running., DetailsLevel: INFO
+2026-03-09T10:29:16.6588378Z State: Starting, Action: WaitingForSiteWarmUpProbeSuccess, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 10:27:18, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Pinging warmup path to ensure container is ready to receive requests., DetailsLevel: INFO
+2026-03-09T10:30:53.4554980Z Container has finished running with exit code: 1.
+2026-03-09T10:30:53.4629646Z Container is terminating. Grace period: 5 seconds.
+2026-03-09T10:30:53.4819987Z Stop and delete container. Retry count = 0
+2026-03-09T10:30:53.4822081Z Stopping container: cd1fbdb01e37_fmp-mcp-adapter-74072.
+2026-03-09T10:30:53.7569163Z Deleting container: cd1fbdb01e37_fmp-mcp-adapter-74072. Retry count = 0
+2026-03-09T10:30:54.3254640Z Container spec TerminationMessagePolicy  path 
+2026-03-09T10:30:54.3407068Z Container is terminated. Total time elapsed: 871 ms.
+2026-03-09T10:30:54.3424903Z Site container: fmp-mcp-adapter-74072 terminated during site startup.
+2026-03-09T10:30:54.3439674Z State: Stopping, Action: CancellingStartup, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 10:27:18, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site container: fmp-mcp-adapter-74072 terminated during site startup. Cancelling site startup., DetailsLevel: ERR
+2026-03-09T10:30:54.4124628Z Site startup probe failed after 97.7507228 seconds.
+2026-03-09T10:30:55.0393278Z State: Stopping, Action: CancellingStartup, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 10:30:55, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site container: fmp-mcp-adapter-74072 terminated during site startup. Cancelling site startup., DetailsLevel: ERR
+2026-03-09T10:30:55.0778275Z Failed to start site. Revert by stopping site.
+2026-03-09T10:30:55.0956990Z State: Stopping, Action: StoppingSite, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 10:30:55, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site container: fmp-mcp-adapter-74072 terminated during site startup. Cancelling site startup., DetailsLevel: ERR
+2026-03-09T10:30:55.1053070Z State: Stopping, Action: StoppingSiteContainers, LastError: ContainerTimeout, LastErrorTimestamp: 03/09/2026 10:30:55, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site container: fmp-mcp-adapter-74072 terminated during site startup. Cancelling site startup., DetailsLevel: ERR
+2026-03-09T10:30:55.1053787Z Site: fmp-mcp-adapter-74072 stopped.

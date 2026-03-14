@@ -1,0 +1,38 @@
+<step title="BackgroundTrace" date="2026-03-09T04:00:56.148" instance="b1f06f" url="/api/zipdeploy" method="POST" >
+  <step title="Cleanup Xml Logs" date="2026-03-09T04:00:56.170" /><!-- duration: 56ms -->
+  <step title="Creating temporary deployment - FetchDeploymentManager" date="2026-03-09T04:00:57.121" /><!-- duration: 11ms -->
+  <step title="Creating temporary deployment" date="2026-03-09T04:00:57.160" /><!-- duration: 301ms -->
+  <step title="Performing fetch based deployment" date="2026-03-09T04:00:58.454" >
+    <step title="Cleaning up temp folders from previous zip deployments and extracting pushed zip file /tmp/zipdeploy/d9d65c48-b703-4536-ae33-c6c79d48387b.zip (0.07 MB) to /tmp/zipdeploy/extracted" date="2026-03-09T04:01:00.315" >
+      <step title="ChmodRecursive Process exited with total time taken in ms: 313" date="2026-03-09T04:01:01.072" /><!-- duration: 16ms -->
+    </step><!-- duration: 803ms -->
+    <step title="Deployment timer started" date="2026-03-09T04:01:03.254" >
+      <step title="DeploymentManager.Deploy(id:5f9123c2-8a5c-479a-a8ed-cd6d78f5688d)" date="2026-03-09T04:01:03.287" >
+        <step title="Collecting changeset information" date="2026-03-09T04:01:03.408" /><!-- duration: 297ms -->
+        <step title="Updating submodules" date="2026-03-09T04:01:03.729" /><!-- duration: 1240ms -->
+        <step title="Determining deployment builder" date="2026-03-09T04:01:06.072" >
+          <step title="Builder is OryxBuilder" date="2026-03-09T04:01:06.459" /><!-- duration: 107ms -->
+        </step><!-- duration: 574ms -->
+        <step title="PreDeployment: context.CleanOutputPath False" date="2026-03-09T04:01:06.967" >
+          <step title="PreDeployment: context.OutputPath /home/site/wwwroot" date="2026-03-09T04:01:07.566" >
+            <step title="Building" date="2026-03-09T04:01:10.167" >
+              <step title="Executing external process" date="2026-03-09T04:01:12.677" type="process" path="bash" arguments="-c &quot;oryx build /tmp/zipdeploy/extracted -o /home/site/wwwroot --platform nodejs --platform-version 20 -p virtualenv_name= --log-file /tmp/build-debug.log  -i /tmp/8de7d907d83486d -p compress_node_modules=tar-gz | tee /tmp/oryx-build.log ; exit $PIPESTATUS &quot;" >
+                <step title="Cpu: gzip(907,4.970s)+tar(906,1.750s)+build.sh(895,0.020s)+oryx(871,13.460s)+tee(872,0.010s)+bash(870,0.010s)=total(20.160s)" date="2026-03-09T04:02:55.429" /><!-- duration: 39ms -->
+                <step title="bash: no io activity for 61s, prev-cpu=-1.000s, current-cpu=20.160s" date="2026-03-09T04:02:55.695" /><!-- duration: 102ms -->
+                <step title="Cpu: node(1038,0.220s)+sh(1037,0.010s)+npm install(1006,27.140s)+build.sh(895,0.090s)+oryx(871,15.010s)+tee(872,0.010s)+bash(870,0.010s)=total(42.480s)" date="2026-03-09T04:04:22.950" /><!-- duration: 35ms -->
+                <step title="bash: no io activity for 60s, prev-cpu=-1.000s, current-cpu=42.480s" date="2026-03-09T04:04:23.068" /><!-- duration: 30ms -->
+              </step><!-- duration: 281747ms -->
+              <step title="Using GenericDeploymentLogParser" date="2026-03-09T04:05:55.105" /><!-- duration: 21ms -->
+              <step title="Triggering recycle (preview mode disabled)." date="2026-03-09T04:05:56.584" /><!-- duration: 16ms -->
+              <step title="Modified file to trigger a restart of the app container." date="2026-03-09T04:05:56.678" /><!-- duration: 4ms -->
+              <step title="Skip function trigger and logicapp sync because function is not enabled." date="2026-03-09T04:05:56.692" /><!-- duration: 3ms -->
+            </step><!-- duration: 287429ms -->
+          </step><!-- duration: 290037ms -->
+          <step title="Cleaning up temp files" date="2026-03-09T04:05:57.606" /><!-- duration: 1686ms -->
+          <step title="Cleaning up temp files" date="2026-03-09T04:05:59.344" /><!-- duration: 540ms -->
+          <step title="Reloading status file with latest updates" date="2026-03-09T04:05:59.940" >
+            <step title="WebHooksManager.PublishEventAsync: PostDeployment" date="2026-03-09T04:05:59.957" /><!-- duration: 215ms -->
+          </step><!-- duration: 238ms -->
+          <step title="Cleaning up temporary deployment - fetch deployment was successful" date="2026-03-09T04:06:00.200" /><!-- duration: 3ms -->
+        </step><!-- duration: 293311ms -->
+      </step><!-- duration: 297039ms -->

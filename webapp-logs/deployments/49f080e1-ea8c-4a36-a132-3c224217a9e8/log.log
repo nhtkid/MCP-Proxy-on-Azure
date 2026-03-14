@@ -1,0 +1,40 @@
+2026-03-09T10:13:30.6324984Z,Updating submodules.,935a0645-7fc1-45b0-ad68-d5994a3ce815,0
+2026-03-09T10:13:31.9104297Z,Preparing deployment for commit id '49f080e1-e'.,900dd1bf-3ec8-44d2-813e-179af8ca5aa7,0
+2026-03-09T10:13:32.3011346Z,PreDeployment: context.CleanOutputPath False,857f691b-90c4-4d2c-bc01-7ceb788b5b5b,0
+2026-03-09T10:13:32.4764852Z,PreDeployment: context.OutputPath /home/site/wwwroot,92b68057-7305-4286-9276-696d4d56feab,0
+2026-03-09T10:13:32.8059885Z,Running build. Project type: OneDeploy,699d995f-6ecd-448b-8296-f601c91ed9e4,0
+2026-03-09T10:13:33.0399351Z,Copying the manifest,0a6fb79c-d24d-4cde-b193-752591b9a7ba,0
+2026-03-09T10:13:33.2605528Z,Running deployment command...,675d42dc-fce7-49f7-9ee2-65ffe425d90d,0
+	2026-03-09T10:13:33.2765193Z,Command: /opt/Kudu/Scripts/parallel_rsync.sh /tmp/zipdeploy/extracted /home/site/wwwroot 8 /tmp/ False False  ,,0
+	2026-03-09T10:13:33.5093710Z,Run rsync from: /tmp/zipdeploy/extracted/ to: /home/site/wwwroot/ in 8 parallel threads,,0
+	2026-03-09T10:13:33.6915170Z,Delete options: clean=False&comma; use manifest=False&comma; directory to ignore=,,0
+	2026-03-09T10:13:33.7804409Z,Prev manifest = /opt/Kudu/Scripts/firstDeploymentManifest and next /home/site/deployments/49f080e1-ea8c-4a36-a132-3c224217a9e8/manifest,,0
+	2026-03-09T10:13:33.8569413Z,Cleaning up /tmp//filelist.txt and /tmp//splits,,0
+	2026-03-09T10:13:33.9361675Z,Creating a list of all files at /tmp//filelist.txt,,0
+	2026-03-09T10:13:34.0393908Z,No directory to exclude.,,0
+	2026-03-09T10:13:34.1294528Z,Created /tmp//filelist.txt. Total number of files to be synced = 1.,,0
+	2026-03-09T10:13:34.1410715Z,Created batches from the list of files. Processing 1 files in each thread,,0
+	2026-03-09T10:13:34.1490960Z,Running rsync for filelist /tmp//splits/split.aa from /tmp/zipdeploy/extracted/ to /home/site/wwwroot/,,0
+	2026-03-09T10:13:34.2050548Z,,,0
+	2026-03-09T10:13:34.2390048Z,Number of files: 2 (reg: 1&comma; dir: 1),,0
+	2026-03-09T10:13:34.2522127Z,Number of created files: 0,,0
+	2026-03-09T10:13:34.2644620Z,Number of deleted files: 0,,0
+	2026-03-09T10:13:34.2935305Z,Number of regular files transferred: 1,,0
+	2026-03-09T10:13:34.3193942Z,Total file size: 16.08K bytes,,0
+	2026-03-09T10:13:34.3560676Z,Total transferred file size: 16.08K bytes,,0
+	2026-03-09T10:13:34.3684369Z,Literal data: 16.08K bytes,,0
+	2026-03-09T10:13:34.3793551Z,Matched data: 0 bytes,,0
+	2026-03-09T10:13:34.3963212Z,File list size: 0,,0
+	2026-03-09T10:13:34.4412080Z,File list generation time: 0.001 seconds,,0
+	2026-03-09T10:13:34.4719390Z,File list transfer time: 0.000 seconds,,0
+	2026-03-09T10:13:34.5182374Z,Total bytes sent: 4.62K,,0
+	2026-03-09T10:13:34.5443394Z,Total bytes received: 38,,0
+	2026-03-09T10:13:34.5667780Z,,,0
+	2026-03-09T10:13:34.5902148Z,sent 4.62K bytes  received 38 bytes  3.10K bytes/sec,,0
+	2026-03-09T10:13:34.6351340Z,total size is 16.08K  speedup is 3.45,,0
+	2026-03-09T10:13:34.6559898Z,Attempt 1: Rsync for filelist /tmp//splits/split.aa completed with exit code 0,,0
+	2026-03-09T10:13:34.6789527Z,Completed successfully in 1 seconds,,0
+2026-03-09T10:13:35.1105678Z,Build completed succesfully.,bc902a2a-6633-43f7-b102-860a4b07a2eb,0
+2026-03-09T10:13:35.2972736Z,Running post deployment command(s)...,1b8a05ab-f676-4a66-bf7c-ef30ead826d0,0
+2026-03-09T10:13:35.5116865Z,Triggering container recycle for OneDeploy by adding/updating restartTrigger.txt to the site root path,f50a5933-5faa-4a26-96c4-d611e97c8fd2,0
+2026-03-09T10:13:35.7778620Z,Deployment successful. deployer = OneDeploy deploymentPath = OneDeploy,be4b7b38-8a68-4fb5-865d-e3d2540f79d9,0

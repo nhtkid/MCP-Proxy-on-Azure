@@ -1,0 +1,911 @@
+2026-03-09T04:06:24.7523424Z    _____                               
+2026-03-09T04:06:24.7535507Z   /  _  \ __________ _________   ____  
+2026-03-09T04:06:24.7535785Z  /  /_\  \\___   /  |  \_  __ \_/ __ \ 
+2026-03-09T04:06:24.7535901Z /    |    \/    /|  |  /|  | \/\  ___/ 
+2026-03-09T04:06:24.7536047Z \____|__  /_____ \____/ |__|    \___  >
+2026-03-09T04:06:24.7536146Z         \/      \/                  \/ 
+2026-03-09T04:06:24.7536226Z A P P   S E R V I C E   O N   L I N U X
+2026-03-09T04:06:24.7536294Z 
+2026-03-09T04:06:24.7536372Z Documentation    : http://aka.ms/webapp-linux
+2026-03-09T04:06:24.7536451Z NodeJS quickstart: https://aka.ms/node-qs
+2026-03-09T04:06:24.7536526Z NodeJS Version   : v20.20.0
+2026-03-09T04:06:24.7536746Z Instance Name    : lw1sdlwk0002KR
+2026-03-09T04:06:24.7536849Z Instance Id      : b1f06f725bded0b7a2079e20ce6f459823afa9d9e9774a45a2cbc6b445769c3a
+2026-03-09T04:06:24.7536917Z 
+2026-03-09T04:06:24.7536986Z Note: Any data outside '/home' is not persisted
+2026-03-09T04:06:30.7335226Z Starting OpenBSD Secure Shell server: sshd.
+2026-03-09T04:06:30.7698274Z WEBSITES_INCLUDE_CLOUD_CERTS is not set to true.
+2026-03-09T04:06:30.8798503Z Updating certificates in /etc/ssl/certs...
+2026-03-09T04:07:33.5043729Z rehash: warning: skipping duplicate certificate in azl_SSL.com_TLS_ECC_Root_CA_2022.pem
+2026-03-09T04:07:33.5128554Z rehash: warning: skipping duplicate certificate in azl_SSL.com_TLS_RSA_Root_CA_2022.pem
+2026-03-09T04:07:34.5864436Z rehash: warning: skipping ca-certificates.crt,it does not contain exactly one certificate or CRL
+2026-03-09T04:07:34.8331663Z 4 added, 0 removed; done.
+2026-03-09T04:07:34.8408694Z Running hooks in /etc/ca-certificates/update.d...
+2026-03-09T04:07:34.8913865Z done.
+2026-03-09T04:07:34.9803229Z CA certificates copied and updated successfully.
+2026-03-09T04:07:35.8250477Z Starting periodic command scheduler: cron.
+2026-03-09T04:07:36.6194148Z Found build manifest file at '/home/site/wwwroot/oryx-manifest.toml'. Deserializing it...
+2026-03-09T04:07:36.6365675Z Build Operation ID: 69f389772ec17729
+2026-03-09T04:07:39.1512847Z Environment Variables for Application Insight's IPA Codeless Configuration exists..
+2026-03-09T04:07:39.2729355Z Writing output script to '/opt/startup/startup.sh'
+2026-03-09T04:07:39.6634930Z Running #!/bin/sh
+2026-03-09T04:07:39.6636025Z 
+2026-03-09T04:07:39.6636088Z # Enter the source directory to make sure the script runs where the user expects
+2026-03-09T04:07:39.6636141Z cd "/home/site/wwwroot"
+2026-03-09T04:07:39.6636175Z 
+2026-03-09T04:07:39.6636214Z export NODE_PATH=/usr/local/lib/node_modules:$NODE_PATH
+2026-03-09T04:07:39.6636250Z if [ -z "$PORT" ]; then
+2026-03-09T04:07:39.6636286Z 		export PORT=8080
+2026-03-09T04:07:39.6636345Z fi
+2026-03-09T04:07:39.6636381Z 
+2026-03-09T04:07:39.6636418Z echo Found tar.gz based node_modules.
+2026-03-09T04:07:39.6636458Z extractionCommand="tar -xzf node_modules.tar.gz -C /node_modules"
+2026-03-09T04:07:39.6636496Z echo "Removing existing modules directory from root..."
+2026-03-09T04:07:39.6636532Z rm -fr /node_modules
+2026-03-09T04:07:39.6636568Z mkdir -p /node_modules
+2026-03-09T04:07:39.6636823Z echo Extracting modules...
+2026-03-09T04:07:39.6636862Z $extractionCommand
+2026-03-09T04:07:39.6636955Z export NODE_PATH="/node_modules":$NODE_PATH
+2026-03-09T04:07:39.6636994Z export PATH=/node_modules/.bin:$PATH
+2026-03-09T04:07:39.6637032Z if [ -d node_modules ]; then
+2026-03-09T04:07:39.6637069Z     mv -f node_modules _del_node_modules || true
+2026-03-09T04:07:39.6637120Z fi
+2026-03-09T04:07:39.6637154Z 
+2026-03-09T04:07:39.6637192Z if [ -d /node_modules ]; then
+2026-03-09T04:07:39.6637229Z     ln -sfn /node_modules ./node_modules 
+2026-03-09T04:07:39.6637264Z fi
+2026-03-09T04:07:39.6637297Z 
+2026-03-09T04:07:39.6637331Z echo "Done."
+2026-03-09T04:07:39.6918362Z npm start
+2026-03-09T04:07:39.6919116Z Found tar.gz based node_modules.
+2026-03-09T04:07:39.7302177Z Removing existing modules directory from root...
+2026-03-09T04:07:39.8674338Z Extracting modules...
+2026-03-09T04:08:24.6090836Z Done.
+2026-03-09T04:08:39.1526164Z npm info using npm@10.9.2
+2026-03-09T04:08:39.1539480Z npm info using node@v20.20.0
+2026-03-09T04:08:48.1752323Z 
+2026-03-09T04:08:48.1753177Z > fmp_mcp_azure@1.0.0 start
+2026-03-09T04:08:48.1753228Z > node dist/server.js
+2026-03-09T04:08:48.1753263Z 
+2026-03-09T04:08:56.1103721Z [dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  load multiple .env files with { path: ['.env.local', '.env'] }
+2026-03-09T04:08:56.1605690Z [dotenv@17.3.1] injecting env (1) from .env.local -- tip: ⚙️  enable debug logging with { debug: true }
+2026-03-09T04:08:56.1931106Z Warning: Server is binding to 0.0.0.0 without DNS rebinding protection. Consider using the allowedHosts option to restrict allowed hosts, or use authentication to protect your server.
+2026-03-09T04:09:02.6763358Z Loaded 247 FMP tools into the admin catalog.
+2026-03-09T04:09:02.7002663Z FMP MCP adapter listening on port 8080
+2026-03-09T04:34:45.1144260Z    _____                               
+2026-03-09T04:34:45.1152146Z   /  _  \ __________ _________   ____  
+2026-03-09T04:34:45.1152332Z  /  /_\  \\___   /  |  \_  __ \_/ __ \ 
+2026-03-09T04:34:45.1152372Z /    |    \/    /|  |  /|  | \/\  ___/ 
+2026-03-09T04:34:45.1152408Z \____|__  /_____ \____/ |__|    \___  >
+2026-03-09T04:34:45.1152468Z         \/      \/                  \/ 
+2026-03-09T04:34:45.1152542Z A P P   S E R V I C E   O N   L I N U X
+2026-03-09T04:34:45.1152577Z 
+2026-03-09T04:34:45.1152619Z Documentation    : http://aka.ms/webapp-linux
+2026-03-09T04:34:45.1152663Z NodeJS quickstart: https://aka.ms/node-qs
+2026-03-09T04:34:45.1152698Z NodeJS Version   : v20.20.0
+2026-03-09T04:34:45.1152735Z Instance Name    : lw1sdlwk0002KR
+2026-03-09T04:34:45.1152818Z Instance Id      : b1f06f725bded0b7a2079e20ce6f459823afa9d9e9774a45a2cbc6b445769c3a
+2026-03-09T04:34:45.1152855Z 
+2026-03-09T04:34:45.1152890Z Note: Any data outside '/home' is not persisted
+2026-03-09T04:35:15.3940993Z Starting OpenBSD Secure Shell server: sshd.
+2026-03-09T04:35:15.5337105Z WEBSITES_INCLUDE_CLOUD_CERTS is not set to true.
+2026-03-09T04:35:15.8255214Z Updating certificates in /etc/ssl/certs...
+2026-03-09T04:37:11.2710640Z rehash: warning: skipping duplicate certificate in azl_SSL.com_TLS_ECC_Root_CA_2022.pem
+2026-03-09T04:37:11.2818230Z rehash: warning: skipping duplicate certificate in azl_SSL.com_TLS_RSA_Root_CA_2022.pem
+2026-03-09T04:37:13.0525559Z rehash: warning: skipping ca-certificates.crt,it does not contain exactly one certificate or CRL
+2026-03-09T04:37:13.3772389Z 4 added, 0 removed; done.
+2026-03-09T04:37:13.4423789Z Running hooks in /etc/ca-certificates/update.d...
+2026-03-09T04:37:13.5203821Z done.
+2026-03-09T04:37:13.7582769Z CA certificates copied and updated successfully.
+2026-03-09T04:37:15.4425802Z Starting periodic command scheduler: cron.
+2026-03-09T04:37:19.6188233Z Found build manifest file at '/home/site/wwwroot/oryx-manifest.toml'. Deserializing it...
+2026-03-09T04:37:19.7434586Z Build Operation ID: 69f389772ec17729
+2026-03-09T04:37:26.1742264Z Environment Variables for Application Insight's IPA Codeless Configuration exists..
+2026-03-09T04:37:29.1480908Z Writing output script to '/opt/startup/startup.sh'
+2026-03-09T04:45:43.4691538Z    _____                               
+2026-03-09T04:45:43.4891802Z   /  _  \ __________ _________   ____  
+2026-03-09T04:45:43.4892311Z  /  /_\  \\___   /  |  \_  __ \_/ __ \ 
+2026-03-09T04:45:43.4892396Z /    |    \/    /|  |  /|  | \/\  ___/ 
+2026-03-09T04:45:43.4892544Z \____|__  /_____ \____/ |__|    \___  >
+2026-03-09T04:45:43.4892651Z         \/      \/                  \/ 
+2026-03-09T04:45:43.4892716Z A P P   S E R V I C E   O N   L I N U X
+2026-03-09T04:45:43.4892776Z 
+2026-03-09T04:45:43.4892851Z Documentation    : http://aka.ms/webapp-linux
+2026-03-09T04:45:43.4892922Z NodeJS quickstart: https://aka.ms/node-qs
+2026-03-09T04:45:43.4893011Z NodeJS Version   : v20.20.0
+2026-03-09T04:45:43.4893139Z Instance Name    : lw1sdlwk0002KR
+2026-03-09T04:45:43.4893217Z Instance Id      : b1f06f725bded0b7a2079e20ce6f459823afa9d9e9774a45a2cbc6b445769c3a
+2026-03-09T04:45:43.4893278Z 
+2026-03-09T04:45:43.4893343Z Note: Any data outside '/home' is not persisted
+2026-03-09T04:45:57.2278179Z Starting OpenBSD Secure Shell server: sshd.
+2026-03-09T04:45:57.2845843Z WEBSITES_INCLUDE_CLOUD_CERTS is not set to true.
+2026-03-09T04:45:57.7171248Z Updating certificates in /etc/ssl/certs...
+2026-03-09T04:47:39.8511283Z rehash: warning: skipping duplicate certificate in azl_SSL.com_TLS_ECC_Root_CA_2022.pem
+2026-03-09T04:47:39.8852193Z rehash: warning: skipping duplicate certificate in azl_SSL.com_TLS_RSA_Root_CA_2022.pem
+2026-03-09T04:47:41.5024517Z rehash: warning: skipping ca-certificates.crt,it does not contain exactly one certificate or CRL
+2026-03-09T04:47:41.8808069Z 4 added, 0 removed; done.
+2026-03-09T04:47:41.8808732Z Running hooks in /etc/ca-certificates/update.d...
+2026-03-09T04:47:41.9404257Z done.
+2026-03-09T04:47:42.0724407Z CA certificates copied and updated successfully.
+2026-03-09T04:47:43.6103295Z Starting periodic command scheduler: cron.
+2026-03-09T04:47:45.1421336Z Found build manifest file at '/home/site/wwwroot/oryx-manifest.toml'. Deserializing it...
+2026-03-09T04:47:45.1741800Z Build Operation ID: 69f389772ec17729
+2026-03-09T04:47:50.2196707Z Environment Variables for Application Insight's IPA Codeless Configuration exists..
+2026-03-09T04:47:50.3032269Z Writing output script to '/opt/startup/startup.sh'
+2026-03-09T04:47:50.6168986Z Running #!/bin/sh
+2026-03-09T04:47:50.6169951Z 
+2026-03-09T04:47:50.6170025Z # Enter the source directory to make sure the script runs where the user expects
+2026-03-09T04:47:50.6170190Z cd "/home/site/wwwroot"
+2026-03-09T04:47:50.6170240Z 
+2026-03-09T04:47:50.6170307Z export NODE_PATH=/usr/local/lib/node_modules:$NODE_PATH
+2026-03-09T04:47:50.6170351Z if [ -z "$PORT" ]; then
+2026-03-09T04:47:50.6170394Z 		export PORT=8080
+2026-03-09T04:47:50.6170435Z fi
+2026-03-09T04:47:50.6170475Z 
+2026-03-09T04:47:50.6170519Z echo Found tar.gz based node_modules.
+2026-03-09T04:47:50.6170593Z extractionCommand="tar -xzf node_modules.tar.gz -C /node_modules"
+2026-03-09T04:47:50.6170641Z echo "Removing existing modules directory from root..."
+2026-03-09T04:47:50.6170685Z rm -fr /node_modules
+2026-03-09T04:47:50.6170727Z mkdir -p /node_modules
+2026-03-09T04:47:50.6170771Z echo Extracting modules...
+2026-03-09T04:47:50.6170812Z $extractionCommand
+2026-03-09T04:47:50.6170918Z export NODE_PATH="/node_modules":$NODE_PATH
+2026-03-09T04:47:50.6170968Z export PATH=/node_modules/.bin:$PATH
+2026-03-09T04:47:50.6171013Z if [ -d node_modules ]; then
+2026-03-09T04:47:50.6171058Z     mv -f node_modules _del_node_modules || true
+2026-03-09T04:47:50.6171100Z fi
+2026-03-09T04:47:50.6171141Z 
+2026-03-09T04:47:50.6171185Z if [ -d /node_modules ]; then
+2026-03-09T04:47:50.6171253Z     ln -sfn /node_modules ./node_modules 
+2026-03-09T04:47:50.6171300Z fi
+2026-03-09T04:47:50.6171340Z 
+2026-03-09T04:47:50.6171382Z echo "Done."
+2026-03-09T04:47:50.6171424Z npm start
+2026-03-09T04:47:50.6334695Z Found tar.gz based node_modules.
+2026-03-09T04:47:50.6609649Z Removing existing modules directory from root...
+2026-03-09T04:47:51.0786657Z Extracting modules...
+2026-03-09T04:48:43.6578157Z Done.
+2026-03-09T04:48:53.2644742Z npm info using npm@10.9.2
+2026-03-09T04:48:53.2719838Z npm info using node@v20.20.0
+2026-03-09T04:49:02.0372900Z 
+2026-03-09T04:49:02.0374424Z > fmp_mcp_azure@1.0.0 start
+2026-03-09T04:49:02.0374525Z > node dist/server.js
+2026-03-09T04:49:02.0374586Z 
+2026-03-09T04:49:11.4904148Z [dotenv@17.3.1] injecting env (0) from .env -- tip: 🛡️ auth for agents: https://vestauth.com
+2026-03-09T04:49:11.5045731Z [dotenv@17.3.1] injecting env (1) from .env.local -- tip: 🛡️ auth for agents: https://vestauth.com
+2026-03-09T04:49:11.5315712Z Warning: Server is binding to 0.0.0.0 without DNS rebinding protection. Consider using the allowedHosts option to restrict allowed hosts, or use authentication to protect your server.
+2026-03-09T04:49:16.5888665Z Loaded 247 FMP tools into the admin catalog.
+2026-03-09T04:49:16.5952532Z FMP MCP adapter listening on port 8080
+2026-03-09T06:09:35.0097964Z    _____                               
+2026-03-09T06:09:35.0111941Z   /  _  \ __________ _________   ____  
+2026-03-09T06:09:35.0112255Z  /  /_\  \\___   /  |  \_  __ \_/ __ \ 
+2026-03-09T06:09:35.0112299Z /    |    \/    /|  |  /|  | \/\  ___/ 
+2026-03-09T06:09:35.0112343Z \____|__  /_____ \____/ |__|    \___  >
+2026-03-09T06:09:35.0112469Z         \/      \/                  \/ 
+2026-03-09T06:09:35.0112671Z A P P   S E R V I C E   O N   L I N U X
+2026-03-09T06:09:35.0112706Z 
+2026-03-09T06:09:35.0112752Z Documentation    : http://aka.ms/webapp-linux
+2026-03-09T06:09:35.0112792Z NodeJS quickstart: https://aka.ms/node-qs
+2026-03-09T06:09:35.0112830Z NodeJS Version   : v20.20.0
+2026-03-09T06:09:35.0112887Z Instance Name    : lw1sdlwk0002KR
+2026-03-09T06:09:35.0112934Z Instance Id      : b1f06f725bded0b7a2079e20ce6f459823afa9d9e9774a45a2cbc6b445769c3a
+2026-03-09T06:09:35.0112969Z 
+2026-03-09T06:09:35.0113005Z Note: Any data outside '/home' is not persisted
+2026-03-09T06:09:56.7344562Z Starting OpenBSD Secure Shell server: sshd.
+2026-03-09T06:09:56.8106709Z WEBSITES_INCLUDE_CLOUD_CERTS is not set to true.
+2026-03-09T06:09:56.9624667Z Updating certificates in /etc/ssl/certs...
+2026-03-09T06:11:06.3695882Z rehash: warning: skipping duplicate certificate in azl_SSL.com_TLS_ECC_Root_CA_2022.pem
+2026-03-09T06:11:06.3705734Z rehash: warning: skipping duplicate certificate in azl_SSL.com_TLS_RSA_Root_CA_2022.pem
+2026-03-09T06:11:08.0281677Z rehash: warning: skipping ca-certificates.crt,it does not contain exactly one certificate or CRL
+2026-03-09T06:11:08.1606002Z 4 added, 0 removed; done.
+2026-03-09T06:11:08.1695416Z Running hooks in /etc/ca-certificates/update.d...
+2026-03-09T06:11:08.1989805Z done.
+2026-03-09T06:11:08.2508288Z CA certificates copied and updated successfully.
+2026-03-09T06:11:08.5238921Z Starting periodic command scheduler: cron.
+2026-03-09T06:11:08.9007792Z Found build manifest file at '/home/site/wwwroot/oryx-manifest.toml'. Deserializing it...
+2026-03-09T06:11:08.9329794Z Build Operation ID: 69f389772ec17729
+2026-03-09T06:11:09.7571516Z Environment Variables for Application Insight's IPA Codeless Configuration exists..
+2026-03-09T06:11:09.8177866Z Writing output script to '/opt/startup/startup.sh'
+2026-03-09T06:11:09.9468876Z Running #!/bin/sh
+2026-03-09T06:11:09.9469920Z 
+2026-03-09T06:11:09.9470015Z # Enter the source directory to make sure the script runs where the user expects
+2026-03-09T06:11:09.9470102Z cd "/home/site/wwwroot"
+2026-03-09T06:11:09.9470165Z 
+2026-03-09T06:11:09.9470233Z export NODE_PATH=/usr/local/lib/node_modules:$NODE_PATH
+2026-03-09T06:11:09.9470301Z if [ -z "$PORT" ]; then
+2026-03-09T06:11:09.9470460Z 		export PORT=8080
+2026-03-09T06:11:09.9470521Z fi
+2026-03-09T06:11:09.9470581Z 
+2026-03-09T06:11:09.9470645Z echo Found tar.gz based node_modules.
+2026-03-09T06:11:09.9470715Z extractionCommand="tar -xzf node_modules.tar.gz -C /node_modules"
+2026-03-09T06:11:09.9470782Z echo "Removing existing modules directory from root..."
+2026-03-09T06:11:09.9470846Z rm -fr /node_modules
+2026-03-09T06:11:09.9470932Z mkdir -p /node_modules
+2026-03-09T06:11:09.9470998Z echo Extracting modules...
+2026-03-09T06:11:09.9471060Z $extractionCommand
+2026-03-09T06:11:09.9471165Z export NODE_PATH="/node_modules":$NODE_PATH
+2026-03-09T06:11:09.9471232Z export PATH=/node_modules/.bin:$PATH
+2026-03-09T06:11:09.9471296Z if [ -d node_modules ]; then
+2026-03-09T06:11:09.9471385Z     mv -f node_modules _del_node_modules || true
+2026-03-09T06:11:09.9471450Z fi
+2026-03-09T06:11:09.9471507Z 
+2026-03-09T06:11:09.9471570Z if [ -d /node_modules ]; then
+2026-03-09T06:11:09.9471635Z     ln -sfn /node_modules ./node_modules 
+2026-03-09T06:11:09.9471696Z fi
+2026-03-09T06:11:09.9471753Z 
+2026-03-09T06:11:09.9471813Z echo "Done."
+2026-03-09T06:11:09.9562011Z npm start
+2026-03-09T06:11:09.9778390Z Found tar.gz based node_modules.
+2026-03-09T06:11:09.9788244Z Removing existing modules directory from root...
+2026-03-09T06:11:10.0615983Z Extracting modules...
+2026-03-09T06:11:27.3201111Z Done.
+2026-03-09T06:11:33.9809580Z npm info using npm@10.9.2
+2026-03-09T06:11:33.9810521Z npm info using node@v20.20.0
+2026-03-09T06:11:43.4031090Z npm http fetch GET 200 https://registry.npmjs.org/npm 1733ms
+2026-03-09T06:11:44.0719447Z 
+2026-03-09T06:11:44.0720301Z > fmp_mcp_azure@1.0.0 start
+2026-03-09T06:11:44.0720364Z > node dist/server.js
+2026-03-09T06:11:44.0720408Z 
+2026-03-09T06:11:50.2725013Z [dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  override existing env vars with { override: true }
+2026-03-09T06:11:50.2899067Z [dotenv@17.3.1] injecting env (1) from .env.local -- tip: 🔐 prevent building .env in docker: https://dotenvx.com/prebuild
+2026-03-09T06:11:50.3290969Z Warning: Server is binding to 0.0.0.0 without DNS rebinding protection. Consider using the allowedHosts option to restrict allowed hosts, or use authentication to protect your server.
+2026-03-09T06:11:54.7563310Z Loaded 247 FMP tools into the admin catalog.
+2026-03-09T06:11:54.7653972Z FMP MCP adapter listening on port 8080
+2026-03-09T06:26:21.9735903Z    _____                               
+2026-03-09T06:26:21.9744173Z   /  _  \ __________ _________   ____  
+2026-03-09T06:26:21.9744398Z  /  /_\  \\___   /  |  \_  __ \_/ __ \ 
+2026-03-09T06:26:21.9744469Z /    |    \/    /|  |  /|  | \/\  ___/ 
+2026-03-09T06:26:21.9744533Z \____|__  /_____ \____/ |__|    \___  >
+2026-03-09T06:26:21.9744680Z         \/      \/                  \/ 
+2026-03-09T06:26:21.9744757Z A P P   S E R V I C E   O N   L I N U X
+2026-03-09T06:26:21.9744816Z 
+2026-03-09T06:26:21.9744888Z Documentation    : http://aka.ms/webapp-linux
+2026-03-09T06:26:21.9744958Z NodeJS quickstart: https://aka.ms/node-qs
+2026-03-09T06:26:21.9745024Z NodeJS Version   : v20.20.0
+2026-03-09T06:26:21.9745113Z Instance Name    : lw1sdlwk0002KR
+2026-03-09T06:26:21.9745195Z Instance Id      : b1f06f725bded0b7a2079e20ce6f459823afa9d9e9774a45a2cbc6b445769c3a
+2026-03-09T06:26:21.9745259Z 
+2026-03-09T06:26:21.9745321Z Note: Any data outside '/home' is not persisted
+2026-03-09T06:26:29.9743980Z Starting OpenBSD Secure Shell server: sshd.
+2026-03-09T06:26:30.1257413Z WEBSITES_INCLUDE_CLOUD_CERTS is not set to true.
+2026-03-09T06:26:30.2830814Z Updating certificates in /etc/ssl/certs...
+2026-03-09T06:30:16.9511227Z    _____                               
+2026-03-09T06:30:16.9513235Z   /  _  \ __________ _________   ____  
+2026-03-09T06:30:16.9513302Z  /  /_\  \\___   /  |  \_  __ \_/ __ \ 
+2026-03-09T06:30:16.9513345Z /    |    \/    /|  |  /|  | \/\  ___/ 
+2026-03-09T06:30:16.9513389Z \____|__  /_____ \____/ |__|    \___  >
+2026-03-09T06:30:16.9513436Z         \/      \/                  \/ 
+2026-03-09T06:30:16.9513535Z A P P   S E R V I C E   O N   L I N U X
+2026-03-09T06:30:16.9513572Z 
+2026-03-09T06:30:16.9513620Z Documentation    : http://aka.ms/webapp-linux
+2026-03-09T06:30:16.9513662Z NodeJS quickstart: https://aka.ms/node-qs
+2026-03-09T06:30:16.9513701Z NodeJS Version   : v20.20.0
+2026-03-09T06:30:16.9513739Z Instance Name    : lw1sdlwk0002KR
+2026-03-09T06:30:16.9513801Z Instance Id      : b1f06f725bded0b7a2079e20ce6f459823afa9d9e9774a45a2cbc6b445769c3a
+2026-03-09T06:30:16.9513839Z 
+2026-03-09T06:30:16.9513877Z Note: Any data outside '/home' is not persisted
+2026-03-09T06:30:34.2252143Z Starting OpenBSD Secure Shell server: sshd.
+2026-03-09T06:30:34.2615358Z WEBSITES_INCLUDE_CLOUD_CERTS is not set to true.
+2026-03-09T06:30:34.4016670Z Updating certificates in /etc/ssl/certs...
+2026-03-09T06:31:34.9813462Z rehash: warning: skipping duplicate certificate in azl_SSL.com_TLS_ECC_Root_CA_2022.pem
+2026-03-09T06:31:34.9977099Z rehash: warning: skipping duplicate certificate in azl_SSL.com_TLS_RSA_Root_CA_2022.pem
+2026-03-09T06:31:36.2609264Z rehash: warning: skipping ca-certificates.crt,it does not contain exactly one certificate or CRL
+2026-03-09T06:31:36.6260661Z 4 added, 0 removed; done.
+2026-03-09T06:31:36.6445351Z Running hooks in /etc/ca-certificates/update.d...
+2026-03-09T06:31:36.6721655Z done.
+2026-03-09T06:31:36.7887354Z CA certificates copied and updated successfully.
+2026-03-09T06:31:37.4911998Z Starting periodic command scheduler: cron.
+2026-03-09T06:31:38.0548500Z Found build manifest file at '/home/site/wwwroot/oryx-manifest.toml'. Deserializing it...
+2026-03-09T06:31:38.0666872Z Build Operation ID: 69f389772ec17729
+2026-03-09T06:31:39.8573036Z Environment Variables for Application Insight's IPA Codeless Configuration exists..
+2026-03-09T06:31:39.9130836Z Writing output script to '/opt/startup/startup.sh'
+2026-03-09T06:31:40.1537870Z Running #!/bin/sh
+2026-03-09T06:31:40.1538723Z 
+2026-03-09T06:31:40.1538824Z # Enter the source directory to make sure the script runs where the user expects
+2026-03-09T06:31:40.1539003Z cd "/home/site/wwwroot"
+2026-03-09T06:31:40.1539068Z 
+2026-03-09T06:31:40.1539137Z export NODE_PATH=/usr/local/lib/node_modules:$NODE_PATH
+2026-03-09T06:31:40.1539205Z if [ -z "$PORT" ]; then
+2026-03-09T06:31:40.1539267Z 		export PORT=8080
+2026-03-09T06:31:40.1539325Z fi
+2026-03-09T06:31:40.1539384Z 
+2026-03-09T06:31:40.1539449Z echo Found tar.gz based node_modules.
+2026-03-09T06:31:40.1539548Z extractionCommand="tar -xzf node_modules.tar.gz -C /node_modules"
+2026-03-09T06:31:40.1539615Z echo "Removing existing modules directory from root..."
+2026-03-09T06:31:40.1539679Z rm -fr /node_modules
+2026-03-09T06:31:40.1539742Z mkdir -p /node_modules
+2026-03-09T06:31:40.1539806Z echo Extracting modules...
+2026-03-09T06:31:40.1539866Z $extractionCommand
+2026-03-09T06:31:40.1539984Z export NODE_PATH="/node_modules":$NODE_PATH
+2026-03-09T06:31:40.1540054Z export PATH=/node_modules/.bin:$PATH
+2026-03-09T06:31:40.1540120Z if [ -d node_modules ]; then
+2026-03-09T06:31:40.1540184Z     mv -f node_modules _del_node_modules || true
+2026-03-09T06:31:40.1540245Z fi
+2026-03-09T06:31:40.1540303Z 
+2026-03-09T06:31:40.1540365Z if [ -d /node_modules ]; then
+2026-03-09T06:31:40.1540449Z     ln -sfn /node_modules ./node_modules 
+2026-03-09T06:31:40.1540510Z fi
+2026-03-09T06:31:40.1540566Z 
+2026-03-09T06:31:40.1540628Z echo "Done."
+2026-03-09T06:31:40.1700209Z npm start
+2026-03-09T06:31:40.1720932Z Found tar.gz based node_modules.
+2026-03-09T06:31:40.1923977Z Removing existing modules directory from root...
+2026-03-09T06:31:40.3002207Z Extracting modules...
+2026-03-09T06:31:51.1226711Z Done.
+2026-03-09T06:31:55.0934321Z npm info using npm@10.9.2
+2026-03-09T06:31:55.1096433Z npm info using node@v20.20.0
+2026-03-09T06:32:06.5462958Z npm http fetch GET 200 https://registry.npmjs.org/npm 5530ms
+2026-03-09T06:32:08.7388643Z 
+2026-03-09T06:32:08.7389226Z > fmp_mcp_azure@1.0.0 start
+2026-03-09T06:32:08.7389293Z > node dist/server.js
+2026-03-09T06:32:08.7389336Z 
+2026-03-09T06:32:18.8234032Z [dotenv@17.3.1] injecting env (0) from .env -- tip: 🛠️  run anywhere with `dotenvx run -- yourcommand`
+2026-03-09T06:32:18.8390950Z [dotenv@17.3.1] injecting env (1) from .env.local -- tip: ⚙️  suppress all logs with { quiet: true }
+2026-03-09T06:32:18.9468745Z Warning: Server is binding to 0.0.0.0 without DNS rebinding protection. Consider using the allowedHosts option to restrict allowed hosts, or use authentication to protect your server.
+2026-03-09T06:32:30.8208817Z Loaded 247 FMP tools into the admin catalog.
+2026-03-09T06:32:30.8994923Z FMP MCP adapter listening on port 8080
+2026-03-09T07:08:43.9745033Z    _____                               
+2026-03-09T07:08:44.0400952Z   /  _  \ __________ _________   ____  
+2026-03-09T07:08:44.0401719Z  /  /_\  \\___   /  |  \_  __ \_/ __ \ 
+2026-03-09T07:08:44.0401807Z /    |    \/    /|  |  /|  | \/\  ___/ 
+2026-03-09T07:08:44.0401971Z \____|__  /_____ \____/ |__|    \___  >
+2026-03-09T07:08:44.0402040Z         \/      \/                  \/ 
+2026-03-09T07:08:44.0402136Z A P P   S E R V I C E   O N   L I N U X
+2026-03-09T07:08:44.0402198Z 
+2026-03-09T07:08:44.0402275Z Documentation    : http://aka.ms/webapp-linux
+2026-03-09T07:08:44.0402342Z NodeJS quickstart: https://aka.ms/node-qs
+2026-03-09T07:08:44.0402412Z NodeJS Version   : v20.20.0
+2026-03-09T07:08:44.0402504Z Instance Name    : lw1sdlwk0002KR
+2026-03-09T07:08:44.0402588Z Instance Id      : b1f06f725bded0b7a2079e20ce6f459823afa9d9e9774a45a2cbc6b445769c3a
+2026-03-09T07:08:44.0402652Z 
+2026-03-09T07:08:44.0402717Z Note: Any data outside '/home' is not persisted
+2026-03-09T07:08:48.8002325Z Starting OpenBSD Secure Shell server: sshd.
+2026-03-09T07:08:48.8484301Z WEBSITES_INCLUDE_CLOUD_CERTS is not set to true.
+2026-03-09T07:08:49.0605510Z Updating certificates in /etc/ssl/certs...
+2026-03-09T07:09:52.5882773Z rehash: warning: skipping duplicate certificate in azl_SSL.com_TLS_ECC_Root_CA_2022.pem
+2026-03-09T07:09:52.6035026Z rehash: warning: skipping duplicate certificate in azl_SSL.com_TLS_RSA_Root_CA_2022.pem
+2026-03-09T07:09:54.5685734Z rehash: warning: skipping ca-certificates.crt,it does not contain exactly one certificate or CRL
+2026-03-09T07:09:54.7872335Z 4 added, 0 removed; done.
+2026-03-09T07:09:54.7876187Z Running hooks in /etc/ca-certificates/update.d...
+2026-03-09T07:09:54.8534486Z done.
+2026-03-09T07:09:54.9997545Z CA certificates copied and updated successfully.
+2026-03-09T07:09:55.6551742Z Starting periodic command scheduler: cron.
+2026-03-09T07:09:55.9255717Z Found build manifest file at '/home/site/wwwroot/oryx-manifest.toml'. Deserializing it...
+2026-03-09T07:09:55.9530102Z Build Operation ID: 69f389772ec17729
+2026-03-09T07:09:56.8251292Z Environment Variables for Application Insight's IPA Codeless Configuration exists..
+2026-03-09T07:09:56.9186983Z Writing output script to '/opt/startup/startup.sh'
+2026-03-09T07:09:57.0148688Z Running #!/bin/sh
+2026-03-09T07:09:57.0149622Z 
+2026-03-09T07:09:57.0149683Z # Enter the source directory to make sure the script runs where the user expects
+2026-03-09T07:09:57.0149818Z cd "/home/site/wwwroot"
+2026-03-09T07:09:57.0149855Z 
+2026-03-09T07:09:57.0149891Z export NODE_PATH=/usr/local/lib/node_modules:$NODE_PATH
+2026-03-09T07:09:57.0149927Z if [ -z "$PORT" ]; then
+2026-03-09T07:09:57.0149961Z 		export PORT=8080
+2026-03-09T07:09:57.0149994Z fi
+2026-03-09T07:09:57.0150026Z 
+2026-03-09T07:09:57.0150061Z echo Found tar.gz based node_modules.
+2026-03-09T07:09:57.0150119Z extractionCommand="tar -xzf node_modules.tar.gz -C /node_modules"
+2026-03-09T07:09:57.0150157Z echo "Removing existing modules directory from root..."
+2026-03-09T07:09:57.0150192Z rm -fr /node_modules
+2026-03-09T07:09:57.0150226Z mkdir -p /node_modules
+2026-03-09T07:09:57.0150260Z echo Extracting modules...
+2026-03-09T07:09:57.0150294Z $extractionCommand
+2026-03-09T07:09:57.0150382Z export NODE_PATH="/node_modules":$NODE_PATH
+2026-03-09T07:09:57.0150420Z export PATH=/node_modules/.bin:$PATH
+2026-03-09T07:09:57.0150455Z if [ -d node_modules ]; then
+2026-03-09T07:09:57.0150492Z     mv -f node_modules _del_node_modules || true
+2026-03-09T07:09:57.0150527Z fi
+2026-03-09T07:09:57.0150559Z 
+2026-03-09T07:09:57.0150594Z if [ -d /node_modules ]; then
+2026-03-09T07:09:57.0150647Z     ln -sfn /node_modules ./node_modules 
+2026-03-09T07:09:57.0150683Z fi
+2026-03-09T07:09:57.0150715Z 
+2026-03-09T07:09:57.0150749Z echo "Done."
+2026-03-09T07:09:57.0384599Z npm start
+2026-03-09T07:09:57.0385299Z Found tar.gz based node_modules.
+2026-03-09T07:09:57.0488503Z Removing existing modules directory from root...
+2026-03-09T07:09:57.1484834Z Extracting modules...
+2026-03-09T07:10:18.6575875Z Done.
+2026-03-09T07:10:22.9580626Z npm info using npm@10.9.2
+2026-03-09T07:10:22.9744018Z npm info using node@v20.20.0
+2026-03-09T07:10:32.3296926Z 
+2026-03-09T07:10:32.3297882Z > fmp_mcp_azure@1.0.0 start
+2026-03-09T07:10:32.3297984Z > node dist/server.js
+2026-03-09T07:10:32.3298047Z 
+2026-03-09T07:10:41.0911373Z [dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  suppress all logs with { quiet: true }
+2026-03-09T07:10:41.1238107Z [dotenv@17.3.1] injecting env (1) from .env.local -- tip: ⚙️  specify custom .env file path with { path: '/custom/path/.env' }
+2026-03-09T07:10:41.1688676Z Warning: Server is binding to 0.0.0.0 without DNS rebinding protection. Consider using the allowedHosts option to restrict allowed hosts, or use authentication to protect your server.
+2026-03-09T07:10:48.1988265Z Loaded 247 FMP tools into the admin catalog.
+2026-03-09T07:10:48.2210076Z FMP MCP adapter listening on port 8080
+2026-03-09T09:21:33.9581330Z    _____                               
+2026-03-09T09:21:33.9583482Z   /  _  \ __________ _________   ____  
+2026-03-09T09:21:33.9583547Z  /  /_\  \\___   /  |  \_  __ \_/ __ \ 
+2026-03-09T09:21:33.9583586Z /    |    \/    /|  |  /|  | \/\  ___/ 
+2026-03-09T09:21:33.9583621Z \____|__  /_____ \____/ |__|    \___  >
+2026-03-09T09:21:33.9583666Z         \/      \/                  \/ 
+2026-03-09T09:21:33.9583725Z A P P   S E R V I C E   O N   L I N U X
+2026-03-09T09:21:33.9583761Z 
+2026-03-09T09:21:33.9583804Z Documentation    : http://aka.ms/webapp-linux
+2026-03-09T09:21:33.9583845Z NodeJS quickstart: https://aka.ms/node-qs
+2026-03-09T09:21:33.9583881Z NodeJS Version   : v20.20.0
+2026-03-09T09:21:33.9583917Z Instance Name    : lw1sdlwk0002KR
+2026-03-09T09:21:33.9583976Z Instance Id      : b1f06f725bded0b7a2079e20ce6f459823afa9d9e9774a45a2cbc6b445769c3a
+2026-03-09T09:21:33.9584012Z 
+2026-03-09T09:21:33.9584049Z Note: Any data outside '/home' is not persisted
+2026-03-09T09:22:17.9670860Z Starting OpenBSD Secure Shell server: sshd.
+2026-03-09T09:22:18.1003829Z WEBSITES_INCLUDE_CLOUD_CERTS is not set to true.
+2026-03-09T09:22:18.7839306Z Updating certificates in /etc/ssl/certs...
+2026-03-09T09:24:51.9905156Z rehash: warning: skipping duplicate certificate in azl_SSL.com_TLS_ECC_Root_CA_2022.pem
+2026-03-09T09:24:52.0011479Z rehash: warning: skipping duplicate certificate in azl_SSL.com_TLS_RSA_Root_CA_2022.pem
+2026-03-09T09:24:53.4552435Z rehash: warning: skipping ca-certificates.crt,it does not contain exactly one certificate or CRL
+2026-03-09T09:24:53.9745155Z 4 added, 0 removed; done.
+2026-03-09T09:24:53.9760028Z Running hooks in /etc/ca-certificates/update.d...
+2026-03-09T09:24:54.0048709Z done.
+2026-03-09T09:24:54.1107904Z CA certificates copied and updated successfully.
+2026-03-09T09:24:55.1497661Z Starting periodic command scheduler: cron.
+2026-03-09T09:24:56.3581058Z Found build manifest file at '/home/site/wwwroot/oryx-manifest.toml'. Deserializing it...
+2026-03-09T09:24:56.4438453Z Build Operation ID: 69f389772ec17729
+2026-03-09T09:24:58.6936444Z Environment Variables for Application Insight's IPA Codeless Configuration exists..
+2026-03-09T09:24:58.8409020Z Writing output script to '/opt/startup/startup.sh'
+2026-03-09T09:24:59.0432741Z Running #!/bin/sh
+2026-03-09T09:24:59.0433657Z 
+2026-03-09T09:24:59.0433760Z # Enter the source directory to make sure the script runs where the user expects
+2026-03-09T09:24:59.0433940Z cd "/home/site/wwwroot"
+2026-03-09T09:24:59.0434007Z 
+2026-03-09T09:24:59.0434073Z export NODE_PATH=/usr/local/lib/node_modules:$NODE_PATH
+2026-03-09T09:24:59.0434192Z if [ -z "$PORT" ]; then
+2026-03-09T09:24:59.0434255Z 		export PORT=8080
+2026-03-09T09:24:59.0434314Z fi
+2026-03-09T09:24:59.0434373Z 
+2026-03-09T09:24:59.0434438Z echo Found tar.gz based node_modules.
+2026-03-09T09:24:59.0434530Z extractionCommand="tar -xzf node_modules.tar.gz -C /node_modules"
+2026-03-09T09:24:59.0434599Z echo "Removing existing modules directory from root..."
+2026-03-09T09:24:59.0434662Z rm -fr /node_modules
+2026-03-09T09:24:59.0434724Z mkdir -p /node_modules
+2026-03-09T09:24:59.0434785Z echo Extracting modules...
+2026-03-09T09:24:59.0434846Z $extractionCommand
+2026-03-09T09:24:59.0434976Z export NODE_PATH="/node_modules":$NODE_PATH
+2026-03-09T09:24:59.0435045Z export PATH=/node_modules/.bin:$PATH
+2026-03-09T09:24:59.0435108Z if [ -d node_modules ]; then
+2026-03-09T09:24:59.0435172Z     mv -f node_modules _del_node_modules || true
+2026-03-09T09:24:59.0435233Z fi
+2026-03-09T09:24:59.0435289Z 
+2026-03-09T09:24:59.0435352Z if [ -d /node_modules ]; then
+2026-03-09T09:24:59.0435436Z     ln -sfn /node_modules ./node_modules 
+2026-03-09T09:24:59.0435499Z fi
+2026-03-09T09:24:59.0435557Z 
+2026-03-09T09:24:59.0435617Z echo "Done."
+2026-03-09T09:24:59.0438850Z npm start
+2026-03-09T09:24:59.1025840Z Found tar.gz based node_modules.
+2026-03-09T09:24:59.1097474Z Removing existing modules directory from root...
+2026-03-09T09:24:59.3896517Z Extracting modules...
+2026-03-09T09:35:40.8098176Z    _____                               
+2026-03-09T09:35:40.8098932Z   /  _  \ __________ _________   ____  
+2026-03-09T09:35:40.8099008Z  /  /_\  \\___   /  |  \_  __ \_/ __ \ 
+2026-03-09T09:35:40.8099209Z /    |    \/    /|  |  /|  | \/\  ___/ 
+2026-03-09T09:35:40.8099265Z \____|__  /_____ \____/ |__|    \___  >
+2026-03-09T09:35:40.8099317Z         \/      \/                  \/ 
+2026-03-09T09:35:40.8099370Z A P P   S E R V I C E   O N   L I N U X
+2026-03-09T09:35:40.8099418Z 
+2026-03-09T09:35:40.8099473Z Documentation    : http://aka.ms/webapp-linux
+2026-03-09T09:35:40.8099525Z NodeJS quickstart: https://aka.ms/node-qs
+2026-03-09T09:35:40.8099578Z NodeJS Version   : v20.20.0
+2026-03-09T09:35:40.8099631Z Instance Name    : lw1sdlwk0002KR
+2026-03-09T09:35:40.8099690Z Instance Id      : b1f06f725bded0b7a2079e20ce6f459823afa9d9e9774a45a2cbc6b445769c3a
+2026-03-09T09:35:40.8099738Z 
+2026-03-09T09:35:40.8099822Z Note: Any data outside '/home' is not persisted
+2026-03-09T09:35:48.9765385Z Starting OpenBSD Secure Shell server: sshd.
+2026-03-09T09:35:49.0160344Z WEBSITES_INCLUDE_CLOUD_CERTS is not set to true.
+2026-03-09T09:35:49.1321098Z Updating certificates in /etc/ssl/certs...
+2026-03-09T09:36:41.9034157Z rehash: warning: skipping duplicate certificate in azl_SSL.com_TLS_ECC_Root_CA_2022.pem
+2026-03-09T09:36:41.9051197Z rehash: warning: skipping duplicate certificate in azl_SSL.com_TLS_RSA_Root_CA_2022.pem
+2026-03-09T09:36:42.2757119Z rehash: warning: skipping ca-certificates.crt,it does not contain exactly one certificate or CRL
+2026-03-09T09:36:42.4737307Z 4 added, 0 removed; done.
+2026-03-09T09:36:42.4737657Z Running hooks in /etc/ca-certificates/update.d...
+2026-03-09T09:36:42.4823044Z done.
+2026-03-09T09:36:42.5713584Z CA certificates copied and updated successfully.
+2026-03-09T09:36:42.9112079Z Starting periodic command scheduler: cron.
+2026-03-09T09:36:43.2141735Z Found build manifest file at '/home/site/wwwroot/oryx-manifest.toml'. Deserializing it...
+2026-03-09T09:36:43.2253790Z Build Operation ID: 69f389772ec17729
+2026-03-09T09:36:44.2271401Z Environment Variables for Application Insight's IPA Codeless Configuration exists..
+2026-03-09T09:36:44.2674087Z Writing output script to '/opt/startup/startup.sh'
+2026-03-09T09:36:44.4328075Z Running #!/bin/sh
+2026-03-09T09:36:44.4328648Z 
+2026-03-09T09:36:44.4328722Z # Enter the source directory to make sure the script runs where the user expects
+2026-03-09T09:36:44.4328776Z cd "/home/site/wwwroot"
+2026-03-09T09:36:44.4328822Z 
+2026-03-09T09:36:44.4328877Z export NODE_PATH=/usr/local/lib/node_modules:$NODE_PATH
+2026-03-09T09:36:44.4328926Z if [ -z "$PORT" ]; then
+2026-03-09T09:36:44.4329043Z 		export PORT=8080
+2026-03-09T09:36:44.4329095Z fi
+2026-03-09T09:36:44.4329139Z 
+2026-03-09T09:36:44.4329189Z echo Found tar.gz based node_modules.
+2026-03-09T09:36:44.4329241Z extractionCommand="tar -xzf node_modules.tar.gz -C /node_modules"
+2026-03-09T09:36:44.4329292Z echo "Removing existing modules directory from root..."
+2026-03-09T09:36:44.4329341Z rm -fr /node_modules
+2026-03-09T09:36:44.4329389Z mkdir -p /node_modules
+2026-03-09T09:36:44.4329438Z echo Extracting modules...
+2026-03-09T09:36:44.4329486Z $extractionCommand
+2026-03-09T09:36:44.4329536Z export NODE_PATH="/node_modules":$NODE_PATH
+2026-03-09T09:36:44.4329585Z export PATH=/node_modules/.bin:$PATH
+2026-03-09T09:36:44.4329655Z if [ -d node_modules ]; then
+2026-03-09T09:36:44.4329707Z     mv -f node_modules _del_node_modules || true
+2026-03-09T09:36:44.4329753Z fi
+2026-03-09T09:36:44.4329797Z 
+2026-03-09T09:36:44.4329846Z if [ -d /node_modules ]; then
+2026-03-09T09:36:44.4329896Z     ln -sfn /node_modules ./node_modules 
+2026-03-09T09:36:44.4329941Z fi
+2026-03-09T09:36:44.4329985Z 
+2026-03-09T09:36:44.4330031Z echo "Done."
+2026-03-09T09:36:44.4925105Z npm start
+2026-03-09T09:36:44.4925556Z Found tar.gz based node_modules.
+2026-03-09T09:36:44.4925617Z Removing existing modules directory from root...
+2026-03-09T09:36:44.5394739Z Extracting modules...
+2026-03-09T09:36:56.4380589Z Done.
+2026-03-09T09:37:00.0979207Z npm info using npm@10.9.2
+2026-03-09T09:37:00.1074475Z npm info using node@v20.20.0
+2026-03-09T09:37:13.0819478Z 
+2026-03-09T09:37:13.0820232Z > fmp_mcp_azure@1.0.0 start
+2026-03-09T09:37:13.0820298Z > node dist/server.js
+2026-03-09T09:37:13.0820348Z 
+2026-03-09T09:37:26.0501031Z [dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  enable debug logging with { debug: true }
+2026-03-09T09:37:26.0899839Z [dotenv@17.3.1] injecting env (1) from .env.local -- tip: 🛡️ auth for agents: https://vestauth.com
+2026-03-09T09:37:26.1377493Z Warning: Server is binding to 0.0.0.0 without DNS rebinding protection. Consider using the allowedHosts option to restrict allowed hosts, or use authentication to protect your server.
+2026-03-09T09:37:40.2150957Z Loaded 247 FMP tools into the admin catalog.
+2026-03-09T09:37:40.2426992Z FMP MCP adapter listening on port 8080
+2026-03-09T10:14:01.9904811Z    _____                               
+2026-03-09T10:14:02.0295200Z   /  _  \ __________ _________   ____  
+2026-03-09T10:14:02.0295599Z  /  /_\  \\___   /  |  \_  __ \_/ __ \ 
+2026-03-09T10:14:02.0295654Z /    |    \/    /|  |  /|  | \/\  ___/ 
+2026-03-09T10:14:02.0295700Z \____|__  /_____ \____/ |__|    \___  >
+2026-03-09T10:14:02.0295749Z         \/      \/                  \/ 
+2026-03-09T10:14:02.0295879Z A P P   S E R V I C E   O N   L I N U X
+2026-03-09T10:14:02.0296913Z 
+2026-03-09T10:14:02.0296996Z Documentation    : http://aka.ms/webapp-linux
+2026-03-09T10:14:02.0297043Z NodeJS quickstart: https://aka.ms/node-qs
+2026-03-09T10:14:02.0297096Z NodeJS Version   : v20.20.0
+2026-03-09T10:14:02.0297140Z Instance Name    : lw1sdlwk0002KR
+2026-03-09T10:14:02.0297234Z Instance Id      : b1f06f725bded0b7a2079e20ce6f459823afa9d9e9774a45a2cbc6b445769c3a
+2026-03-09T10:14:02.0297283Z 
+2026-03-09T10:14:02.0297328Z Note: Any data outside '/home' is not persisted
+2026-03-09T10:14:36.6777116Z Starting OpenBSD Secure Shell server: sshd.
+2026-03-09T10:14:36.7254358Z WEBSITES_INCLUDE_CLOUD_CERTS is not set to true.
+2026-03-09T10:14:36.9803744Z Updating certificates in /etc/ssl/certs...
+2026-03-09T10:16:14.9264162Z rehash: warning: skipping duplicate certificate in azl_SSL.com_TLS_ECC_Root_CA_2022.pem
+2026-03-09T10:16:14.9265671Z rehash: warning: skipping duplicate certificate in azl_SSL.com_TLS_RSA_Root_CA_2022.pem
+2026-03-09T10:16:15.7206929Z rehash: warning: skipping ca-certificates.crt,it does not contain exactly one certificate or CRL
+2026-03-09T10:16:16.0164715Z 4 added, 0 removed; done.
+2026-03-09T10:16:16.0232776Z Running hooks in /etc/ca-certificates/update.d...
+2026-03-09T10:16:16.0620227Z done.
+2026-03-09T10:16:16.1690781Z CA certificates copied and updated successfully.
+2026-03-09T10:16:17.0034103Z Starting periodic command scheduler: cron.
+2026-03-09T10:16:17.4680445Z Could not find build manifest file at '/home/site/wwwroot/oryx-manifest.toml'
+2026-03-09T10:16:17.4710122Z Could not find operation ID in manifest. Generating an operation id...
+2026-03-09T10:16:17.4710532Z Build Operation ID: 1eb308ad-64a9-4f8e-bd3b-727293e43c2c
+2026-03-09T10:16:20.1516364Z Environment Variables for Application Insight's IPA Codeless Configuration exists..
+2026-03-09T10:16:20.2123724Z Writing output script to '/opt/startup/startup.sh'
+2026-03-09T10:16:20.5327963Z Running #!/bin/sh
+2026-03-09T10:16:20.5328613Z 
+2026-03-09T10:16:20.5328760Z # Enter the source directory to make sure the script runs where the user expects
+2026-03-09T10:16:20.5328851Z cd "/home/site/wwwroot"
+2026-03-09T10:16:20.5328920Z 
+2026-03-09T10:16:20.5328988Z export NODE_PATH=/usr/local/lib/node_modules:$NODE_PATH
+2026-03-09T10:16:20.5329144Z if [ -z "$PORT" ]; then
+2026-03-09T10:16:20.5329207Z 		export PORT=8080
+2026-03-09T10:16:20.5329266Z fi
+2026-03-09T10:16:20.5329324Z 
+2026-03-09T10:16:20.5329383Z npm start
+2026-03-09T10:16:28.9249742Z npm info using npm@10.9.2
+2026-03-09T10:16:28.9353688Z npm info using node@v20.20.0
+2026-03-09T10:16:56.7327644Z 
+2026-03-09T10:16:56.7328421Z > fmp_mcp_azure@1.0.0 start
+2026-03-09T10:16:56.7328471Z > node dist/server.js
+2026-03-09T10:16:56.7328506Z 
+2026-03-09T10:17:00.8172934Z node:internal/modules/esm/resolve:873
+2026-03-09T10:17:00.8173968Z   throw new ERR_MODULE_NOT_FOUND(packageName, fileURLToPath(base), null);
+2026-03-09T10:17:00.8174062Z         ^
+2026-03-09T10:17:00.8174131Z 
+2026-03-09T10:17:00.8174209Z Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'dotenv' imported from /home/site/wwwroot/dist/server.js
+2026-03-09T10:17:00.8174279Z     at packageResolve (node:internal/modules/esm/resolve:873:9)
+2026-03-09T10:17:00.8174348Z     at moduleResolve (node:internal/modules/esm/resolve:946:18)
+2026-03-09T10:17:00.8174445Z     at defaultResolve (node:internal/modules/esm/resolve:1188:11)
+2026-03-09T10:17:00.8174572Z     at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:708:12)
+2026-03-09T10:17:00.8174642Z     at #cachedDefaultResolve (node:internal/modules/esm/loader:657:25)
+2026-03-09T10:17:00.8174711Z     at ModuleLoader.resolve (node:internal/modules/esm/loader:640:38)
+2026-03-09T10:17:00.8174779Z     at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:264:38)
+2026-03-09T10:17:00.8174845Z     at ModuleJob._link (node:internal/modules/esm/module_job:168:49) {
+2026-03-09T10:17:00.8174935Z   code: 'ERR_MODULE_NOT_FOUND'
+2026-03-09T10:17:00.8174998Z }
+2026-03-09T10:17:00.8187170Z 
+2026-03-09T10:17:00.8187395Z Node.js v20.20.0
+2026-03-09T10:17:01.2921039Z npm http fetch GET 200 https://registry.npmjs.org/npm 7382ms
+2026-03-09T10:17:01.6164940Z npm notice
+2026-03-09T10:17:01.6165923Z npm notice New major version of npm available! 10.9.2 -> 11.11.0
+2026-03-09T10:17:01.6166029Z npm notice Changelog: https://github.com/npm/cli/releases/tag/v11.11.0
+2026-03-09T10:17:01.6166100Z npm notice To update run: npm install -g npm@11.11.0
+2026-03-09T10:17:01.6166165Z npm notice
+2026-03-09T10:19:33.9001826Z    _____                               
+2026-03-09T10:19:33.9002542Z   /  _  \ __________ _________   ____  
+2026-03-09T10:19:33.9002607Z  /  /_\  \\___   /  |  \_  __ \_/ __ \ 
+2026-03-09T10:19:33.9002659Z /    |    \/    /|  |  /|  | \/\  ___/ 
+2026-03-09T10:19:33.9002708Z \____|__  /_____ \____/ |__|    \___  >
+2026-03-09T10:19:33.9002758Z         \/      \/                  \/ 
+2026-03-09T10:19:33.9002807Z A P P   S E R V I C E   O N   L I N U X
+2026-03-09T10:19:33.9002853Z 
+2026-03-09T10:19:33.9002903Z Documentation    : http://aka.ms/webapp-linux
+2026-03-09T10:19:33.9002954Z NodeJS quickstart: https://aka.ms/node-qs
+2026-03-09T10:19:33.9003004Z NodeJS Version   : v20.20.0
+2026-03-09T10:19:33.9003054Z Instance Name    : lw1sdlwk0002KR
+2026-03-09T10:19:33.9003145Z Instance Id      : b1f06f725bded0b7a2079e20ce6f459823afa9d9e9774a45a2cbc6b445769c3a
+2026-03-09T10:19:33.9003194Z 
+2026-03-09T10:19:33.9003246Z Note: Any data outside '/home' is not persisted
+2026-03-09T10:19:37.3119753Z Starting OpenBSD Secure Shell server: sshd.
+2026-03-09T10:19:37.3487790Z WEBSITES_INCLUDE_CLOUD_CERTS is not set to true.
+2026-03-09T10:19:37.4739027Z Updating certificates in /etc/ssl/certs...
+2026-03-09T10:20:42.8207343Z rehash: warning: skipping duplicate certificate in azl_SSL.com_TLS_ECC_Root_CA_2022.pem
+2026-03-09T10:20:42.8289335Z rehash: warning: skipping duplicate certificate in azl_SSL.com_TLS_RSA_Root_CA_2022.pem
+2026-03-09T10:20:43.4578492Z rehash: warning: skipping ca-certificates.crt,it does not contain exactly one certificate or CRL
+2026-03-09T10:20:43.5231693Z 4 added, 0 removed; done.
+2026-03-09T10:20:43.5318056Z Running hooks in /etc/ca-certificates/update.d...
+2026-03-09T10:20:43.5661898Z done.
+2026-03-09T10:20:43.6801940Z CA certificates copied and updated successfully.
+2026-03-09T10:20:44.2783805Z Starting periodic command scheduler: cron.
+2026-03-09T10:20:44.7173217Z Could not find build manifest file at '/home/site/wwwroot/oryx-manifest.toml'
+2026-03-09T10:20:44.7418170Z Could not find operation ID in manifest. Generating an operation id...
+2026-03-09T10:20:44.7418416Z Build Operation ID: 6dc64dd9-2098-4ab5-a85e-2929a4163d64
+2026-03-09T10:20:45.9233548Z Environment Variables for Application Insight's IPA Codeless Configuration exists..
+2026-03-09T10:20:45.9628686Z Writing output script to '/opt/startup/startup.sh'
+2026-03-09T10:20:46.1119867Z Running #!/bin/sh
+2026-03-09T10:20:46.1120612Z 
+2026-03-09T10:20:46.1120666Z # Enter the source directory to make sure the script runs where the user expects
+2026-03-09T10:20:46.1120705Z cd "/home/site/wwwroot"
+2026-03-09T10:20:46.1120739Z 
+2026-03-09T10:20:46.1120776Z export NODE_PATH=/usr/local/lib/node_modules:$NODE_PATH
+2026-03-09T10:20:46.1120813Z if [ -z "$PORT" ]; then
+2026-03-09T10:20:46.1120848Z 		export PORT=8080
+2026-03-09T10:20:46.1120880Z fi
+2026-03-09T10:20:46.1121007Z 
+2026-03-09T10:20:46.1121043Z npm start
+2026-03-09T10:20:50.2716902Z npm info using npm@10.9.2
+2026-03-09T10:20:50.2740631Z npm info using node@v20.20.0
+2026-03-09T10:21:01.4198643Z npm http fetch GET 200 https://registry.npmjs.org/npm 1967ms
+2026-03-09T10:21:02.5273580Z 
+2026-03-09T10:21:02.5274394Z > fmp_mcp_azure@1.0.0 start
+2026-03-09T10:21:02.5274465Z > node dist/server.js
+2026-03-09T10:21:02.5274513Z 
+2026-03-09T10:21:04.1443789Z node:internal/modules/esm/resolve:873
+2026-03-09T10:21:04.1444613Z   throw new ERR_MODULE_NOT_FOUND(packageName, fileURLToPath(base), null);
+2026-03-09T10:21:04.1444681Z         ^
+2026-03-09T10:21:04.1444729Z 
+2026-03-09T10:21:04.1444786Z Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'dotenv' imported from /home/site/wwwroot/dist/server.js
+2026-03-09T10:21:04.1444840Z     at packageResolve (node:internal/modules/esm/resolve:873:9)
+2026-03-09T10:21:04.1444890Z     at moduleResolve (node:internal/modules/esm/resolve:946:18)
+2026-03-09T10:21:04.1445045Z     at defaultResolve (node:internal/modules/esm/resolve:1188:11)
+2026-03-09T10:21:04.1445110Z     at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:708:12)
+2026-03-09T10:21:04.1445163Z     at #cachedDefaultResolve (node:internal/modules/esm/loader:657:25)
+2026-03-09T10:21:04.1445215Z     at ModuleLoader.resolve (node:internal/modules/esm/loader:640:38)
+2026-03-09T10:21:04.1445271Z     at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:264:38)
+2026-03-09T10:21:04.1445323Z     at ModuleJob._link (node:internal/modules/esm/module_job:168:49) {
+2026-03-09T10:21:04.1445374Z   code: 'ERR_MODULE_NOT_FOUND'
+2026-03-09T10:21:04.1445421Z }
+2026-03-09T10:21:04.1545414Z 
+2026-03-09T10:21:04.1546117Z Node.js v20.20.0
+2026-03-09T10:21:04.2723745Z npm notice
+2026-03-09T10:21:04.2724573Z npm notice New major version of npm available! 10.9.2 -> 11.11.0
+2026-03-09T10:21:04.2724619Z npm notice Changelog: https://github.com/npm/cli/releases/tag/v11.11.0
+2026-03-09T10:21:04.2724653Z npm notice To update run: npm install -g npm@11.11.0
+2026-03-09T10:21:04.2724688Z npm notice
+2026-03-09T10:22:38.9201372Z    _____                               
+2026-03-09T10:22:38.9204978Z   /  _  \ __________ _________   ____  
+2026-03-09T10:22:38.9205163Z  /  /_\  \\___   /  |  \_  __ \_/ __ \ 
+2026-03-09T10:22:38.9205230Z /    |    \/    /|  |  /|  | \/\  ___/ 
+2026-03-09T10:22:38.9205294Z \____|__  /_____ \____/ |__|    \___  >
+2026-03-09T10:22:38.9205370Z         \/      \/                  \/ 
+2026-03-09T10:22:38.9205476Z A P P   S E R V I C E   O N   L I N U X
+2026-03-09T10:22:38.9205537Z 
+2026-03-09T10:22:38.9205610Z Documentation    : http://aka.ms/webapp-linux
+2026-03-09T10:22:38.9205680Z NodeJS quickstart: https://aka.ms/node-qs
+2026-03-09T10:22:38.9205740Z NodeJS Version   : v20.20.0
+2026-03-09T10:22:38.9205804Z Instance Name    : lw1sdlwk0002KR
+2026-03-09T10:22:38.9205898Z Instance Id      : b1f06f725bded0b7a2079e20ce6f459823afa9d9e9774a45a2cbc6b445769c3a
+2026-03-09T10:22:38.9205963Z 
+2026-03-09T10:22:38.9211382Z Note: Any data outside '/home' is not persisted
+2026-03-09T10:23:37.6670700Z Starting OpenBSD Secure Shell server: sshd.
+2026-03-09T10:23:37.7702815Z WEBSITES_INCLUDE_CLOUD_CERTS is not set to true.
+2026-03-09T10:23:38.1829254Z Updating certificates in /etc/ssl/certs...
+2026-03-09T10:25:20.8735434Z rehash: warning: skipping duplicate certificate in azl_SSL.com_TLS_ECC_Root_CA_2022.pem
+2026-03-09T10:25:20.8841203Z rehash: warning: skipping duplicate certificate in azl_SSL.com_TLS_RSA_Root_CA_2022.pem
+2026-03-09T10:25:21.3605592Z rehash: warning: skipping ca-certificates.crt,it does not contain exactly one certificate or CRL
+2026-03-09T10:25:21.4368642Z 4 added, 0 removed; done.
+2026-03-09T10:25:21.4466186Z Running hooks in /etc/ca-certificates/update.d...
+2026-03-09T10:25:21.4735854Z done.
+2026-03-09T10:25:21.5389513Z CA certificates copied and updated successfully.
+2026-03-09T10:25:21.9532514Z Starting periodic command scheduler: cron.
+2026-03-09T10:25:22.7544546Z Could not find build manifest file at '/home/site/wwwroot/oryx-manifest.toml'
+2026-03-09T10:25:22.7730138Z Could not find operation ID in manifest. Generating an operation id...
+2026-03-09T10:25:22.7730324Z Build Operation ID: 4f6adcd0-48e3-438d-b3d1-7010aedf3483
+2026-03-09T10:25:24.4394208Z Environment Variables for Application Insight's IPA Codeless Configuration exists..
+2026-03-09T10:25:24.5603222Z Writing output script to '/opt/startup/startup.sh'
+2026-03-09T10:25:24.6834168Z Running #!/bin/sh
+2026-03-09T10:25:24.6835096Z 
+2026-03-09T10:25:24.6835298Z # Enter the source directory to make sure the script runs where the user expects
+2026-03-09T10:25:24.6835387Z cd "/home/site/wwwroot"
+2026-03-09T10:25:24.6835448Z 
+2026-03-09T10:25:24.6835517Z export NODE_PATH=/usr/local/lib/node_modules:$NODE_PATH
+2026-03-09T10:25:24.6835580Z if [ -z "$PORT" ]; then
+2026-03-09T10:25:24.6835640Z 		export PORT=8080
+2026-03-09T10:25:24.6835700Z fi
+2026-03-09T10:25:24.6835787Z 
+2026-03-09T10:25:24.6926219Z npm start
+2026-03-09T10:25:28.1852933Z npm info using npm@10.9.2
+2026-03-09T10:25:28.1853737Z npm info using node@v20.20.0
+2026-03-09T10:25:38.4031493Z npm http fetch GET 200 https://registry.npmjs.org/npm 2771ms
+2026-03-09T10:25:39.0071312Z 
+2026-03-09T10:25:39.0072230Z > fmp_mcp_azure@1.0.0 start
+2026-03-09T10:25:39.0072312Z > node dist/server.js
+2026-03-09T10:25:39.0072373Z 
+2026-03-09T10:25:40.3295454Z node:internal/modules/esm/resolve:873
+2026-03-09T10:25:40.3296415Z   throw new ERR_MODULE_NOT_FOUND(packageName, fileURLToPath(base), null);
+2026-03-09T10:25:40.3296510Z         ^
+2026-03-09T10:25:40.3296587Z 
+2026-03-09T10:25:40.3296765Z Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'dotenv' imported from /home/site/wwwroot/dist/server.js
+2026-03-09T10:25:40.3296840Z     at packageResolve (node:internal/modules/esm/resolve:873:9)
+2026-03-09T10:25:40.3296907Z     at moduleResolve (node:internal/modules/esm/resolve:946:18)
+2026-03-09T10:25:40.3296975Z     at defaultResolve (node:internal/modules/esm/resolve:1188:11)
+2026-03-09T10:25:40.3297046Z     at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:708:12)
+2026-03-09T10:25:40.3297114Z     at #cachedDefaultResolve (node:internal/modules/esm/loader:657:25)
+2026-03-09T10:25:40.3297216Z     at ModuleLoader.resolve (node:internal/modules/esm/loader:640:38)
+2026-03-09T10:25:40.3297288Z     at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:264:38)
+2026-03-09T10:25:40.3297355Z     at ModuleJob._link (node:internal/modules/esm/module_job:168:49) {
+2026-03-09T10:25:40.3297419Z   code: 'ERR_MODULE_NOT_FOUND'
+2026-03-09T10:25:40.3297480Z }
+2026-03-09T10:25:40.3479754Z 
+2026-03-09T10:25:40.3481112Z Node.js v20.20.0
+2026-03-09T10:25:40.4586781Z npm notice
+2026-03-09T10:25:40.4587710Z npm notice New major version of npm available! 10.9.2 -> 11.11.0
+2026-03-09T10:25:40.4587793Z npm notice Changelog: https://github.com/npm/cli/releases/tag/v11.11.0
+2026-03-09T10:25:40.4587848Z npm notice To update run: npm install -g npm@11.11.0
+2026-03-09T10:25:40.4597500Z npm notice
+2026-03-09T10:25:56.7247512Z    _____                               
+2026-03-09T10:25:56.7247982Z   /  _  \ __________ _________   ____  
+2026-03-09T10:25:56.7248051Z  /  /_\  \\___   /  |  \_  __ \_/ __ \ 
+2026-03-09T10:25:56.7248107Z /    |    \/    /|  |  /|  | \/\  ___/ 
+2026-03-09T10:25:56.7248156Z \____|__  /_____ \____/ |__|    \___  >
+2026-03-09T10:25:56.7248205Z         \/      \/                  \/ 
+2026-03-09T10:25:56.7248355Z A P P   S E R V I C E   O N   L I N U X
+2026-03-09T10:25:56.7248405Z 
+2026-03-09T10:25:56.7248456Z Documentation    : http://aka.ms/webapp-linux
+2026-03-09T10:25:56.7248507Z NodeJS quickstart: https://aka.ms/node-qs
+2026-03-09T10:25:56.7248556Z NodeJS Version   : v20.20.0
+2026-03-09T10:25:56.7248605Z Instance Name    : lw1sdlwk0002KR
+2026-03-09T10:25:56.7248660Z Instance Id      : b1f06f725bded0b7a2079e20ce6f459823afa9d9e9774a45a2cbc6b445769c3a
+2026-03-09T10:25:56.7248707Z 
+2026-03-09T10:25:56.7248759Z Note: Any data outside '/home' is not persisted
+2026-03-09T10:26:02.5031721Z Starting OpenBSD Secure Shell server: sshd.
+2026-03-09T10:26:02.6944136Z WEBSITES_INCLUDE_CLOUD_CERTS is not set to true.
+2026-03-09T10:26:03.3611834Z Updating certificates in /etc/ssl/certs...
+2026-03-09T10:26:55.9420180Z rehash: warning: skipping duplicate certificate in azl_SSL.com_TLS_ECC_Root_CA_2022.pem
+2026-03-09T10:26:55.9578240Z rehash: warning: skipping duplicate certificate in azl_SSL.com_TLS_RSA_Root_CA_2022.pem
+2026-03-09T10:26:56.7679853Z rehash: warning: skipping ca-certificates.crt,it does not contain exactly one certificate or CRL
+2026-03-09T10:26:56.8416774Z 4 added, 0 removed; done.
+2026-03-09T10:26:56.8427333Z Running hooks in /etc/ca-certificates/update.d...
+2026-03-09T10:26:56.8551761Z done.
+2026-03-09T10:26:56.9523547Z CA certificates copied and updated successfully.
+2026-03-09T10:26:57.5440922Z Starting periodic command scheduler: cron.
+2026-03-09T10:26:58.0636453Z Could not find build manifest file at '/home/site/wwwroot/oryx-manifest.toml'
+2026-03-09T10:26:58.0745896Z Could not find operation ID in manifest. Generating an operation id...
+2026-03-09T10:26:58.0925651Z Build Operation ID: 3a837796-fbac-4c5b-b909-a175cfb34e4f
+2026-03-09T10:26:59.6571699Z Environment Variables for Application Insight's IPA Codeless Configuration exists..
+2026-03-09T10:26:59.7172657Z Writing output script to '/opt/startup/startup.sh'
+2026-03-09T10:26:59.8232133Z Running #!/bin/sh
+2026-03-09T10:26:59.8232862Z 
+2026-03-09T10:26:59.8232935Z # Enter the source directory to make sure the script runs where the user expects
+2026-03-09T10:26:59.8232985Z cd "/home/site/wwwroot"
+2026-03-09T10:26:59.8233032Z 
+2026-03-09T10:26:59.8233083Z export NODE_PATH=/usr/local/lib/node_modules:$NODE_PATH
+2026-03-09T10:26:59.8233138Z if [ -z "$PORT" ]; then
+2026-03-09T10:26:59.8233228Z 		export PORT=8080
+2026-03-09T10:26:59.8233274Z fi
+2026-03-09T10:26:59.8233320Z 
+2026-03-09T10:26:59.8247952Z npm start
+2026-03-09T10:27:04.4134027Z npm info using npm@10.9.2
+2026-03-09T10:27:04.4320703Z npm info using node@v20.20.0
+2026-03-09T10:27:12.9921146Z 
+2026-03-09T10:27:12.9921908Z > fmp_mcp_azure@1.0.0 start
+2026-03-09T10:27:12.9921979Z > node dist/server.js
+2026-03-09T10:27:12.9922026Z 
+2026-03-09T10:27:15.3601166Z node:internal/modules/esm/resolve:873
+2026-03-09T10:27:15.3601886Z   throw new ERR_MODULE_NOT_FOUND(packageName, fileURLToPath(base), null);
+2026-03-09T10:27:15.3601946Z         ^
+2026-03-09T10:27:15.3601994Z 
+2026-03-09T10:27:15.3602053Z Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'dotenv' imported from /home/site/wwwroot/dist/server.js
+2026-03-09T10:27:15.3602110Z     at packageResolve (node:internal/modules/esm/resolve:873:9)
+2026-03-09T10:27:15.3602164Z     at moduleResolve (node:internal/modules/esm/resolve:946:18)
+2026-03-09T10:27:15.3602323Z     at defaultResolve (node:internal/modules/esm/resolve:1188:11)
+2026-03-09T10:27:15.3602383Z     at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:708:12)
+2026-03-09T10:27:15.3602437Z     at #cachedDefaultResolve (node:internal/modules/esm/loader:657:25)
+2026-03-09T10:27:15.3602489Z     at ModuleLoader.resolve (node:internal/modules/esm/loader:640:38)
+2026-03-09T10:27:15.3602543Z     at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:264:38)
+2026-03-09T10:27:15.3602594Z     at ModuleJob._link (node:internal/modules/esm/module_job:168:49) {
+2026-03-09T10:27:15.3602644Z   code: 'ERR_MODULE_NOT_FOUND'
+2026-03-09T10:27:15.3602690Z }
+2026-03-09T10:27:15.3805422Z 
+2026-03-09T10:27:15.3814187Z Node.js v20.20.0
+2026-03-09T10:27:15.4663790Z npm http fetch GET 200 https://registry.npmjs.org/npm 4279ms
+2026-03-09T10:27:15.4947805Z npm notice
+2026-03-09T10:27:15.4948544Z npm notice New major version of npm available! 10.9.2 -> 11.11.0
+2026-03-09T10:27:15.4948589Z npm notice Changelog: https://github.com/npm/cli/releases/tag/v11.11.0
+2026-03-09T10:27:15.4948624Z npm notice To update run: npm install -g npm@11.11.0
+2026-03-09T10:27:15.4948658Z npm notice
+2026-03-09T10:29:16.8601069Z    _____                               
+2026-03-09T10:29:16.8601764Z   /  _  \ __________ _________   ____  
+2026-03-09T10:29:16.8601810Z  /  /_\  \\___   /  |  \_  __ \_/ __ \ 
+2026-03-09T10:29:16.8601844Z /    |    \/    /|  |  /|  | \/\  ___/ 
+2026-03-09T10:29:16.8601878Z \____|__  /_____ \____/ |__|    \___  >
+2026-03-09T10:29:16.8601912Z         \/      \/                  \/ 
+2026-03-09T10:29:16.8601946Z A P P   S E R V I C E   O N   L I N U X
+2026-03-09T10:29:16.8601975Z 
+2026-03-09T10:29:16.8602007Z Documentation    : http://aka.ms/webapp-linux
+2026-03-09T10:29:16.8602038Z NodeJS quickstart: https://aka.ms/node-qs
+2026-03-09T10:29:16.8602075Z NodeJS Version   : v20.20.0
+2026-03-09T10:29:16.8602219Z Instance Name    : lw1sdlwk0002KR
+2026-03-09T10:29:16.8602256Z Instance Id      : b1f06f725bded0b7a2079e20ce6f459823afa9d9e9774a45a2cbc6b445769c3a
+2026-03-09T10:29:16.8602285Z 
+2026-03-09T10:29:16.8602316Z Note: Any data outside '/home' is not persisted
+2026-03-09T10:29:29.5531136Z Starting OpenBSD Secure Shell server: sshd.
+2026-03-09T10:29:29.5985454Z WEBSITES_INCLUDE_CLOUD_CERTS is not set to true.
+2026-03-09T10:29:29.7724704Z Updating certificates in /etc/ssl/certs...
+2026-03-09T10:30:40.0380528Z rehash: warning: skipping duplicate certificate in azl_SSL.com_TLS_ECC_Root_CA_2022.pem
+2026-03-09T10:30:40.0568535Z rehash: warning: skipping duplicate certificate in azl_SSL.com_TLS_RSA_Root_CA_2022.pem
+2026-03-09T10:30:40.7880904Z rehash: warning: skipping ca-certificates.crt,it does not contain exactly one certificate or CRL
+2026-03-09T10:30:40.8710641Z 4 added, 0 removed; done.
+2026-03-09T10:30:40.8783465Z Running hooks in /etc/ca-certificates/update.d...
+2026-03-09T10:30:40.8948206Z done.
+2026-03-09T10:30:41.0333734Z CA certificates copied and updated successfully.
+2026-03-09T10:30:41.4672125Z Starting periodic command scheduler: cron.
+2026-03-09T10:30:41.8419110Z Could not find build manifest file at '/home/site/wwwroot/oryx-manifest.toml'
+2026-03-09T10:30:41.8510240Z Could not find operation ID in manifest. Generating an operation id...
+2026-03-09T10:30:41.8510552Z Build Operation ID: d7c3bcd0-76fd-47ec-89ec-c87185aa6875
+2026-03-09T10:30:42.9868125Z Environment Variables for Application Insight's IPA Codeless Configuration exists..
+2026-03-09T10:30:43.0492751Z Writing output script to '/opt/startup/startup.sh'
+2026-03-09T10:30:43.1663817Z Running #!/bin/sh
+2026-03-09T10:30:43.1664492Z 
+2026-03-09T10:30:43.1664563Z # Enter the source directory to make sure the script runs where the user expects
+2026-03-09T10:30:43.1664619Z cd "/home/site/wwwroot"
+2026-03-09T10:30:43.1664670Z 
+2026-03-09T10:30:43.1664723Z export NODE_PATH=/usr/local/lib/node_modules:$NODE_PATH
+2026-03-09T10:30:43.1664772Z if [ -z "$PORT" ]; then
+2026-03-09T10:30:43.1664820Z 		export PORT=8080
+2026-03-09T10:30:43.1664867Z fi
+2026-03-09T10:30:43.1665022Z 
+2026-03-09T10:30:43.1921624Z npm start
+2026-03-09T10:30:45.7892102Z npm info using npm@10.9.2
+2026-03-09T10:30:45.8002440Z npm info using node@v20.20.0
+2026-03-09T10:30:51.6807900Z 
+2026-03-09T10:30:51.6808371Z > fmp_mcp_azure@1.0.0 start
+2026-03-09T10:30:51.6808437Z > node dist/server.js
+2026-03-09T10:30:51.6808485Z 
+2026-03-09T10:30:53.1166998Z node:internal/modules/esm/resolve:873
+2026-03-09T10:30:53.1167733Z   throw new ERR_MODULE_NOT_FOUND(packageName, fileURLToPath(base), null);
+2026-03-09T10:30:53.1167800Z         ^
+2026-03-09T10:30:53.1167853Z 
+2026-03-09T10:30:53.1167914Z Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'dotenv' imported from /home/site/wwwroot/dist/server.js
+2026-03-09T10:30:53.1167973Z     at packageResolve (node:internal/modules/esm/resolve:873:9)
+2026-03-09T10:30:53.1168028Z     at moduleResolve (node:internal/modules/esm/resolve:946:18)
+2026-03-09T10:30:53.1168083Z     at defaultResolve (node:internal/modules/esm/resolve:1188:11)
+2026-03-09T10:30:53.1168139Z     at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:708:12)
+2026-03-09T10:30:53.1168194Z     at #cachedDefaultResolve (node:internal/modules/esm/loader:657:25)
+2026-03-09T10:30:53.1168250Z     at ModuleLoader.resolve (node:internal/modules/esm/loader:640:38)
+2026-03-09T10:30:53.1168345Z     at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:264:38)
+2026-03-09T10:30:53.1168403Z     at ModuleJob._link (node:internal/modules/esm/module_job:168:49) {
+2026-03-09T10:30:53.1168455Z   code: 'ERR_MODULE_NOT_FOUND'
+2026-03-09T10:30:53.1168506Z }
+2026-03-09T10:30:53.1370257Z 
+2026-03-09T10:30:53.1370642Z Node.js v20.20.0
+2026-03-09T10:30:53.2423207Z npm http fetch GET 200 https://registry.npmjs.org/npm 2412ms
+2026-03-09T10:30:53.3119595Z npm notice
+2026-03-09T10:30:53.3120386Z npm notice New major version of npm available! 10.9.2 -> 11.11.0
+2026-03-09T10:30:53.3120453Z npm notice Changelog: https://github.com/npm/cli/releases/tag/v11.11.0
+2026-03-09T10:30:53.3120626Z npm notice To update run: npm install -g npm@11.11.0
+2026-03-09T10:30:53.3120677Z npm notice

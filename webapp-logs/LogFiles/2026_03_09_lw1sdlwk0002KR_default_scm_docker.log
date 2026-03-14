@@ -1,0 +1,293 @@
+2026-03-09T03:59:40.9773574Z     __ __          __      __    _ __     
+2026-03-09T03:59:41.2833174Z    / //_/_  _ ____/ /_  __/ /   (_) /____ 
+2026-03-09T03:59:41.2834431Z   / ,< / / / / __  / / / / /   / / __/ _  
+2026-03-09T03:59:41.2834718Z  / /| / /_/ / /_/ / /_/ / /___/ / /_/  __/
+2026-03-09T03:59:41.2834816Z /_/ |_\__,_/\__,_/\__,_/_____/_/\__/\___/ 
+2026-03-09T03:59:41.2834889Z 
+2026-03-09T03:59:41.2835065Z                                           
+2026-03-09T03:59:41.2835155Z DEBUG CONSOLE | AZURE APP SERVICE ON LINUX
+2026-03-09T03:59:41.2835229Z 
+2026-03-09T03:59:41.2835392Z Documentation: http://aka.ms/webapp-linux
+2026-03-09T03:59:41.2835487Z Kudu Version : 20260204.5
+2026-03-09T03:59:41.2835588Z Commit       : f2123a3d94768058c9d9e002efc0a31e9c1580a3
+2026-03-09T03:59:41.2835676Z Instance Name: lw1sdlwk0002KR
+2026-03-09T03:59:41.2835813Z Instance Id  : b1f06f725bded0b7a2079e20ce6f459823afa9d9e9774a45a2cbc6b445769c3a
+2026-03-09T03:59:41.2835886Z 
+2026-03-09T03:59:42.0774659Z chown: changing ownership of '/temp': Operation not permitted
+2026-03-09T03:59:42.1236720Z chmod: changing permissions of '/temp': Operation not permitted
+2026-03-09T03:59:57.9328306Z Restarting OpenBSD Secure Shell server: sshd.
+2026-03-09T03:59:59.1131325Z node not running, starting node /opt/webssh/index.js
+2026-03-09T04:00:41.7788202Z Mon Mar 9 04:00:41 UTC 2026 running .net core
+2026-03-09T04:00:44.9145481Z Startup : 04.00.44.846237
+2026-03-09T04:00:45.0421230Z Configure Services : 04.00.45.041706
+2026-03-09T04:00:46.4180037Z Configure : 04.00.46.417352
+2026-03-09T04:00:47.5350810Z Setting Up Routes : 04.00.47.534758
+2026-03-09T04:00:47.5917415Z Exiting Configure : 04.00.47.591528
+2026-03-09T04:00:47.8956698Z warn: Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager[35]
+2026-03-09T04:00:47.8959655Z       No XML encryptor configured. Key {73b4e922-ea16-4915-924e-7a7096b773fe} may be persisted to storage in unencrypted form.
+2026-03-09T04:00:48.3837674Z Hosting environment: Production
+2026-03-09T04:00:48.3845131Z Content root path: /opt/Kudu
+2026-03-09T04:00:48.3854107Z Now listening on: http://0.0.0.0:8181
+2026-03-09T04:00:48.3856157Z Application started. Press Ctrl+C to shut down.
+2026-03-09T04:01:03.2498433Z Deploy Async
+2026-03-09T04:01:33.6979072Z ................
+2026-03-09T04:01:33.7146032Z Operation performed by Microsoft Oryx, https://github.com/Microsoft/Oryx
+2026-03-09T04:01:33.8007241Z You can report issues at https://github.com/Microsoft/Oryx/issues
+2026-03-09T04:01:33.8334948Z 
+2026-03-09T04:01:33.8740767Z Oryx Version: 0.2.20260204.1+0fdbe200b286be083841ff7fa201c6c2316dc6b9, Commit: 0fdbe200b286be083841ff7fa201c6c2316dc6b9, ReleaseTagName: 20260204.1
+2026-03-09T04:01:33.9041158Z 
+2026-03-09T04:01:33.9408643Z Build Operation ID: 69f389772ec17729
+2026-03-09T04:01:33.9755998Z Repository Commit : 5f9123c2-8a5c-479a-a8ed-cd6d78f5688d
+2026-03-09T04:01:34.0227332Z OS Type           : bookworm
+2026-03-09T04:01:34.0673861Z Image Type        : githubactions
+2026-03-09T04:01:34.1820860Z 
+2026-03-09T04:01:34.2302540Z Primary SDK Storage URL: https://oryx-cdn.microsoft.io
+2026-03-09T04:01:34.2839551Z Backup SDK Storage URL: 
+2026-03-09T04:01:34.3289261Z Detecting platforms...
+2026-03-09T04:01:34.3621430Z External SDK provider is enabled.
+2026-03-09T04:01:35.7461504Z Requesting metadata for platform nodejs from external SDK provider
+2026-03-09T04:01:37.4715162Z Requesting metadata for platform nodejs from external SDK provider
+2026-03-09T04:01:37.8927196Z Successfully requested blob for platform nodejs, blobName defaultVersion.bookworm.txt, available at /var/OryxSdks/nodejs/defaultVersion.bookworm.txt
+2026-03-09T04:01:38.8200013Z Detected following platforms:
+2026-03-09T04:01:38.8630991Z   nodejs: 20.20.0
+2026-03-09T04:01:38.9085337Z Requesting metadata for platform nodejs from external SDK provider
+2026-03-09T04:01:43.4320481Z Successfully requested blob for platform nodejs, blobName nodejs-bookworm-20.20.0.tar.gz, available at /var/OryxSdks/nodejs/nodejs-bookworm-20.20.0.tar.gz
+2026-03-09T04:01:45.5407046Z Version '20.20.0' of platform 'nodejs' is not installed. Generating script to install it...
+2026-03-09T04:01:47.1553653Z Detected the following frameworks: Typescript,Express
+2026-03-09T04:01:48.1571170Z 
+2026-03-09T04:01:48.3461404Z Using intermediate directory '/tmp/8de7d907d83486d'.
+2026-03-09T04:01:48.3823842Z 
+2026-03-09T04:01:48.4353478Z Copying files to the intermediate directory...
+2026-03-09T04:01:48.5701199Z Copying files to intermediate directory done in 0 sec(s).
+2026-03-09T04:01:48.6761651Z 
+2026-03-09T04:01:48.7427517Z Source directory     : /tmp/8de7d907d83486d
+2026-03-09T04:01:48.7996654Z Destination directory: /home/site/wwwroot
+2026-03-09T04:01:48.8374972Z 
+2026-03-09T04:01:48.9001041Z Installing platform...
+2026-03-09T04:01:48.9454127Z 
+2026-03-09T04:01:49.0200671Z Downloading and extracting 'nodejs' version '20.20.0' to '/tmp/oryx/platforms/nodejs/20.20.0'...
+2026-03-09T04:01:49.1112803Z Detected image debian flavor: bookworm.
+2026-03-09T04:01:49.1582669Z Skipping download of nodejs version 20.20.0 as it is available in external sdk provider cache...
+2026-03-09T04:01:49.2624990Z Extracting contents...
+2026-03-09T04:03:17.0236689Z ................................................................................
+2026-03-09T04:03:17.0409589Z Successfully extracted nodejs version 20.20.0 from external sdk provider cache...
+2026-03-09T04:03:17.2029218Z 
+2026-03-09T04:03:17.2555420Z Platform installation done in 89 sec(s).
+2026-03-09T04:03:18.1467743Z Running build script snippets...
+2026-03-09T04:03:18.2182494Z Removing existing manifest file
+2026-03-09T04:03:18.2746686Z Creating directory for command manifest file if it does not exist
+2026-03-09T04:03:18.4324682Z Creating a manifest file...
+2026-03-09T04:03:18.4809068Z Node Build Command Manifest file created.
+2026-03-09T04:03:18.5454091Z 
+2026-03-09T04:03:18.5816714Z Using Node version:
+2026-03-09T04:03:19.6411445Z v20.20.0
+2026-03-09T04:03:19.7792033Z 
+2026-03-09T04:03:19.8496107Z Using Npm version:
+2026-03-09T04:03:22.0499127Z 10.8.2
+2026-03-09T04:03:22.1775572Z 
+2026-03-09T04:03:22.2592493Z Running 'npm install'...
+2026-03-09T04:03:22.3105705Z 
+2026-03-09T04:04:23.9309223Z ........................................................
+2026-03-09T04:04:23.9383848Z 
+2026-03-09T04:04:23.9978688Z added 109 packages, and audited 110 packages in 1m
+2026-03-09T04:04:24.1140418Z 
+2026-03-09T04:04:24.1645198Z 31 packages are looking for funding
+2026-03-09T04:04:24.2102423Z   run `npm fund` for details
+2026-03-09T04:04:24.3297394Z 
+2026-03-09T04:04:24.4171820Z npm notice
+2026-03-09T04:04:24.4705838Z found 0 vulnerabilities
+2026-03-09T04:04:24.5725999Z npm notice New major version of npm available! 10.8.2 -> 11.11.0
+2026-03-09T04:04:24.6036187Z npm notice Changelog: https://github.com/npm/cli/releases/tag/v11.11.0
+2026-03-09T04:04:24.6361950Z 
+2026-03-09T04:04:24.6615340Z Running 'npm run build'...
+2026-03-09T04:04:24.7115883Z 
+2026-03-09T04:04:24.7181900Z npm notice To update run: npm install -g npm@11.11.0
+2026-03-09T04:04:24.7572560Z npm notice
+2026-03-09T04:04:26.1172073Z 
+2026-03-09T04:04:26.1583519Z > fmp_mcp_azure@1.0.0 build
+2026-03-09T04:04:26.2200442Z > tsc -p tsconfig.json
+2026-03-09T04:04:26.2837141Z 
+2026-03-09T04:05:26.5811824Z .......................................................
+2026-03-09T04:05:26.5891675Z 
+2026-03-09T04:05:26.6485565Z Zipping existing node_modules folder...
+2026-03-09T04:05:51.6226611Z ....................
+2026-03-09T04:05:51.6303902Z Done in 25 sec(s).
+2026-03-09T04:05:51.7062841Z Build script snippets done in 153 sec(s).
+2026-03-09T04:05:51.7327581Z Preparing output...
+2026-03-09T04:05:51.7817568Z Using standard output preparation...
+2026-03-09T04:05:51.8042867Z 
+2026-03-09T04:05:51.8524342Z Copying files to destination directory '/home/site/wwwroot'...
+2026-03-09T04:05:52.7156002Z Copying to destination directory done in 1 sec(s).
+2026-03-09T04:05:52.8610448Z Total time for destination directory preparation done in 1 sec(s).
+2026-03-09T04:05:52.9021228Z 
+2026-03-09T04:05:52.9609396Z Removing existing manifest file
+2026-03-09T04:05:53.1913887Z Creating a manifest file...
+2026-03-09T04:05:53.2501558Z Manifest file created.
+2026-03-09T04:05:53.3050539Z Copying .ostype to manifest output directory.
+2026-03-09T04:05:53.3268153Z 
+2026-03-09T04:05:53.3468032Z Total execution done in 245 sec(s).
+2026-03-09T04:34:43.7752695Z     __ __          __      __    _ __     
+2026-03-09T04:34:43.7907071Z    / //_/_  _ ____/ /_  __/ /   (_) /____ 
+2026-03-09T04:34:43.7907571Z   / ,< / / / / __  / / / / /   / / __/ _  
+2026-03-09T04:34:43.7907617Z  / /| / /_/ / /_/ / /_/ / /___/ / /_/  __/
+2026-03-09T04:34:43.7907653Z /_/ |_\__,_/\__,_/\__,_/_____/_/\__/\___/ 
+2026-03-09T04:34:43.7907730Z 
+2026-03-09T04:34:43.7907771Z                                           
+2026-03-09T04:34:43.7907861Z DEBUG CONSOLE | AZURE APP SERVICE ON LINUX
+2026-03-09T04:34:43.7907892Z 
+2026-03-09T04:34:43.7907927Z Documentation: http://aka.ms/webapp-linux
+2026-03-09T04:34:43.7907959Z Kudu Version : 20260204.5
+2026-03-09T04:34:43.7907993Z Commit       : f2123a3d94768058c9d9e002efc0a31e9c1580a3
+2026-03-09T04:34:43.7908025Z Instance Name: lw1sdlwk0002KR
+2026-03-09T04:34:43.7908098Z Instance Id  : b1f06f725bded0b7a2079e20ce6f459823afa9d9e9774a45a2cbc6b445769c3a
+2026-03-09T04:34:43.7908129Z 
+2026-03-09T04:34:48.2831795Z chown: changing ownership of '/temp': Operation not permitted
+2026-03-09T04:34:48.3663988Z chmod: changing permissions of '/temp': Operation not permitted
+2026-03-09T04:35:12.6221373Z Restarting OpenBSD Secure Shell server: sshd.
+2026-03-09T04:35:13.1826446Z node not running, starting node /opt/webssh/index.js
+2026-03-09T04:36:44.5648745Z Mon Mar 9 04:36:44 UTC 2026 running .net core
+2026-03-09T04:37:03.1185190Z Startup : 04.37.02.071120
+2026-03-09T04:37:04.9003387Z Configure Services : 04.37.04.899052
+2026-03-09T04:37:11.4325865Z Configure : 04.37.11.432282
+2026-03-09T04:37:24.1787912Z Setting Up Routes : 04.37.24.173701
+2026-03-09T07:11:02.9497657Z     __ __          __      __    _ __     
+2026-03-09T07:11:02.9528872Z    / //_/_  _ ____/ /_  __/ /   (_) /____ 
+2026-03-09T07:11:02.9529147Z   / ,< / / / / __  / / / / /   / / __/ _  
+2026-03-09T07:11:02.9529206Z  / /| / /_/ / /_/ / /_/ / /___/ / /_/  __/
+2026-03-09T07:11:02.9529269Z /_/ |_\__,_/\__,_/\__,_/_____/_/\__/\___/ 
+2026-03-09T07:11:02.9529350Z 
+2026-03-09T07:11:02.9529417Z                                           
+2026-03-09T07:11:02.9529528Z DEBUG CONSOLE | AZURE APP SERVICE ON LINUX
+2026-03-09T07:11:02.9529583Z 
+2026-03-09T07:11:02.9529642Z Documentation: http://aka.ms/webapp-linux
+2026-03-09T07:11:02.9529699Z Kudu Version : 20260204.5
+2026-03-09T07:11:02.9529758Z Commit       : f2123a3d94768058c9d9e002efc0a31e9c1580a3
+2026-03-09T07:11:02.9529814Z Instance Name: lw1sdlwk0002KR
+2026-03-09T07:11:02.9529884Z Instance Id  : b1f06f725bded0b7a2079e20ce6f459823afa9d9e9774a45a2cbc6b445769c3a
+2026-03-09T07:11:02.9529937Z 
+2026-03-09T07:11:09.1540452Z chown: changing ownership of '/temp': Operation not permitted
+2026-03-09T07:11:09.3253384Z chmod: changing permissions of '/temp': Operation not permitted
+2026-03-09T07:11:25.8887146Z Restarting OpenBSD Secure Shell server: sshd.
+2026-03-09T07:11:26.3546971Z node not running, starting node /opt/webssh/index.js
+2026-03-09T07:12:12.1573982Z Mon Mar 9 07:12:12 UTC 2026 running .net core
+2026-03-09T07:12:20.5947873Z Startup : 07.12.20.451347
+2026-03-09T07:12:20.7618947Z Configure Services : 07.12.20.761619
+2026-03-09T07:12:22.2945695Z Configure : 07.12.22.293587
+2026-03-09T07:12:25.7354796Z Setting Up Routes : 07.12.25.728974
+2026-03-09T07:12:25.8599651Z Exiting Configure : 07.12.25.859550
+2026-03-09T07:12:28.1355689Z Hosting environment: Production
+2026-03-09T07:12:28.1434635Z Content root path: /opt/Kudu
+2026-03-09T07:12:28.1435494Z Now listening on: http://0.0.0.0:8181
+2026-03-09T07:12:28.1436820Z Application started. Press Ctrl+C to shut down.
+2026-03-09T09:21:32.0792628Z     __ __          __      __    _ __     
+2026-03-09T09:21:32.0896616Z    / //_/_  _ ____/ /_  __/ /   (_) /____ 
+2026-03-09T09:21:32.0896988Z   / ,< / / / / __  / / / / /   / / __/ _  
+2026-03-09T09:21:32.0897057Z  / /| / /_/ / /_/ / /_/ / /___/ / /_/  __/
+2026-03-09T09:21:32.0897117Z /_/ |_\__,_/\__,_/\__,_/_____/_/\__/\___/ 
+2026-03-09T09:21:32.0897187Z 
+2026-03-09T09:21:32.0897252Z                                           
+2026-03-09T09:21:32.0897378Z DEBUG CONSOLE | AZURE APP SERVICE ON LINUX
+2026-03-09T09:21:32.0897432Z 
+2026-03-09T09:21:32.0897492Z Documentation: http://aka.ms/webapp-linux
+2026-03-09T09:21:32.0897549Z Kudu Version : 20260204.5
+2026-03-09T09:21:32.0897608Z Commit       : f2123a3d94768058c9d9e002efc0a31e9c1580a3
+2026-03-09T09:21:32.0897665Z Instance Name: lw1sdlwk0002KR
+2026-03-09T09:21:32.0897737Z Instance Id  : b1f06f725bded0b7a2079e20ce6f459823afa9d9e9774a45a2cbc6b445769c3a
+2026-03-09T09:21:32.0897790Z 
+2026-03-09T09:21:35.1839964Z chown: changing ownership of '/temp': Operation not permitted
+2026-03-09T09:21:35.2524211Z chmod: changing permissions of '/temp': Operation not permitted
+2026-03-09T09:23:01.5803317Z Restarting OpenBSD Secure Shell server: sshd.
+2026-03-09T09:23:03.0427234Z node not running, starting node /opt/webssh/index.js
+2026-03-09T09:24:57.8470546Z Mon Mar 9 09:24:57 UTC 2026 running .net core
+2026-03-09T09:25:09.6533730Z Startup : 09.25.09.515246
+2026-03-09T09:25:10.8976088Z Configure Services : 09.25.10.876327
+2026-03-09T09:25:19.0238026Z Configure : 09.25.19.023485
+2026-03-09T09:25:21.4061513Z Setting Up Routes : 09.25.21.405826
+2026-03-09T09:25:22.0611204Z Exiting Configure : 09.25.22.049968
+2026-03-09T10:12:01.8595268Z     __ __          __      __    _ __     
+2026-03-09T10:12:01.9091248Z    / //_/_  _ ____/ /_  __/ /   (_) /____ 
+2026-03-09T10:12:01.9091772Z   / ,< / / / / __  / / / / /   / / __/ _  
+2026-03-09T10:12:01.9228091Z  / /| / /_/ / /_/ / /_/ / /___/ / /_/  __/
+2026-03-09T10:12:01.9228420Z /_/ |_\__,_/\__,_/\__,_/_____/_/\__/\___/ 
+2026-03-09T10:12:01.9228469Z 
+2026-03-09T10:12:01.9228520Z                                           
+2026-03-09T10:12:01.9228565Z DEBUG CONSOLE | AZURE APP SERVICE ON LINUX
+2026-03-09T10:12:01.9228723Z 
+2026-03-09T10:12:01.9228768Z Documentation: http://aka.ms/webapp-linux
+2026-03-09T10:12:01.9228810Z Kudu Version : 20260204.5
+2026-03-09T10:12:01.9228854Z Commit       : f2123a3d94768058c9d9e002efc0a31e9c1580a3
+2026-03-09T10:12:01.9228897Z Instance Name: lw1sdlwk0002KR
+2026-03-09T10:12:01.9229023Z Instance Id  : b1f06f725bded0b7a2079e20ce6f459823afa9d9e9774a45a2cbc6b445769c3a
+2026-03-09T10:12:01.9229064Z 
+2026-03-09T10:12:03.8527581Z chown: changing ownership of '/temp': Operation not permitted
+2026-03-09T10:12:03.8731427Z chmod: changing permissions of '/temp': Operation not permitted
+2026-03-09T10:12:18.6736801Z Restarting OpenBSD Secure Shell server: sshd.
+2026-03-09T10:12:19.7045673Z node not running, starting node /opt/webssh/index.js
+2026-03-09T10:13:14.2070713Z Mon Mar 9 10:13:14 UTC 2026 running .net core
+2026-03-09T10:13:16.9983065Z Startup : 10.13.16.960789
+2026-03-09T10:13:17.0410732Z Configure Services : 10.13.17.040163
+2026-03-09T10:13:17.8946972Z Configure : 10.13.17.894430
+2026-03-09T10:13:18.7208493Z Setting Up Routes : 10.13.18.720027
+2026-03-09T10:13:18.8151608Z Exiting Configure : 10.13.18.814869
+2026-03-09T10:13:20.1936365Z Hosting environment: Production
+2026-03-09T10:13:20.2008955Z Content root path: /opt/Kudu
+2026-03-09T10:13:20.2026669Z Now listening on: http://0.0.0.0:8181
+2026-03-09T10:13:20.2127316Z Application started. Press Ctrl+C to shut down.
+2026-03-09T10:13:29.5970693Z Deploy Async
+2026-03-09T10:13:33.5086262Z Run rsync from: /tmp/zipdeploy/extracted/ to: /home/site/wwwroot/ in 8 parallel threads
+2026-03-09T10:13:33.6912044Z Delete options: clean=False, use manifest=False, directory to ignore=
+2026-03-09T10:13:33.7801268Z Prev manifest = /opt/Kudu/Scripts/firstDeploymentManifest and next /home/site/deployments/49f080e1-ea8c-4a36-a132-3c224217a9e8/manifest
+2026-03-09T10:13:33.8562585Z Cleaning up /tmp//filelist.txt and /tmp//splits
+2026-03-09T10:13:33.9355904Z Creating a list of all files at /tmp//filelist.txt
+2026-03-09T10:13:34.0390247Z No directory to exclude.
+2026-03-09T10:13:34.1291122Z Created /tmp//filelist.txt. Total number of files to be synced = 1.
+2026-03-09T10:13:34.1405620Z Created batches from the list of files. Processing 1 files in each thread
+2026-03-09T10:13:34.1483586Z Running rsync for filelist /tmp//splits/split.aa from /tmp/zipdeploy/extracted/ to /home/site/wwwroot/
+2026-03-09T10:13:34.2014805Z 
+2026-03-09T10:13:34.2378983Z Number of files: 2 (reg: 1, dir: 1)
+2026-03-09T10:13:34.2514676Z Number of created files: 0
+2026-03-09T10:13:34.2609552Z Number of deleted files: 0
+2026-03-09T10:13:34.2884432Z Number of regular files transferred: 1
+2026-03-09T10:13:34.3197840Z Total file size: 16.08K bytes
+2026-03-09T10:13:34.3564271Z Total transferred file size: 16.08K bytes
+2026-03-09T10:13:34.3687209Z Literal data: 16.08K bytes
+2026-03-09T10:13:34.3792101Z Matched data: 0 bytes
+2026-03-09T10:13:34.3961036Z File list size: 0
+2026-03-09T10:13:34.4404795Z File list generation time: 0.001 seconds
+2026-03-09T10:13:34.4659363Z File list transfer time: 0.000 seconds
+2026-03-09T10:13:34.5169194Z Total bytes sent: 4.62K
+2026-03-09T10:13:34.5398124Z Total bytes received: 38
+2026-03-09T10:13:34.5636958Z 
+2026-03-09T10:13:34.5906793Z sent 4.62K bytes  received 38 bytes  3.10K bytes/sec
+2026-03-09T10:13:34.6345834Z total size is 16.08K  speedup is 3.45
+2026-03-09T10:13:34.6544587Z Attempt 1: Rsync for filelist /tmp//splits/split.aa completed with exit code 0
+2026-03-09T10:13:34.6746878Z Completed successfully in 1 seconds
+2026-03-09T10:21:50.2003383Z     __ __          __      __    _ __     
+2026-03-09T10:21:50.2074364Z    / //_/_  _ ____/ /_  __/ /   (_) /____ 
+2026-03-09T10:21:50.2074634Z   / ,< / / / / __  / / / / /   / / __/ _  
+2026-03-09T10:21:50.2074674Z  / /| / /_/ / /_/ / /_/ / /___/ / /_/  __/
+2026-03-09T10:21:50.2074712Z /_/ |_\__,_/\__,_/\__,_/_____/_/\__/\___/ 
+2026-03-09T10:21:50.2074758Z 
+2026-03-09T10:21:50.2074804Z                                           
+2026-03-09T10:21:50.2074867Z DEBUG CONSOLE | AZURE APP SERVICE ON LINUX
+2026-03-09T10:21:50.2074897Z 
+2026-03-09T10:21:50.2074929Z Documentation: http://aka.ms/webapp-linux
+2026-03-09T10:21:50.2074962Z Kudu Version : 20260204.5
+2026-03-09T10:21:50.2074995Z Commit       : f2123a3d94768058c9d9e002efc0a31e9c1580a3
+2026-03-09T10:21:50.2075026Z Instance Name: lw1sdlwk0002KR
+2026-03-09T10:21:50.2075075Z Instance Id  : b1f06f725bded0b7a2079e20ce6f459823afa9d9e9774a45a2cbc6b445769c3a
+2026-03-09T10:21:50.2075104Z 
+2026-03-09T10:21:51.0679014Z chown: changing ownership of '/temp': Operation not permitted
+2026-03-09T10:21:51.1271814Z chmod: changing permissions of '/temp': Operation not permitted
+2026-03-09T10:21:57.4531270Z Restarting OpenBSD Secure Shell server: sshd.
+2026-03-09T10:21:57.6878327Z node not running, starting node /opt/webssh/index.js
+2026-03-09T10:23:52.3377815Z Mon Mar 9 10:23:52 UTC 2026 running .net core
+2026-03-09T10:24:10.4092047Z Startup : 10.24.09.799792
+2026-03-09T10:24:11.2719986Z Configure Services : 10.24.11.270661
+2026-03-09T10:24:19.7544857Z Configure : 10.24.19.753929
+2026-03-09T10:24:23.6476328Z Setting Up Routes : 10.24.23.647394
+2026-03-09T10:24:24.1128797Z Exiting Configure : 10.24.24.112499
+2026-03-09T10:24:26.2807389Z Hosting environment: Production
+2026-03-09T10:24:26.4714178Z Content root path: /opt/Kudu
+2026-03-09T10:24:26.4715153Z Now listening on: http://0.0.0.0:8181
+2026-03-09T10:24:26.4715267Z Application started. Press Ctrl+C to shut down.

@@ -1,0 +1,3 @@
+<step title="Startup Request" date="2026-03-09T10:27:51.749" instance="b1f06f" url="/logstream" method="GET" type="request" pid="849,1,7" ScmType="None" SCM_DO_BUILD_DURING_DEPLOYMENT="True" >
+  <step title="Cleanup Xml Logs" date="2026-03-09T10:27:51.769" /><!-- duration: 8ms -->
+</step><!-- duration: 58ms -->

@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FMP Tool Curator</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero">
+        <div class="hero-head">
+          <p class="eyebrow">Microsoft Copilot Studio · MCP Curator</p>
+          <h1>FMP Tool Curator</h1>
+          <p class="hero-copy">Pick a bundle pack, refine it, or build a custom set — then publish a curated MCP profile for Copilot Studio.</p>
+          <div class="hero-badge" id="hero-badge"></div>
+        </div>
+        <div class="hero-chart" id="hero-chart"></div>
+      </header>
+
+      <main class="layout">
+        <section class="main-column">
+          <section class="panel panel-bundles">
+            <div class="panel-heading">
+              <div>
+                <p class="section-kicker">Quick start</p>
+                <h2>Curated bundle packs</h2>
+              </div>
+              <button class="ghost-button" id="start-custom">Start fully custom</button>
+            </div>
+            <div class="bundle-grid" id="bundle-grid"></div>
+          </section>
+
+          <section class="panel panel-catalog">
+            <div class="panel-heading">
+              <div>
+                <p class="section-kicker">Catalog</p>
+                <h2>Browse exposed FMP tools</h2>
+              </div>
+              <div class="toolbar">
+                <input id="search-input" class="search-input" type="search" placeholder="Search tools, categories, or keywords" />
+                <div class="chip-row" id="category-chips"></div>
+              </div>
+            </div>
+            <div class="tool-grid" id="tool-grid"></div>
+            <div class="tool-pagination" id="tool-pagination"></div>
+          </section>
+        </section>
+
+        <aside class="selection-rail">
+          <section class="panel selection-panel">
+            <p class="section-kicker">Current draft</p>
+            <h2 id="draft-title">Custom profile</h2>
+            <label class="field">
+              <span>Profile name</span>
+              <input id="profile-name" type="text" />
+            </label>
+            <label class="field">
+              <span>Description</span>
+              <textarea id="profile-description" rows="3"></textarea>
+            </label>
+
+            <div class="selection-meta">
+              <div>
+                <span>Mode</span>
+                <strong id="draft-mode">Custom</strong>
+              </div>
+              <div>
+                <span>Selected</span>
+                <strong id="selection-count">0 / 70</strong>
+              </div>
+            </div>
+
+            <div class="status-banner" id="status-banner">Loading catalog...</div>
+
+            <div class="button-stack">
+              <button class="primary-button" id="save-profile">Save draft</button>
+              <button class="secondary-button" id="publish-profile">Publish active profile</button>
+              <button class="ghost-button" id="sync-catalog">Sync from live FMP MCP</button>
+            </div>
+
+            <div class="selected-tools-panel">
+              <div class="selected-tools-header">
+                <h3>Selected tools</h3>
+                <button class="ghost-button ghost-small" id="clear-selection">Clear all</button>
+              </div>
+              <div class="selected-tool-list" id="selected-tool-list"></div>
+            </div>
+          </section>
+        </aside>
+      </main>
+    </div>
+
+    <script src="/app.js" type="module"></script>
+
+    <!-- Description popup -->
+    <div id="desc-popup" class="desc-popup" role="dialog" aria-modal="true" aria-hidden="true">
+      <div class="desc-popup-bd" data-action="close-popup"></div>
+      <div class="desc-popup-panel">
+        <div class="desc-popup-hdr">
+          <strong class="desc-popup-name" id="desc-popup-name"></strong>
+          <button class="desc-popup-x" data-action="close-popup" aria-label="Close">&#215;</button>
+        </div>
+        <p class="desc-popup-body" id="desc-popup-body"></p>
+      </div>
+    </div>
+  </body>
+  </html>
